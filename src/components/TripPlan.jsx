@@ -130,7 +130,7 @@ function Hero({ trip, days, intro }) {
   return (
     <section className="nz-hero" aria-label="这次旅行">
       {trip.coverImageUrl
-        ? <><Image className="nz-hero-photo" src={trip.coverImageUrl} alt={trip.coverImageAlt || ""} fill priority sizes="(max-width: 640px) 100vw, 640px" /><span className="illustration-tag">示意图</span></>
+        ? <Image className="nz-hero-photo" src={trip.coverImageUrl} alt={trip.coverImageAlt || ""} fill priority sizes="(max-width: 640px) 100vw, 640px" />
         : <div className="nz-hero-photo nz-photo-fallback" aria-hidden="true" />}
       <div className="nz-hero-bar">
         <span>{length} · {trip.travelers}</span>
@@ -362,7 +362,7 @@ function DayCard({ day, editing, expanded, edit, first, last, canBack, canOn }) 
       <button type="button" className="nz-day-head" aria-expanded={shown} onClick={() => setOpen((value) => !value)}>
         <span className="nz-day-photo">
           {day.coverImageUrl
-            ? <><Image src={day.coverImageUrl} alt="" fill sizes="(max-width: 640px) 100vw, 640px" /><span className="illustration-tag" aria-hidden="true">示意图</span></>
+            ? <Image src={day.coverImageUrl} alt="" fill sizes="(max-width: 640px) 100vw, 640px" />
             : <span className="nz-photo-fallback" />}
         </span>
         <span className="nz-day-cover">

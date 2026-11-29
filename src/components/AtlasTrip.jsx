@@ -79,7 +79,7 @@ export default function AtlasTrip({ original, retro, tripId = "au2026" }) {
 function Hero({ trip, stages, retro, hero }) {
   return (
     <header className="itinerary-hero route-hero">
-      {trip.coverImageUrl && <><Image className="itinerary-hero-image" src={trip.coverImageUrl} alt={trip.coverImageAlt || ""} fill loading="eager" priority sizes="(max-width: 1180px) 100vw, 1180px" /><span className="illustration-tag">示意图</span></>}
+      {trip.coverImageUrl && <Image className="itinerary-hero-image" src={trip.coverImageUrl} alt={trip.coverImageAlt || ""} fill loading="eager" priority sizes="(max-width: 1180px) 100vw, 1180px" />}
       <div className="itinerary-hero-copy">
         <p>{trip.route}</p>
         <h1>
@@ -213,7 +213,7 @@ function StageSection({ stage, stageRetro, days, dayRetro, eagerImage }) {
           </div>
         </div>
         <div className="stage-image">
-          {stage.imageUrl && <><Image src={stage.imageUrl} alt={stage.title} fill loading={eagerImage ? "eager" : "lazy"} sizes="(max-width: 860px) 100vw, 430px" /><span className="illustration-tag">示意图</span></>}
+          {stage.imageUrl && <Image src={stage.imageUrl} alt={stage.title} fill loading={eagerImage ? "eager" : "lazy"} sizes="(max-width: 860px) 100vw, 430px" />}
         </div>
       </div>
       {stageRetro && <StageRetro retro={stageRetro} />}
@@ -252,7 +252,7 @@ function DayCard({ day, retro, compact = false }) {
   return (
     <article className={["day-card route-day-card", compact ? "compact" : "", retro ? "has-retro" : ""].filter(Boolean).join(" ")} id={day.id}>
       <div className="day-cover">
-        {day.coverImageUrl && <><Image className="day-cover-image" src={day.coverImageUrl} alt={day.coverImageAlt || ""} fill sizes="(max-width: 860px) 100vw, 560px" /><span className="illustration-tag">示意图</span></>}
+        {day.coverImageUrl && <Image className="day-cover-image" src={day.coverImageUrl} alt={day.coverImageAlt || ""} fill sizes="(max-width: 860px) 100vw, 560px" />}
         <div>
           <span>{day.label}</span>
           <strong>{formatShortDate(day)} {day.date ? day.weekday : ""}</strong>

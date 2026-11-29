@@ -2102,21 +2102,6 @@ body:has(.share-light) {
   scroll-margin: 80px;
 }
 
-/* Day pictures and covers are AI-generated illustrations, not photos of the day. */
-.illustration-tag {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  z-index: 2;
-  padding: 1px 6px;
-  border-radius: 4px;
-  background: rgba(0, 0, 0, 0.5);
-  color: #fff;
-  font-size: 12px;
-  line-height: 1.5;
-  pointer-events: none;
-}
-
 /* Top line: one row on a phone (the route name gives way), finger-sized links. */
 .nz-top.share-top {
   flex-wrap: nowrap;
@@ -2189,7 +2174,6 @@ body:has(.share-light) {
   .share-sheet-tabs,
   .share-map-hint,
   .share-overview-sect .share-lede,
-  .illustration-tag,
   .nz-links,
   .nz-maplink,
   .nz-meal-links,
