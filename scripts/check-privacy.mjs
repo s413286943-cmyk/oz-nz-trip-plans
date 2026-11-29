@@ -24,8 +24,9 @@ const patterns = [
   [/\b\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}\b/, "card number"],
 ];
 
-// The 2026 route is over and published with its dates; everything else uses example dates only.
-const ownDates = /^(public\/|package-lock\.json$|data\/au2026|content\/au2026)/;
+// The 2026 route (and the Great Ocean Road route cut from it) is over and published with its dates;
+// everything else uses example dates only.
+const ownDates = /^(public\/|package-lock\.json$|data\/(au2026|gor)|content\/(au2026|gor))/;
 // Files that hold the New Zealand route, the place library and the method page: no weekdays,
 // no clock time tied to the sun, no flight numbers.
 const nzFiles = /^(data\/nz[^/]*\.json|data\/places\.json|content\/method\.md)$/;

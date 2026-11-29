@@ -1,0 +1,799 @@
+{
+  "version": "e4566589208f",
+  "trip": {
+    "title": "大洋路 3 天 2 晚",
+    "subtitle": "一路铺垫到十二门徒",
+    "dates": "2026.07.31-08.02",
+    "route": "墨尔本机场取还车 · Apollo Bay · Port Campbell",
+    "coverImageUrl": "/gor/d4-twelve-apostles-gorge.jpg",
+    "coverImageAlt": "十二门徒和海岸悬崖",
+    "travelers": "两对夫妻，4 人"
+  },
+  "stages": [
+    {
+      "summary": "墨尔本机场取车，沿海岸往西，Apollo Bay、Port Campbell 各住一晚，第三天经 Colac 走内陆回机场还车。",
+      "id": "melbourne-road",
+      "title": "大洋路 3 天 2 晚",
+      "dayIds": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "imageUrl": "/gor/great-ocean-road-coast.jpg"
+    }
+  ],
+  "days": [
+    {
+      "id": "d1",
+      "label": "D1",
+      "date": "2026-07-31",
+      "weekday": "周五",
+      "city": "墨尔本机场 → Apollo Bay",
+      "lat": -38.7599,
+      "lon": 143.6692,
+      "title": "大洋路第一天：海岸一层层加码",
+      "focus": "机场取车，沿海岸开到 Apollo Bay：冲浪海滩、灯塔、纪念拱门、S 形海岸，再到路边桉树上找野生考拉。",
+      "lodging": "Seaview Motel & Apartments",
+      "climateNote": "维州南海岸冬季多风，体感比温度更冷。",
+      "clothingNote": "防风外套、长裤、防滑鞋；车上备水和零食。",
+      "coverImageUrl": "/gor/d3-great-ocean-road-lorne.jpg",
+      "coverImageAlt": "大洋路早段海岸公路与灯塔",
+      "transport": "自驾 · 墨尔本机场取车",
+      "leaveBy": "08:40 左右到墨尔本机场寄存大箱、取车",
+      "lodgingResource": {
+        "id": "seaview-motel-map",
+        "title": "Seaview Motel & Apartments",
+        "type": "map",
+        "url": "https://www.google.com/maps?q=Seaview+Motel+Apollo+Bay",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "primaryResource": {
+        "id": "mel-airport-map",
+        "title": "墨尔本机场",
+        "type": "map",
+        "url": "https://www.google.com/maps/search/?api=1&query=Melbourne+Airport",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "ticketResource": {
+        "id": "no-fixed-ticket",
+        "title": "当天无固定票券",
+        "type": "note",
+        "url": "",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "每日明确票券状态"
+      },
+      "blocks": [
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "08:40 左右",
+          "place": "墨尔本机场",
+          "activity": "寄存四个大箱，只带两晚的小箱；取车、拍车、设导航",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "mel-airport-map",
+              "title": "墨尔本机场",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Melbourne+Airport",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "torquay-map",
+              "title": "Torquay",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Torquay+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 10,
+          "id": "d1-10"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "10:45",
+          "place": "Coles Torquay",
+          "activity": "一次买齐 BBQ 食材、水和早餐",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "torquay-map",
+              "title": "Torquay",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Torquay+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 20,
+          "id": "d1-20"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "11:20",
+          "place": "Bells Beach",
+          "activity": "看冲浪海岸，20–30 分钟",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "bells-map",
+              "title": "Bells Beach",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Bells+Beach+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 30,
+          "id": "d1-30"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "12:00",
+          "place": "Split Point 灯塔",
+          "activity": "灯塔和 Eagle Rock Lookout",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "split-point-map",
+              "title": "Split Point Lighthouse",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Split+Point+Lighthouse",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 40,
+          "id": "d1-40"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "12:40",
+          "place": "大洋路纪念拱门",
+          "activity": "停车合影，10 分钟左右",
+          "highlight": "",
+          "tip": "",
+          "resources": [],
+          "sortOrder": 50,
+          "id": "d1-50"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "13:00 左右",
+          "place": "Lorne",
+          "activity": "海边散步、喝咖啡、歇一下",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "lorne-map",
+              "title": "Lorne",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Lorne+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 60,
+          "id": "d1-60"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "14:15",
+          "place": "Teddy's Lookout",
+          "activity": "看 S 形海岸线",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "teddys-map",
+              "title": "Teddy's Lookout",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Teddy%27s+Lookout+Lorne",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 70,
+          "id": "d1-70"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "15:30",
+          "place": "Kennett River",
+          "activity": "Grey River Road 抬头找野生考拉",
+          "highlight": "",
+          "tip": "保持距离，不喂",
+          "resources": [
+            {
+              "id": "kennett-map",
+              "title": "Kennett River",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kennett+River+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 80,
+          "id": "d1-80"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "16:15",
+          "place": "Cape Patton",
+          "activity": "高处看海岸",
+          "highlight": "",
+          "tip": "天色晚就跳过",
+          "resources": [
+            {
+              "id": "cape-patton-map",
+              "title": "Cape Patton Lookout",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Cape+Patton+Lookout",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "apollo-map",
+              "title": "Apollo Bay",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Apollo+Bay+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 90,
+          "id": "d1-90"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "period": "17:00 左右",
+          "place": "Apollo Bay",
+          "activity": "入住，住处 BBQ",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "apollo-map",
+              "title": "Apollo Bay",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Apollo+Bay+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "fishermens-coop-map",
+              "title": "Apollo Bay Fishermen’s Co-op",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Apollo+Bay+Fishermens+Co-op",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 100,
+          "id": "d1-100"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d1",
+          "sortOrder": 900,
+          "period": "饮食",
+          "place": "饮食安排",
+          "activity": "早餐：Coles Torquay 买的早餐；午餐：Lorne 海边；晚餐：住处 BBQ",
+          "highlight": "每日餐食参考",
+          "tip": "",
+          "resources": [
+            {
+              "id": "lorne-map",
+              "title": "Lorne",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Lorne+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "snow-monkey-ramen-map",
+              "title": "Snow Monkey Ramen Lorne",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Snow+Monkey+Ramen+Lorne",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d1-900"
+        }
+      ],
+      "base": "Apollo Bay",
+      "lodgingStatus": "",
+      "notes": [],
+      "drive": null
+    },
+    {
+      "id": "d2",
+      "label": "D2",
+      "date": "2026-08-01",
+      "weekday": "周六",
+      "city": "Apollo Bay → Port Campbell",
+      "lat": -38.6191,
+      "lon": 142.9956,
+      "title": "雨林、红杉林，再到十二门徒日落",
+      "focus": "上午拐进内陆走雨林和红杉林，下午回到海岸看十二门徒和 Loch Ard Gorge，傍晚再回来看日落。",
+      "lodging": "Southern Ocean Villas",
+      "climateNote": "海岸风大，步道和台阶雨后湿滑。",
+      "clothingNote": "防风外套、防水鞋；拍照时不要太靠近海浪。",
+      "coverImageUrl": "/gor/d4-twelve-apostles-gorge.jpg",
+      "coverImageAlt": "十二使徒岩与峡谷海岸",
+      "transport": "自驾 · 内陆 → 海岸",
+      "leaveBy": "08:30 左右离开 Apollo Bay",
+      "lodgingResource": {
+        "id": "southern-ocean-villas-map",
+        "title": "Southern Ocean Villas",
+        "type": "map",
+        "url": "https://www.google.com/maps?q=Southern+Ocean+Villas+Port+Campbell",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "primaryResource": {
+        "id": "maits-rest-map",
+        "title": "Maits Rest Rainforest Walk",
+        "type": "map",
+        "url": "https://www.google.com/maps/search/?api=1&query=Maits+Rest+Rainforest+Walk",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "ticketResource": {
+        "id": "twelve-apostles-booking",
+        "type": "booking",
+        "url": "https://www.twelveapostles.org.au/",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Great Ocean Road Coast and Parks Authority：2026-10-16 起停车场和观景台要预约到达时间，2027-04-12 前免费，之后收费，以官网为准",
+        "title": "十二门徒到达时间预约"
+      },
+      "blocks": [
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "08:30 左右",
+          "place": "Apollo Bay",
+          "activity": "退房出发",
+          "highlight": "",
+          "tip": "",
+          "resources": [],
+          "sortOrder": 10,
+          "id": "d2-10"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "上午",
+          "place": "Maits Rest 雨林步道",
+          "activity": "环线 30–45 分钟",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "maits-rest-map",
+              "title": "Maits Rest Rainforest Walk",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Maits+Rest+Rainforest+Walk",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 20,
+          "id": "d2-20"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "上午",
+          "place": "The Redwoods 红杉林",
+          "activity": "高大的红杉林",
+          "highlight": "",
+          "tip": "林道会增加车程，来不及先删它",
+          "resources": [],
+          "sortOrder": 30,
+          "id": "d2-30"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "中午前后",
+          "place": "Castle Cove",
+          "activity": "5–10 分钟短停",
+          "highlight": "",
+          "tip": "",
+          "resources": [],
+          "sortOrder": 40,
+          "id": "d2-40"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "下午",
+          "place": "Gibson Steps → 十二门徒 → Loch Ard Gorge → Razorback",
+          "activity": "一路看悬崖和海蚀地貌",
+          "highlight": "",
+          "tip": "十二门徒至少留 45 分钟",
+          "resources": [
+            {
+              "id": "gibson-steps-map",
+              "title": "Gibson Steps",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Gibson+Steps",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "loch-ard-map",
+              "title": "Loch Ard Gorge",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Loch+Ard+Gorge",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "razorback-map",
+              "title": "The Razorback",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=The+Razorback+Port+Campbell",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 50,
+          "id": "d2-50"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "下午较晚",
+          "place": "Timboon",
+          "activity": "Berry Good Thai 吃较晚的午饭，再去 Timboon Fine Ice Cream",
+          "highlight": "",
+          "tip": "",
+          "resources": [],
+          "sortOrder": 60,
+          "id": "d2-60"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "傍晚",
+          "place": "十二门徒",
+          "activity": "看日落",
+          "highlight": "",
+          "tip": "",
+          "resources": [],
+          "sortOrder": 70,
+          "id": "d2-70"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "period": "晚上",
+          "place": "Port Campbell",
+          "activity": "入住，自己做饭",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "port-campbell-map",
+              "title": "Port Campbell",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Port+Campbell+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 80,
+          "id": "d2-80"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d2",
+          "sortOrder": 900,
+          "period": "饮食",
+          "place": "饮食安排",
+          "activity": "早餐：Apollo Bay；午餐：Timboon 的 Berry Good Thai + Timboon Fine Ice Cream；晚餐：Port Campbell 住处自己做",
+          "highlight": "每日餐食参考",
+          "tip": "",
+          "resources": [
+            {
+              "id": "apollo-map",
+              "title": "Apollo Bay",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Apollo+Bay+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "port-campbell-map",
+              "title": "Port Campbell",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Port+Campbell+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d2-900"
+        }
+      ],
+      "base": "Port Campbell",
+      "lodgingStatus": "",
+      "notes": [],
+      "drive": null
+    },
+    {
+      "id": "d3",
+      "label": "D3",
+      "date": "2026-08-02",
+      "weekday": "周日",
+      "city": "Port Campbell → 墨尔本机场",
+      "lat": -37.669,
+      "lon": 144.841,
+      "title": "十二门徒日出，走内陆回墨尔本",
+      "focus": "清晨再看一次十二门徒，沿海看海蚀拱门和海蚀洞，下午喂袋鼠，经 Colac 走内陆回机场。",
+      "lodging": "",
+      "climateNote": "早晨海边冷，回程时间长。",
+      "clothingNote": "早上防风保暖，下午回机场前预留加油和还车时间。",
+      "coverImageUrl": "/gor/d5-port-campbell-morning.jpg",
+      "coverImageAlt": "Port Campbell 清晨海岸",
+      "transport": "自驾 · 经 Colac 回墨尔本机场还车",
+      "leaveBy": "清晨出发去十二门徒看日出",
+      "lodgingResource": null,
+      "primaryResource": {
+        "id": "twelve-apostles-map",
+        "title": "Twelve Apostles",
+        "type": "map",
+        "url": "https://www.google.com/maps/search/?api=1&query=Twelve+Apostles+Victoria",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "ticketResource": {
+        "id": "twelve-apostles-booking",
+        "type": "booking",
+        "url": "https://www.twelveapostles.org.au/",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Great Ocean Road Coast and Parks Authority：2026-10-16 起停车场和观景台要预约到达时间，2027-04-12 前免费，之后收费，以官网为准",
+        "title": "十二门徒到达时间预约（野生动物园门票当天买）"
+      },
+      "blocks": [
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d3",
+          "period": "清晨",
+          "place": "十二门徒",
+          "activity": "看日出，和前一天下午的光完全不同",
+          "highlight": "",
+          "tip": "",
+          "resources": [],
+          "sortOrder": 10,
+          "id": "d3-10"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d3",
+          "period": "上午",
+          "place": "Loch Ard Gorge → London Arch → The Grotto",
+          "activity": "海蚀拱门和海蚀洞",
+          "highlight": "",
+          "tip": "The Grotto 台阶雨后湿滑，留 20–30 分钟",
+          "resources": [
+            {
+              "id": "twelve-apostles-map",
+              "title": "Twelve Apostles",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Twelve+Apostles+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "loch-ard-map",
+              "title": "Loch Ard Gorge",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Loch+Ard+Gorge",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "london-arch-map",
+              "title": "London Arch",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=London+Arch+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 20,
+          "id": "d3-20"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d3",
+          "period": "中午",
+          "place": "Port Campbell",
+          "activity": "12 Rocks 午饭",
+          "highlight": "",
+          "tip": "",
+          "resources": [
+            {
+              "id": "port-campbell-map",
+              "title": "Port Campbell",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Port+Campbell+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 30,
+          "id": "d3-30"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d3",
+          "period": "下午",
+          "place": "Great Ocean Road Wildlife Park",
+          "activity": "喂袋鼠，留 1–1.5 小时",
+          "highlight": "",
+          "tip": "",
+          "resources": [],
+          "sortOrder": 40,
+          "id": "d3-40"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d3",
+          "period": "下午后段",
+          "place": "Colac",
+          "activity": "加油、休息，走内陆回墨尔本",
+          "highlight": "",
+          "tip": "不沿海原路折返",
+          "resources": [
+            {
+              "id": "colac-map",
+              "title": "Colac",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Colac+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 50,
+          "id": "d3-50"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d3",
+          "period": "傍晚",
+          "place": "墨尔本机场",
+          "activity": "取回大箱、还车，这条路线到这里结束",
+          "highlight": "",
+          "tip": "第二天一早的航班就住机场酒店，不赶飞机就当天回市区",
+          "resources": [
+            {
+              "id": "mel-airport-map",
+              "title": "墨尔本机场",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Melbourne+Airport",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "sortOrder": 60,
+          "id": "d3-60"
+        },
+        {
+          "choice": "",
+          "miss": "",
+          "dayId": "d3",
+          "sortOrder": 900,
+          "period": "饮食",
+          "place": "饮食安排",
+          "activity": "早餐：Port Campbell；午餐：Port Campbell 的 12 Rocks；晚餐：还车后在机场或回市区吃",
+          "highlight": "每日餐食参考",
+          "tip": "",
+          "resources": [
+            {
+              "id": "port-campbell-map",
+              "title": "Port Campbell",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Port+Campbell+Victoria",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d3-900"
+        }
+      ],
+      "base": "墨尔本机场",
+      "lodgingStatus": "无需住宿",
+      "notes": [],
+      "drive": null,
+      "lodgingNote": "当天还车"
+    }
+  ],
+  "lodgings": [],
+  "todos": [],
+  "advice": [],
+  "dining": []
+}

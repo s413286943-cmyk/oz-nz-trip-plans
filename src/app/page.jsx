@@ -2,12 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 
 import au2026 from "@data/au2026.json";
+import gor from "@data/gor.json";
 import nz from "@data/nz.json";
 import FeedbackLink from "@/components/FeedbackLink";
 import HomeResume from "@/components/HomeResume";
 import { ROUTE_CARDS, ROUTE_PAGES } from "@/lib/routes";
 
-const covers = { nz: nz.trip, au2026: au2026.trip };
+const covers = { nz: nz.trip, au2026: au2026.trip, gor: gor.trip };
 
 const takeaways = [
   { title: "每一天的安排", text: "定好去哪几个地方、顺序和每处住几晚，按参考路线里的路段和每天的安排排出每一天，并提醒开车太久、该给天气留一天的地方。" },
@@ -23,7 +24,7 @@ export default function Home() {
         <header className="share-home-head">
           <p className="nz-eyebrow">参考路线 · 排路线</p>
           <h1>澳新自驾</h1>
-          <p>两条排好的澳新自驾路线：每天去哪、住哪、吃什么、花多少。可以直接看，也可以拿来排一条新路线。</p>
+          <p>三条排好的澳新自驾路线：每天去哪、住哪、吃什么、花多少。可以直接看，也可以拿来排一条新路线。</p>
           <div className="share-home-actions share-home-top">
             <Link className="share-cta" href="/plan">排路线</Link>
             <a className="share-cta is-quiet" href="#home-ours">看参考路线</a>

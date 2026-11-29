@@ -88,7 +88,7 @@ try {
   check(nzHtml.includes(nz.version), `/nz serves data version ${nz.version}`);
 
   const linked = new Set();
-  for (const route of ["/", "/plan", "/method", "/nz", "/nz/dining", "/nz/prep", "/nz/costs", "/au2026", "/au2026/guide", "/au2026/days", "/mine", "/mine/budget", "/mine/prep"]) {
+  for (const route of ["/", "/plan", "/method", "/nz", "/nz/dining", "/nz/prep", "/nz/costs", "/au2026", "/au2026/guide", "/au2026/days", "/gor", "/gor/guide", "/gor/days", "/mine", "/mine/budget", "/mine/prep"]) {
     const response = await page.goto(`${base}${route}`);
     const text = await page.locator("body").innerText();
     const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -117,7 +117,7 @@ try {
   check(linked.size > 40 && broken.length === 0, `every picture and page the pages point to opens (${linked.size})${broken.length ? `: ${broken.slice(0, 3).join(", ")}` : ""}`);
 
   await page.goto(`${base}/`);
-  check(await page.locator(".share-trip-card").count() === 2, "home lists both trips");
+  check(await page.locator(".share-trip-card").count() === 3, "home lists all three reference routes");
 
   await page.goto(`${base}/au2026`);
   check(await page.locator(".route-day-card").count() === 17, "2026 atlas shows all 17 days");
@@ -128,6 +128,24 @@ try {
   check(await page.locator("#d13 h3").innerText().then((text) => text.includes("Taronga")), "8/10 is Taronga, shopping and Porteño");
   check(await page.locator("#d3 .share-retro-nav").count() === 1, "driving days link their Google Maps route");
   check(!/实际|原计划|走完回来|路书|Route atlas/.test(await page.locator("body").innerText()), "2026 page reads as shared, not as notes against a plan");
+
+  await page.goto(`${base}/gor`);
+  check(await page.locator(".route-day-card").count() === 3, "Great Ocean Road page shows its 3 days");
+  check(await page.locator(".share-retro-stats article").count() === 4, "Great Ocean Road page opens with the route summary");
+  check(await page.locator(".manifest-bookends").count() === 0, "Great Ocean Road page has no flights out and home");
+  check(await page.locator("#d2 h3").innerText().then((text) => text.includes("十二门徒")), "D2 ends at the Twelve Apostles");
+  check(await page.locator(".share-retro-nav").count() === 3, "every Great Ocean Road day links its Google Maps route");
+  await page.locator("#d3 summary", { hasText: "展开这一天" }).click();
+  const carBack = await page.locator("#d3").getByText("当天还车", { exact: true }).first().waitFor({ timeout: 5000 }).then(() => true, () => false);
+  const lastDay = await page.locator("#d3").textContent();
+  check(carBack && !lastDay.includes("飞机上") && lastDay.includes("十二门徒到达时间预约"), "the last Great Ocean Road day ends with returning the car, and says what to book");
+  check(await page.locator(".share-retro-more a[href^='/gor/guide#']").count() === 4, "the summary links into the route's own guide");
+  check(!/16 天|大堡礁|实际|原计划/.test(await page.locator("body").innerText()), "Great Ocean Road page talks about its own 3 days");
+  await page.goto(`${base}/gor/guide`);
+  check(await page.locator(".share-prose h2[id]").count() >= 6, "Great Ocean Road guide has its sections");
+  check(await page.locator(".share-prose img").count() >= 3, "Great Ocean Road guide shows its photos");
+  await page.goto(`${base}/gor/days`);
+  check(await page.locator(".nz-day").count() === 3, "Great Ocean Road day-by-day lists 3 days");
 
   await page.goto(`${base}/au2026/guide`);
   check(await page.locator(".share-toc a").count() >= 5, "guide has a contents list");

@@ -1,7 +1,8 @@
-// Where each route's pages live on the site, and how the two routes are introduced.
+// Where each route's pages live on the site, and how the reference routes are introduced.
 export const ROUTE_PAGES = {
   nz: { view: "/nz" },
-  au2026: { view: "/au2026" },
+  au2026: { view: "/au2026", guide: "/au2026/guide", days: "/au2026/days" },
+  gor: { view: "/gor", guide: "/gor/guide", days: "/gor/days" },
   mine: { view: "/mine", budget: "/mine/budget", prep: "/mine/prep", plan: "/plan" },
 };
 
@@ -21,6 +22,14 @@ export const ROUTE_CARDS = [
     line: "墨尔本进、悉尼出，大洋路、凯恩斯高原和 Palm Cove、悉尼南海岸自己开车。每天去哪、住哪、吃什么，租车、保险和花销，都附了经验。",
     who: "适合：冬天去澳洲、想自己开一段的人",
     status: "16 天行程 + 自驾攻略",
+  },
+  {
+    id: "gor",
+    when: "2026 年 7 月底 · 3 天 2 晚 · 两对夫妻",
+    title: "大洋路 3 天 2 晚：一路铺垫到十二门徒",
+    line: "墨尔本机场取还车，沿海岸往西，Apollo Bay、Port Campbell 各住一晚，十二门徒看日落也看日出，回程经 Colac 走内陆。两个人或夏天去怎么调也写了。",
+    who: "适合：只有三四天、想从墨尔本开一段海岸的人",
+    status: "3 天行程 + 大洋路攻略",
   },
 ];
 

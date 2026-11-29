@@ -85,10 +85,13 @@ export function routeOf(data) {
   return (data?.days || []).some((day) => isDate(day?.date)) ? "au2026" : "nz";
 }
 
-const KNOWN_ROUTES = ["nz", "au2026", "mine"];
+// A copy of the Great Ocean Road route always carries its route mark (that route came after the mark did),
+// so `routeOf` above never has to tell it apart from the 2026 route.
+const KNOWN_ROUTES = ["nz", "au2026", "gor", "mine"];
 export const ROUTE_HOME = {
   nz: { name: "新西兰参考路线", href: "/nz", label: "去新西兰参考路线" },
   au2026: { name: "澳洲参考路线", href: "/au2026/days", label: "去澳洲参考路线的改行程页" },
+  gor: { name: "大洋路参考路线", href: "/gor/days", label: "去大洋路参考路线的改行程页" },
   mine: { name: "方案", href: "/mine", label: "去方案页" },
 };
 

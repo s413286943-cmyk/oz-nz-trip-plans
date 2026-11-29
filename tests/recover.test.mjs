@@ -13,6 +13,8 @@ describe("the page shown when a page fails", () => {
   it("knows which saved copy each page reads", () => {
     assert.equal(routeForPath("/nz/prep"), "nz");
     assert.equal(routeForPath("/au2026"), "au2026");
+    assert.equal(routeForPath("/gor/guide"), "gor");
+    assert.equal(routeForPath("/gorge"), "");
     assert.equal(routeForPath("/mine/budget"), "mine");
     assert.equal(routeForPath("/"), "");
     assert.equal(routeForPath("/nzx"), "");

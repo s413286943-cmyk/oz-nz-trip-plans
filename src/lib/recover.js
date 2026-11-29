@@ -5,6 +5,7 @@ import { DRAFT_KEY, draftFile } from "./routeDraft.js";
 export function routeForPath(pathname = "") {
   if (/^\/nz(\/|$)/.test(pathname)) return "nz";
   if (/^\/au2026(\/|$)/.test(pathname)) return "au2026";
+  if (/^\/gor(\/|$)/.test(pathname)) return "gor";
   if (/^\/(mine|plan)(\/|$)/.test(pathname)) return "mine";
   return "";
 }
@@ -37,7 +38,7 @@ export function savedAsFile(storage, pathname = "") {
 // it (`v: 2`, when that fits what is inside); an older site version could keep one route's data under
 // another route's key, and the file has to open on the right page.
 function fileRoute(saved, data, pageRoute) {
-  const known = ["nz", "au2026", "mine"].includes(saved?.trip);
+  const known = ["nz", "au2026", "gor", "mine"].includes(saved?.trip);
   const trip = normalizeTrip(data);
   if (saved?.v === 2 && known && (!trip || (saved.trip === "mine") === Array.isArray(trip.plan?.stops))) return saved.trip;
   if (trip) return routeOf(trip);

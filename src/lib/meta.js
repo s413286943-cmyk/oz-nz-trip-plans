@@ -5,6 +5,7 @@ export const SITE_NAME = "澳新自驾";
 export const CARDS = {
   nz: { url: "/nz/card.jpg", width: 1200, height: 630, alt: "新西兰参考路线：南岛湖边的公路（示意图）" },
   au2026: { url: "/au2026/card.jpg", width: 1200, height: 630, alt: "澳洲参考路线（示意图）" },
+  gor: { url: "/gor/card.jpg", width: 1200, height: 630, alt: "大洋路参考路线：十二门徒海岸（示意图）" },
 };
 export const LIGHT_THEME = "#eef3ee";
 

@@ -408,7 +408,8 @@ function freshKeys(stops) {
 }
 
 function presetParty(trip) {
-  return trip === "au2026" ? { adults: 4, children: 0, rooms: 2, cars: 1 } : { adults: 2, children: 0, rooms: 1, cars: 1 };
+  // Our 2026 prices are for four people in two rooms.
+  return trip === "au2026" || trip === "gor" ? { adults: 4, children: 0, rooms: 2, cars: 1 } : { adults: 2, children: 0, rooms: 1, cars: 1 };
 }
 
 function hopLabel(way) {

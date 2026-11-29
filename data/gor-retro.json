@@ -1,0 +1,164 @@
+{
+  "hero": {
+    "meta": [
+      "两对夫妻 · 4 人",
+      "海岸自驾 · 雨林 · 十二门徒"
+    ],
+    "span": "3 天路线",
+    "lead": "每天去哪、住哪、吃什么，每天都附了经验。两个人或夏天去，攻略里写了怎么调。"
+  },
+  "headline": {
+    "kicker": "这一段",
+    "title": "3 天、约 730 公里、墨尔本机场取还车",
+    "text": "我们两对夫妻 2026 年 7 月 31 日到 8 月 2 日开了这一段，正是当地冬天：墨尔本机场取车，沿海岸往西，Apollo Bay、Port Campbell 各住一晚，第三天清晨再看一次十二门徒，经 Colac 走内陆回机场还车。大洋路不只是“开去十二门徒”：冲浪海滩、灯塔、纪念拱门、海边小镇、S 形海岸、路边的野生考拉，一层层加码，最后看到十二门徒才最震撼。两个人或者夏天去，车型、住处和日落时间要自己调，攻略里写了怎么调。"
+  },
+  "stats": [
+    {
+      "label": "天数",
+      "value": "3 天 2 晚",
+      "note": "三天都自己开车"
+    },
+    {
+      "label": "里程",
+      "value": "约 730 公里",
+      "note": "每天开 3 小时 20 分到 4 小时"
+    },
+    {
+      "label": "自驾花销",
+      "value": "人均约 ¥680",
+      "note": "租车含全险 + 油费；停车费、过路费 0"
+    },
+    {
+      "label": "这三天花销",
+      "value": "人均约 ¥2,120",
+      "note": "记账的租车、油、两晚住宿、吃、门票，不含机票"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "机场取车，天黑前到住处",
+      "text": "从墨尔本机场出来直接上高速，比进市中心取车轻松，右舵的第一天最紧张。大洋路弯多，傍晚动物多，冬天五点多就黑了，每天天黑前到住处。"
+    },
+    {
+      "title": "一定买全险",
+      "text": "这一段没出事，但同一趟在另一段被石子打碎了挡风玻璃，全险让现场一分钱没花。能买租车公司直营的全险就买直营。"
+    },
+    {
+      "title": "大箱寄存在机场",
+      "text": "四个人只带两晚的小箱，两厢 Corolla 够用；大箱寄存在墨尔本机场，还车时一起取。"
+    },
+    {
+      "title": "第一天一次买齐",
+      "text": "Coles Torquay 一次买齐 BBQ 食材、水和早餐（约 A$167），两晚都在住处做饭，省钱也不用赶餐厅营业时间。"
+    },
+    {
+      "title": "十二门徒看两次",
+      "text": "第二天傍晚看日落，第三天清晨看日出，两次的光完全不同。2026 年 10 月起十二门徒要提前预约到达时间，日出日落又常在游客中心开放时间外：预约时问清能不能进，进不去就改到 Gibson Steps 或 Loch Ard Gorge。"
+    },
+    {
+      "title": "离线地图、避开收费路",
+      "text": "雨林和海边常常没信号，出发前在 Google 地图下载沿途离线地图。导航设“避开收费路”，这一段没付过路费，停车也没花钱。"
+    }
+  ],
+  "timeline": [
+    [
+      "30 天前",
+      "订租车（全险）和两晚住处，尽量选可取消的；夏天和学校假期要更早；在官网预约十二门徒的到达时间（最多提前 4 个月）"
+    ],
+    [
+      "7 天前",
+      "驾照原件和英文翻译件按维州要求备好（照片和文件形式按取车门店条款，悉尼柜台要求过照片）；下载离线地图；核对取还车时间、第二驾驶人和加油规则"
+    ],
+    [
+      "48 小时前",
+      "看澳洲气象局（BOM）天气和海况、VicTraffic 路况、Parks Victoria 步道通告；按出发日期查 CFA 沿途的用火限制，VicEmergency 看当天有没有全面禁火"
+    ]
+  ],
+  "costs": {
+    "note": "四人合计、账本里记了的，按 A$1 ≈ ¥4.80 折算；不含机票、还车后那晚的机场酒店和没记账的 12 Rocks 午饭",
+    "total": "四人三天一共约 ¥8,500，人均约 ¥2,120：A$1,581.49 + ¥906.28",
+    "rows": [
+      [
+        "住宿两晚",
+        "≈ ¥2,598"
+      ],
+      [
+        "租车（含全险）",
+        "≈ ¥1,983"
+      ],
+      [
+        "超市",
+        "≈ ¥1,354"
+      ],
+      [
+        "餐饮",
+        "≈ ¥1,105"
+      ],
+      [
+        "门票（野生动物园）",
+        "≈ ¥734"
+      ],
+      [
+        "油费",
+        "≈ ¥724"
+      ]
+    ],
+    "tip": "两个人去：租车和油费不变，人均翻倍到约 ¥1,350；住处换成一间房，超市、餐饮和门票大致减半。"
+  },
+  "stages": {
+    "melbourne-road": {
+      "title": "大洋路 3 天 2 晚：放慢节奏，一路铺垫到十二门徒",
+      "facts": [
+        [
+          "租车",
+          "Sixt · 墨尔本机场取还 · Toyota Corolla Hatch Hybrid · 7/31 09:03 取，8/2 20:51 还"
+        ],
+        [
+          "费用",
+          "租车 A$413.05 含全险；油费 A$150.83（加了三次）"
+        ],
+        [
+          "里程",
+          "约 212 + 213 + 306 公里，共约 730 公里"
+        ],
+        [
+          "住",
+          "Apollo Bay · Seaview Motel & Apartments ¥906.28；Port Campbell · Southern Ocean Villas A$352.40（四人）"
+        ]
+      ],
+      "notes": [
+        "去程沿海岸，回程经 Colac 走内陆，不原路折返，第三天省一个多小时。",
+        "第三天还车后住了墨尔本机场的 Holiday Inn，因为第二天一早飞凯恩斯；当天回市区或直接飞走就不用住。",
+        "Apollo Bay 和 Port Campbell 都是小镇，餐厅关得早，冬天更早；住处带厨房最省心。"
+      ]
+    }
+  },
+  "days": {
+    "d1": {
+      "notes": [
+        "来不及先删纪念拱门和 Cape Patton，保留 Lorne 和 Teddy's Lookout。",
+        "当天约 212 公里、开 3 小时 20 分。",
+        "夏天日落晚，下午可以把 Cape Patton 和 Kennett River 都留着，不用删。"
+      ],
+      "nav": "https://www.google.com/maps/dir/?api=1&origin=Melbourne+Airport+VIC&destination=Apollo+Bay+VIC&travelmode=driving&waypoints=Coles+Torquay%7CBells+Beach+VIC%7CSplit+Point+Lighthouse%7CGreat+Ocean+Road+Memorial+Arch%7CLorne+VIC%7CTeddy%27s+Lookout%7CKennett+River+VIC%7CCape+Patton+Lookout"
+    },
+    "d2": {
+      "notes": [
+        "Berry Good Thai 午饭四人 A$145.54，Timboon Fine Ice Cream A$28。",
+        "当天约 213 公里、开 3 小时 20 分。",
+        "冬天日落在 17:40 前后（8 月初），比十二门徒游客中心关门（17:00）晚；夏天日落约 20:50，也比夏令时关门（20:00）晚。关门后能不能进停车场和观景台，官方页面没写，预约时先问清；进不去就在 Gibson Steps 或 Loch Ard Gorge 看日落。上面的时刻是 8 月初和 12 月中到 1 月中的参考，按自己的日期再查。"
+      ],
+      "nav": "https://www.google.com/maps/dir/?api=1&origin=Apollo+Bay+VIC&destination=Timboon+Fine+Ice+Cream&travelmode=driving&waypoints=Maits+Rest+Rainforest+Walk%7CThe+Redwoods+Otways%7CCastle+Cove+Lookout%7CGibson+Steps%7CTwelve+Apostles%7CLoch+Ard+Gorge%7CThe+Razorback+Lookout%7CTimboon+VIC"
+    },
+    "d3": {
+      "notes": [
+        "来不及先删 Bay of Islands 这类远端的点。",
+        "当天约 306 公里、开 3 小时 55 分。",
+        "冬天日出在 7:30 前后（8 月初的参考，按自己的日期再查），游客中心 9:00 才开：清晨能不能进十二门徒观景台要先问清，进不去就去 Gibson Steps 看日出。",
+        "我们还车后住了机场的 Holiday Inn（A$329.40），因为第二天一早飞凯恩斯。",
+        "野生动物园每天 10:00 开门，四人门票付了 A$153。12 Rocks 那顿午饭没记账。"
+      ],
+      "nav": "https://www.google.com/maps/dir/?api=1&origin=Port+Campbell+VIC&destination=Melbourne+Airport+VIC&travelmode=driving&waypoints=Twelve+Apostles%7CLoch+Ard+Gorge%7CLondon+Bridge+Great+Ocean+Road%7CThe+Grotto+Peterborough+VIC%7CPort+Campbell+VIC%7CGreat+Ocean+Road+Wildlife+Park%7CColac+VIC"
+    }
+  }
+}

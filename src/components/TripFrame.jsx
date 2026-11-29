@@ -14,6 +14,11 @@ export const TRIP_TABS = {
     { id: "guide", href: "/au2026/guide", label: "攻略" },
     { id: "schedule", href: "/au2026/days", label: "改行程" },
   ],
+  gor: [
+    { id: "atlas", href: "/gor", label: "行程" },
+    { id: "guide", href: "/gor/guide", label: "攻略" },
+    { id: "schedule", href: "/gor/days", label: "改行程" },
+  ],
   mine: [
     { id: "schedule", href: "/mine", label: "行程" },
     { id: "costs", href: "/mine/budget", label: "预算" },
@@ -21,9 +26,13 @@ export const TRIP_TABS = {
   ],
 };
 
+// The routes we already drove, shown in the light route-atlas look.
+const LIGHT_TRIPS = new Set(["au2026", "gor"]);
+
 const TRIP_LABELS = {
   nz: ["澳新 17 天", "南半球夏天 · 悉尼 + 新西兰南北岛"],
   au2026: ["澳洲 2026", "2026年7月28日 – 8月13日 · 墨尔本、凯恩斯、悉尼"],
+  gor: ["大洋路 3 天 2 晚", "2026年7月31日 – 8月2日 · 墨尔本机场取还车"],
   mine: ["方案", "排好的路线"],
 };
 
@@ -34,7 +43,7 @@ export default function TripFrame({ trip, view, wide = false, children }) {
   const [name, dates] = TRIP_LABELS[trip];
   const note = ["schedule", "dining", "atlas", "guide"].includes(view) ? MAP_NOTE : null;
   return (
-    <div className={`nz nz-view-${view} share-trip-${trip}${trip === "au2026" ? " share-light" : ""}`}>
+    <div className={`nz nz-view-${view} share-trip-${trip}${LIGHT_TRIPS.has(trip) ? " share-light" : ""}`}>
       <header className="nz-top share-top">
         <Link href="/" className="nz-mark">← 首页</Link>
         <span><b>{name}</b> · {dates}</span>

@@ -1,18 +1,29 @@
 "use client";
 
-// The 2026 trip in the route-atlas layout, with what we learned added for the whole trip, each stage and each day.
+// A route we already drove (the 2026 trip, or the Great Ocean Road cut from it) in the route-atlas layout,
+// with what we learned added for the whole trip, each stage and each day.
 import Image from "next/image";
 import Link from "next/link";
 
 import CopyNotes from "@/components/CopyNotes";
 import LazyDayDetails from "@/components/LazyDayDetails";
 import { atlasLayout, shortDay as formatShortDate, stageRange as formatStageRange } from "@/lib/atlas";
+import { ROUTE_PAGES } from "@/lib/routes";
 import { buildDayTimeline, collectMapActions, parseMealPlan } from "@/lib/today";
 import { useTripCopy } from "@/lib/useTripCopy";
 
 const resourceLabels = { map: "地图", official: "官网", booking: "预订", restaurant: "餐厅", photo: "图片参考", note: "备注" };
-export default function AtlasTrip({ original, retro }) {
-  const copy = useTripCopy("au2026", original);
+// What the 2026 page says where a route's notes (`retro.hero`) say nothing.
+const HERO = {
+  meta: ["两对夫妻 · 4 人", "城市风光 · 海岸自驾 · 大堡礁"],
+  span: "16 天路线",
+  lead: "按阶段看每天去哪、住哪、吃什么，每天都附了经验。",
+};
+
+export default function AtlasTrip({ original, retro, tripId = "au2026" }) {
+  const copy = useTripCopy(tripId, original);
+  const pages = ROUTE_PAGES[tripId];
+  const hero = { ...HERO, ...(retro.hero || {}) };
   const { data, mine } = copy;
   const { trip, stages, days } = data;
   const layout = atlasLayout(stages, days);
@@ -21,14 +32,14 @@ export default function AtlasTrip({ original, retro }) {
 
   return (
     <div className="itinerary-shell route-atlas travel-mode-after share-atlas">
-      <Hero trip={trip} stages={stages} retro={retro} />
+      <Hero trip={trip} stages={stages} retro={retro} hero={hero} />
       {notes && (
         <section className="share-atlas-notes" aria-label="存的修改">
-          <CopyNotes copy={copy} tripId="au2026" />
+          <CopyNotes copy={copy} tripId={tripId} />
         </section>
       )}
-      <RetroSummary retro={retro} mine={mine} />
-      <RouteManifest layout={layout} />
+      <RetroSummary retro={retro} mine={mine} guide={pages.guide} />
+      <RouteManifest layout={layout} hero={hero} />
       <section className="day-jump route-jump" aria-label="快速跳转">
         {days.map((day) => <a key={day.id} href={`#${day.id}`}>{day.label}</a>)}
       </section>
@@ -57,15 +68,15 @@ export default function AtlasTrip({ original, retro }) {
           <p>在“改行程”里可以改每一天的标题和每一步、加一步、删一步，也能导出文字版。改动只存在这台手机或电脑上，这一页也会显示改过的样子。</p>
         </div>
         <div className="share-atlas-cta-links">
-          <Link href="/au2026/days" className="post-trip-primary">改行程</Link>
-          <Link href="/au2026/guide">看攻略</Link>
+          <Link href={pages.days} className="post-trip-primary">改行程</Link>
+          <Link href={pages.guide}>看攻略</Link>
         </div>
       </section>
     </div>
   );
 }
 
-function Hero({ trip, stages, retro }) {
+function Hero({ trip, stages, retro, hero }) {
   return (
     <header className="itinerary-hero route-hero">
       {trip.coverImageUrl && <><Image className="itinerary-hero-image" src={trip.coverImageUrl} alt={trip.coverImageAlt || ""} fill loading="eager" priority sizes="(max-width: 1180px) 100vw, 1180px" /><span className="illustration-tag">示意图</span></>}
@@ -77,8 +88,7 @@ function Hero({ trip, stages, retro }) {
         </h1>
         <div className="hero-meta">
           <span>{trip.dates}</span>
-          <span>两对夫妻 · 4 人</span>
-          <span>城市风光 · 海岸自驾 · 大堡礁</span>
+          {hero.meta.map((item) => <span key={item}>{item}</span>)}
         </div>
         <div className="hero-route-strip" aria-label="行程阶段">
           {stages.map((stage) => <span key={stage.id}>{stage.title}</span>)}
@@ -93,7 +103,7 @@ function Hero({ trip, stages, retro }) {
   );
 }
 
-function RetroSummary({ retro, mine }) {
+function RetroSummary({ retro, mine, guide }) {
   return (
     <section className="share-retro" aria-label="这一趟的总结">
       <div className="share-retro-head">
@@ -144,23 +154,23 @@ function RetroSummary({ retro, mine }) {
       </div>
 
       <p className="share-retro-more">
-        攻略里有更细的：<Link href="/au2026/guide#s-出发前">出发前</Link> · <Link href="/au2026/guide#s-取车和上路">取车和上路</Link> · <Link href="/au2026/guide#s-花销">花销和要提前订的</Link> · <Link href="/au2026/guide#s-清单">出发前清单</Link>
+        攻略里有更细的：<Link href={`${guide}#s-出发前`}>出发前</Link> · <Link href={`${guide}#s-取车和上路`}>取车和上路</Link> · <Link href={`${guide}#s-花销`}>花销和要提前订的</Link> · <Link href={`${guide}#s-清单`}>出发前清单</Link>
       </p>
     </section>
   );
 }
 
-function RouteManifest({ layout }) {
+function RouteManifest({ layout, hero }) {
   const bookendDays = [...layout.out, ...layout.home];
   return (
     <section className="route-manifest" aria-label="路线总览">
       <div className="manifest-lead">
-        <span>16 天路线</span>
+        <span>{hero.span}</span>
         <h2>每天怎么走</h2>
-        <p>按阶段看每天去哪、住哪、吃什么，每天都附了经验。</p>
+        <p>{hero.lead}</p>
       </div>
       <div className="manifest-stages">
-        <article className="manifest-stage manifest-bookends">
+        {bookendDays.length > 0 && <article className="manifest-stage manifest-bookends">
           <span>出发 / 返程</span>
           <h3>国内往返</h3>
           <p>{bookendDays.map((day) => day.city).join(" → ")}</p>
@@ -169,7 +179,7 @@ function RouteManifest({ layout }) {
               <a key={day.id} href={`#${day.id}`}><strong>{day.label}</strong><small>{formatShortDate(day)}</small></a>
             ))}
           </div>
-        </article>
+        </article>}
         {layout.stages.map(({ stage, days: stageDays }, index) => {
           return (
             <article className={`manifest-stage stage-tone-${index + 1}`} key={stage.id}>
@@ -343,7 +353,8 @@ function DayExecutionGrid({ timeline }) {
 // Where we slept, how we got around and what needed a ticket that day.
 function DayDocket({ day }) {
   const items = [
-    { id: "lodging", label: "住哪", title: day.lodging && day.lodging !== "-" ? day.lodging : "飞机上", detail: day.lodging && day.lodging !== "-" ? "点开看地图" : "这天回程", href: day.lodgingResource?.url || "" },
+    // A day with no stay: the flight home, or (`lodgingNote`) the day a drive ends, like the Great Ocean Road's last day.
+    { id: "lodging", label: "住哪", title: day.lodging && day.lodging !== "-" ? day.lodging : day.lodgingNote || "飞机上", detail: day.lodging && day.lodging !== "-" ? "点开看地图" : day.lodgingNote ? "这条路线到这里结束" : "这天回程", href: day.lodgingResource?.url || "" },
     { id: "transport", label: "怎么走", title: day.transport || "", detail: day.leaveBy || "", href: day.primaryResource?.url || "" },
     { id: "ticket", label: "门票和团", title: day.ticketResource && day.ticketResource.type !== "note" ? day.ticketResource.title : "这天不用买票", detail: day.ticketResource && day.ticketResource.type !== "note" ? "要提前订" : "到了再说", href: day.ticketResource?.type !== "note" ? day.ticketResource?.url || "" : "" },
   ];
