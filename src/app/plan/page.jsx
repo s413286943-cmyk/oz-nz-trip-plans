@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import FeedbackLink from "@/components/FeedbackLink";
 import RouteBuilder from "@/components/RouteBuilder";
 import au2026 from "@data/au2026.json";
 import nz from "@data/nz.json";
@@ -17,6 +18,7 @@ export default function PlanPage() {
       </header>
       <main className="nz-main">
         <RouteBuilder library={places} sources={{ nz, au2026 }} />
+        <FeedbackLink />
       </main>
     </div>
   );

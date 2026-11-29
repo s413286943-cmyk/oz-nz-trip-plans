@@ -2,6 +2,7 @@ import path from "node:path";
 
 import Link from "next/link";
 
+import FeedbackLink from "@/components/FeedbackLink";
 import { loadGuide } from "@/lib/guide";
 import { pageMeta } from "@/lib/meta";
 
@@ -31,6 +32,7 @@ export default function MethodPage() {
             照这些做法排一条：<Link href="/plan">开始排路线</Link>。
           </p>
         </article>
+        <FeedbackLink />
       </main>
     </div>
   );

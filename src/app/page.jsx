@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import au2026 from "@data/au2026.json";
 import nz from "@data/nz.json";
+import FeedbackLink from "@/components/FeedbackLink";
 import HomeResume from "@/components/HomeResume";
 import { ROUTE_CARDS, ROUTE_PAGES } from "@/lib/routes";
 
@@ -68,6 +69,7 @@ export default function Home() {
         </section>
 
         <footer className="share-footer">
+          <FeedbackLink />
           <p>个人参考随意用，转载请注明出处。地点、价格和营业时间以出发时的官网为准。</p>
           <p>排的路线、改的行程和清单都只存在这台设备上，不会上传。取天气预报时，各地的位置会发给 Open-Meteo，方案的日子不发；网站托管平台可能统计页面的打开次数。</p>
         </footer>

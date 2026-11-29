@@ -2318,6 +2318,46 @@ body:has(.share-light) {
   margin: 24px auto 0;
 }
 
+/* "提意见": a plain link out to the comment form, at the foot of every page. */
+.share-feedback {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  width: min(640px, calc(100% - 32px));
+  margin: 24px auto 8px;
+  color: var(--nz-faint);
+  font-size: 12px;
+}
+
+.share-footer .share-feedback {
+  width: auto;
+  margin: 0 0 12px;
+}
+
+.share-feedback a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--nz-line);
+  border-radius: 999px;
+  color: var(--nz-text);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.share-feedback a:hover,
+.share-feedback a:focus-visible {
+  border-color: var(--nz-soft);
+}
+
+@media print {
+  .share-feedback {
+    display: none;
+  }
+}
+
 @media print {
   .share-map-note {
     display: none !important;

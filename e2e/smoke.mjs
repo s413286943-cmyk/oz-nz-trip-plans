@@ -96,6 +96,8 @@ try {
     check(!wide, `${route} has no sideways scroll on a phone`);
     check(!/(确认号|订位号|订单号)\s*[A-Z0-9]{4,}/.test(text), `${route} shows no booking numbers`);
     if (route.startsWith("/nz")) check(!/\b20[2-9]\d\b|\b\d{1,2}\/\d{1,2}\b|\d+\s*月\s*\d+\s*日/.test(text), `${route} is written by day number`);
+    const feedback = await page.getByRole("link", { name: "提意见" }).evaluateAll((links) => links.map((link) => [link.getAttribute("href"), link.target, link.rel]));
+    check(feedback.length === 1 && /^https:\/\/[a-z0-9]+\.jsjform\.com\/f\/[A-Za-z0-9]+$/.test(feedback[0][0]) && feedback[0][1] === "_blank" && /noreferrer/.test(feedback[0][2]), `${route} has one 提意见 link to the form, in a new tab, with no referrer`);
     // Pictures the browser has finished with must have loaded (a refused or broken one ends with no pixels);
     // the ones above the fold are waited for.
     const settled = await page.waitForFunction(() => [...document.images].filter((img) => img.loading !== "lazy").every((img) => img.complete), null, { timeout: 10000 }).then(() => true, () => false);

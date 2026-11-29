@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import FeedbackLink from "@/components/FeedbackLink";
+
 export const TRIP_TABS = {
   nz: [
     { id: "schedule", href: "/nz", label: "行程" },
@@ -45,7 +47,7 @@ export default function TripFrame({ trip, view, wide = false, children }) {
           </Link>
         ))}
       </nav>
-      {wide ? <main className="share-wide">{children}{note}</main> : <main className="nz-main">{children}{note}</main>}
+      {wide ? <main className="share-wide">{children}{note}<FeedbackLink /></main> : <main className="nz-main">{children}{note}<FeedbackLink /></main>}
     </div>
   );
 }
