@@ -88,7 +88,7 @@ try {
   check(nzHtml.includes(nz.version), `/nz serves data version ${nz.version}`);
 
   const linked = new Set();
-  for (const route of ["/", "/plan", "/method", "/nz", "/nz/dining", "/nz/prep", "/nz/costs", "/au2026", "/au2026/guide", "/au2026/days", "/gor", "/gor/guide", "/gor/days", "/mine", "/mine/budget", "/mine/prep"]) {
+  for (const route of ["/", "/plan", "/method", "/nz", "/nz/te-anau", "/nz/dining", "/nz/prep", "/nz/costs", "/au2026", "/au2026/guide", "/au2026/days", "/gor", "/gor/guide", "/gor/days", "/mine", "/mine/budget", "/mine/prep"]) {
     const response = await page.goto(`${base}${route}`);
     const text = await page.locator("body").innerText();
     const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -238,6 +238,12 @@ try {
   check(await page.locator("#dining-d1").innerText().then((text) => text.length > 0), "dining page follows the edited copy");
 
   // Checklist ticks stay on this device.
+  await page.goto(`${base}/nz/te-anau`);
+  await page.locator("#day-d2 .nz-day-head").click();
+  check(await page.locator("#day-d2 .nz-timeline").getByText("Milford Sound", { exact: true }).isVisible(), "the Te Anau page opens its Milford day");
+  check(await page.locator('a[href="/plan?from=te-anau"]').count() >= 1, "the Te Anau page leads to 排路线 with that route");
+  check((await page.locator(".nz-tabs").evaluate((element) => element.scrollWidth - element.clientWidth)) <= 0, "five tabs fit on a phone");
+
   await page.goto(`${base}/nz/prep`);
   await page.locator(".nz-check label").first().click();
   await page.reload();

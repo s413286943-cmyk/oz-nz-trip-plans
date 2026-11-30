@@ -5,6 +5,7 @@ import FeedbackLink from "@/components/FeedbackLink";
 export const TRIP_TABS = {
   nz: [
     { id: "schedule", href: "/nz", label: "行程" },
+    { id: "te-anau", href: "/nz/te-anau", label: "Te Anau" },
     { id: "dining", href: "/nz/dining", label: "吃什么" },
     { id: "prep", href: "/nz/prep", label: "清单" },
     { id: "costs", href: "/nz/costs", label: "花销" },
@@ -41,7 +42,7 @@ const MAP_NOTE = <p className="share-fine share-map-note">页面里的「地图�
 
 export default function TripFrame({ trip, view, wide = false, children }) {
   const [name, dates] = TRIP_LABELS[trip];
-  const note = ["schedule", "dining", "atlas", "guide"].includes(view) ? MAP_NOTE : null;
+  const note = ["schedule", "te-anau", "dining", "atlas", "guide"].includes(view) ? MAP_NOTE : null;
   return (
     <div className={`nz nz-view-${view} share-trip-${trip}${LIGHT_TRIPS.has(trip) ? " share-light" : ""}`}>
       <header className="nz-top share-top">

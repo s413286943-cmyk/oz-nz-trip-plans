@@ -1,0 +1,1020 @@
+{
+  "version": "9947a08e2d6e",
+  "title": "Te Anau 和 Milford 走法",
+  "intro": "从 Wānaka 往西南去 Te Anau 住两晚，中间一整天坐大巴加游船看 Milford Sound，第三天到皇后镇。和去但尼丁的三天二选一，前后的行程都不用动。",
+  "compare": [
+    {
+      "label": "选这条得到什么",
+      "text": "看到 Milford 的峡湾、瀑布和沿途的冰川谷，中间那天不用自己开车。"
+    },
+    {
+      "label": "选这条会错过什么",
+      "text": "奥塔哥半岛的信天翁、海狮和黄眼企鹅，还有但尼丁老城。"
+    },
+    {
+      "label": "开车",
+      "text": "第一天约 3.5–4.5 小时，第三天约 2–2.5 小时，比去但尼丁来回各约 4 小时轻松。"
+    },
+    {
+      "label": "要提前想好的",
+      "text": "Milford Road 可能因暴雨、落石或雪崩风险临时封路，大巴和游船会取消。只住两晚没有换天的余地，时间够就多住一晚。"
+    },
+    {
+      "label": "花多少",
+      "text": "Te Anau 镇上的住处每晚约 NZ$240，大巴加游船两人约 NZ$578。"
+    }
+  ],
+  "trip": {
+    "title": "Te Anau 和 Milford 走法"
+  },
+  "days": [
+    {
+      "id": "d1",
+      "label": "D1",
+      "city": "Wānaka → Crown Range → Arrowtown → Kingston → Te Anau",
+      "base": "Te Anau",
+      "title": "翻Crown Range、经Arrowtown去Te Anau",
+      "focus": "完成最长的一次南岛转场，为Milford留足体力。",
+      "lodging": "Te Anau 的住处",
+      "lodgingStatus": "",
+      "climateNote": "Central Otago晴热干燥；Te Anau约9–19°C，Fiordland多雨、云层变化快。",
+      "clothingNote": "车上备外套和雨具；到Te Anau后气温明显降低；带驱蚊液防沙蝇。",
+      "coverImageUrl": "/nz/te-anau-1.jpg",
+      "coverImageAlt": "翻Crown Range、经Arrowtown去Te Anau",
+      "cityImageUrl": "/nz/city-te-anau.jpg",
+      "transport": "自驾 · 纯驾驶约3.5–4.5小时",
+      "leaveBy": "09:00左右出发；上午退房",
+      "notes": [
+        {
+          "label": "住宿",
+          "text": "Te Anau 的住处，下午入住。"
+        },
+        {
+          "label": "驾驶安排",
+          "text": "纯驾驶约3.5–4.5小时，加Arrowtown午餐和停靠留5–6小时；抵达时间随休息调整。"
+        },
+        {
+          "label": "坏天气",
+          "text": "起雾、大风或下雨时别翻Crown Range，改走Cromwell（导航里有备选链接），从Frankton起两条路一样。"
+        }
+      ],
+      "lodgingResource": {
+        "id": "r-3f7df88979",
+        "title": "Te Anau 的住处",
+        "type": "map",
+        "url": "https://www.google.com/maps/search/?api=1&query=Te+Anau%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "primaryResource": {
+        "id": "r-a0b77e1bd9",
+        "title": "第一段经Crown Range、Arrowtown到Frankton",
+        "type": "map",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cardrona+Hotel%2C+Cardrona%2C+New+Zealand%7CCrown+Range+Summit%2C+New+Zealand%7CArrowtown%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "导航07"
+      },
+      "ticketResource": {
+        "id": "r-7782abda5a",
+        "title": "当天无固定票券",
+        "type": "note",
+        "url": "",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "每日明确票券状态"
+      },
+      "drive": {
+        "id": "r-01231a7005",
+        "dayId": "d1",
+        "title": "Wānaka经Crown Range、Arrowtown → Te Anau",
+        "duration": "09:00左右出发；纯驾驶约3.5–4.5小时，加Arrowtown午餐和停靠留5–6小时，入住后不再远行。",
+        "sequence": "镇外住处 → Cardrona Valley Road / Cardrona → Crown Range Summit → Arrow Junction / Arrowtown → SH6 / Frankton → Kingston → Five Rivers → SH97 / Mossburn → SH94 / Te Anau → Te Anau 镇上",
+        "notes": "导航时把Cardrona、Arrowtown设为途经点，否则手机可能改走Cromwell。Crown Range是新西兰最高的铺装主干道之一（约1,076米），Queenstown一侧连续急弯；起雾、大风或下雨时改走备选的Cromwell路线（经Kawarau Gorge到Frankton，多约50公里、20–30分钟）。Frankton补油后继续南下，皇后镇中心留到住皇后镇那天。",
+        "legs": [
+          {
+            "sortOrder": 10,
+            "segment": "Wānaka → Cardrona → Crown Range Summit",
+            "driveTime": "约40–50分钟",
+            "stopNote": "山顶观景停车场短停10–15分钟；Cardrona Hotel可顺路拍照。"
+          },
+          {
+            "sortOrder": 20,
+            "segment": "Crown Range → Arrowtown → Frankton",
+            "driveTime": "约30–40分钟（含绕进Arrowtown）",
+            "stopNote": "下山急弯慢行；Arrowtown按标识停车，午餐60–90分钟；Frankton加油。"
+          },
+          {
+            "sortOrder": 30,
+            "segment": "Frankton → Kingston",
+            "driveTime": "约40–50分钟",
+            "stopNote": "湖边短休息10–20分钟；今天以转场为主。"
+          },
+          {
+            "sortOrder": 40,
+            "segment": "Kingston → Five Rivers → Mossburn → Te Anau",
+            "driveTime": "约1.5–2小时",
+            "stopNote": "Five Rivers转SH97，Mossburn接SH94；不必默认绕到Lumsden。"
+          },
+          {
+            "sortOrder": 50,
+            "segment": "Te Anau → Te Anau 镇上",
+            "driveTime": "镇内短距离",
+            "stopNote": "下午入住，随后买翌日路餐。"
+          }
+        ],
+        "resources": [
+          {
+            "id": "r-a0b77e1bd9",
+            "title": "第一段经Crown Range、Arrowtown到Frankton",
+            "type": "map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cardrona+Hotel%2C+Cardrona%2C+New+Zealand%7CCrown+Range+Summit%2C+New+Zealand%7CArrowtown%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "导航07"
+          },
+          {
+            "id": "r-91f60433d3",
+            "title": "第二段Frankton到Te Anau",
+            "type": "map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=Te+Anau%2C+New+Zealand&travelmode=driving&waypoints=Kingston%2C+Otago%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CMossburn%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "导航07"
+          },
+          {
+            "id": "r-bc8a15840e",
+            "title": "备选：经Cromwell到Frankton",
+            "type": "map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cromwell+Heritage+Precinct%2C+Cromwell%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "导航07"
+          },
+          {
+            "id": "r-d9809c187d",
+            "title": "NZTA Five Rivers路口资料",
+            "type": "official",
+            "url": "https://www.nzta.govt.nz/driving-skills/safe-driving-habits/following-speed-limits/state-highway-speed-management/speed-limit-reviews-under-the-2024-rule/targeted-speed-limit-reviews-canterbury-west-coast-southland/sh6-five-riverssh97-isz-approved-speed-limit-change-100kmh-100-60kmh-variable",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "NZTA"
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "dayId": "d1",
+          "sortOrder": 10,
+          "period": "09:00左右",
+          "place": "Wānaka → Cardrona → Crown Range",
+          "activity": "退房出发，沿Cardrona Valley Road经Cardrona小镇（在老 Cardrona Hotel 门口停一下拍照）翻Crown Range；山顶观景点短停，下山到 Arrow Junction。",
+          "highlight": "最长转场日",
+          "tip": "下山一侧连续急弯，低速档慢下。",
+          "choice": "路线 A · 翻 Crown Range",
+          "miss": "Cromwell 那条更好开的路；Crown Range 下山急弯多，开车更累。",
+          "resources": [
+            {
+              "id": "r-a0b77e1bd9",
+              "title": "第一段经Crown Range、Arrowtown到Frankton",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cardrona+Hotel%2C+Cardrona%2C+New+Zealand%7CCrown+Range+Summit%2C+New+Zealand%7CArrowtown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "导航07"
+            }
+          ],
+          "id": "d1-10"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 12,
+          "period": "09:00左右",
+          "place": "Wānaka → Cromwell → Kawarau 峡谷",
+          "activity": "起雾、大风或下雨就走这条：经 Cromwell 和 Kawarau 峡谷到 Arrow Junction，多约 50 公里、20–30 分钟，照样去 Arrowtown；没去过 Cromwell 的话，可以在 Old Cromwell 老街停一下。",
+          "highlight": "坏天气改道",
+          "tip": "",
+          "choice": "路线 B · 经 Cromwell",
+          "miss": "Crown Range 山顶观景和 Cardrona 小镇。",
+          "resources": [
+            {
+              "id": "r-bc8a15840e",
+              "title": "备选：经Cromwell到Frankton",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cromwell+Heritage+Precinct%2C+Cromwell%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "导航07"
+            }
+          ],
+          "id": "d1-12"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 15,
+          "period": "上午 · 约 15 分钟",
+          "place": "Kawarau Bridge 蹦极点",
+          "activity": "老吊桥上看人蹦极，免费停车、免费看，有咖啡和洗手间。走 A 线从 Arrow Junction 往东多开约 5 分钟；走 B 线会直接路过。",
+          "highlight": "看蹦极",
+          "tip": "营业约 9:30–16:00，以当天为准。",
+          "choice": "可加 · 看蹦极",
+          "miss": "到 Te Anau 晚 20–30 分钟。",
+          "resources": [
+            {
+              "id": "r-0032708378",
+              "title": "Kawarau Bridge 蹦极中心",
+              "type": "official",
+              "url": "https://www.bungy.co.nz/queenstown/kawarau-bungy-centre/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "AJ Hackett"
+            }
+          ],
+          "id": "d1-15"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 20,
+          "period": "上午后段至中午",
+          "place": "Arrowtown",
+          "activity": "Arrowtown老街散步、午餐或咖啡，约60–90分钟；之后到Frankton加油。",
+          "highlight": "淘金小镇午餐",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-68dbbc27ac",
+              "title": "Arrowtown",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Arrowtown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d1-20"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 22,
+          "period": "午饭前后 · 约 40 分钟",
+          "place": "Arrowtown 华人淘金者遗址",
+          "activity": "从主街走 5 分钟到河边的 Chinese Settlement：19 世纪华人淘金者住过的石屋和 Ah Lum's Store，边走边看说明，最多 40 分钟。免费。",
+          "highlight": "华人淘金史",
+          "tip": "Ah Lum's Store 每天开放，具体时间以当天为准。",
+          "choice": "可加 · 华人淘金者遗址",
+          "miss": "Arrowtown 主街逛街、喝咖啡的时间。",
+          "resources": [
+            {
+              "id": "r-6bc883edf0",
+              "title": "Arrowtown Chinese Settlement",
+              "type": "official",
+              "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/arrowtown-area/things-to-do/arrowtown-chinese-settlement/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "DOC"
+            }
+          ],
+          "id": "d1-22"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 30,
+          "period": "中午至下午",
+          "place": "Kingston → Five Rivers → Mossburn",
+          "activity": "经Kingston、Five Rivers、Mossburn到Te Anau；Kingston湖边短停，分段休息。",
+          "highlight": "分段休息",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-91f60433d3",
+              "title": "第二段Frankton到Te Anau",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=Te+Anau%2C+New+Zealand&travelmode=driving&waypoints=Kingston%2C+Otago%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CMossburn%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "导航07"
+            }
+          ],
+          "id": "d1-30"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 40,
+          "period": "15:00–16:30左右",
+          "place": "Te Anau",
+          "activity": "入住，购买翌日路餐、看一眼明早RealNZ的集合点。",
+          "highlight": "为Milford准备",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-3f7df88979",
+              "title": "Te Anau 的住处",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Te+Anau%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-f8b6323430",
+              "title": "RealNZ Visitor Centre",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "集合点"
+            }
+          ],
+          "id": "d1-40"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 50,
+          "period": "17:30",
+          "place": "Te Anau镇上",
+          "activity": "早点吃晚饭。",
+          "highlight": "",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [],
+          "id": "d1-50"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 60,
+          "period": "傍晚",
+          "place": "Te Anau Lakefront",
+          "activity": "沿Lakefront Drive散步，湖岸朝西，看日落落在湖上，看完回去早点睡。",
+          "highlight": "湖上日落",
+          "tip": "明早09:15去Milford报到。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-7471fd434e",
+              "title": "到 RealNZ 集合点",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand&travelmode=walking",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "步行"
+            }
+          ],
+          "id": "d1-60"
+        },
+        {
+          "dayId": "d1",
+          "sortOrder": 90,
+          "period": "饮食",
+          "place": "Wānaka / Arrowtown / Te Anau",
+          "activity": "早餐：Wānaka；午餐：Arrowtown；晚餐：17:30在Te Anau镇上",
+          "highlight": "",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [],
+          "id": "d1-90"
+        }
+      ],
+      "dayNumber": 1
+    },
+    {
+      "id": "d2",
+      "label": "D2",
+      "city": "Te Anau ↔ Milford Sound",
+      "base": "Te Anau",
+      "title": "Milford Sound大巴与游船日",
+      "focus": "把这一天交给RealNZ，坐在车窗和船边看峡湾。",
+      "lodging": "Te Anau 的住处",
+      "lodgingStatus": "",
+      "climateNote": "Milford Sound全年多雨，约8–17°C，船头风大、水雾重。",
+      "clothingNote": "防水外套＋保暖层、防滑鞋、驱蚊液；雨天瀑布反而更壮观。",
+      "coverImageUrl": "/nz/te-anau-2.jpg",
+      "coverImageAlt": "Milford Sound大巴与游船日",
+      "cityImageUrl": "/nz/city-te-anau.jpg",
+      "transport": "RealNZ大巴＋游船",
+      "leaveBy": "09:15到前台，09:30前完成报到",
+      "notes": [
+        {
+          "label": "住宿",
+          "text": "Te Anau 的住处，第二晚。"
+        },
+        {
+          "label": "天气",
+          "text": "暴雨、落石时Milford Road（SH94）会临时封路，RealNZ可能取消或改期。前一晚和当天早上看RealNZ通知；若取消，按时间线里的“雨天备选”在 Te Anau 走走，不临时补订其他项目。"
+        },
+        {
+          "label": "沙蝇",
+          "text": "Milford码头和Te Anau湖边沙蝇多，叮咬会痒好几天；下车前喷驱蚊液，长袖长裤更稳。"
+        },
+        {
+          "label": "集合",
+          "text": "09:15到前台；有行李或下雨时打车提前到。不含午餐。"
+        },
+        {
+          "label": "路上看什么",
+          "text": "Eglinton Valley 的草谷、Mirror Lakes、Homer Tunnel 两侧的 U 形冰川谷和花岗岩山壁。在哪儿停由司机安排；Lake Gunn 森林步道要自己开车才走得了，这条走法不排。"
+        }
+      ],
+      "lodgingResource": {
+        "id": "r-3f7df88979",
+        "title": "Te Anau 的住处",
+        "type": "map",
+        "url": "https://www.google.com/maps/search/?api=1&query=Te+Anau%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "primaryResource": {
+        "id": "r-f8b6323430",
+        "title": "RealNZ Visitor Centre",
+        "type": "map",
+        "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "集合点"
+      },
+      "ticketResource": {
+        "id": "r-5fae72ce4a",
+        "title": "RealNZ Te Anau 往返大巴＋Milford游船",
+        "type": "booking",
+        "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "09:30前报到，09:50–17:00"
+      },
+      "drive": null,
+      "blocks": [
+        {
+          "dayId": "d2",
+          "sortOrder": 10,
+          "period": "08:00左右",
+          "place": "Te Anau",
+          "activity": "早餐，带好防水外套、保暖层、防滑鞋、路餐和饮水。",
+          "highlight": "装备检查",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [],
+          "id": "d2-10"
+        },
+        {
+          "dayId": "d2",
+          "sortOrder": 20,
+          "period": "09:15左右到，09:30前完成报到",
+          "place": "RealNZ Visitor Centre",
+          "activity": "RealNZ Visitor Centre前台，85 Lakefront Drive, Te Anau。",
+          "highlight": "集合",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-f8b6323430",
+              "title": "RealNZ Visitor Centre",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "集合点"
+            },
+            {
+              "id": "r-7471fd434e",
+              "title": "到 RealNZ 集合点",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand&travelmode=walking",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "步行"
+            }
+          ],
+          "id": "d2-20"
+        },
+        {
+          "dayId": "d2",
+          "sortOrder": 30,
+          "period": "09:50–17:00",
+          "place": "Milford Sound",
+          "activity": "Te Anau 往返大巴＋Milford特色游船，2成人。以运营商安排的沿途停靠为准。",
+          "highlight": "峡湾",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-5fae72ce4a",
+              "title": "RealNZ Te Anau 往返大巴＋Milford游船",
+              "type": "booking",
+              "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "09:30前报到，09:50–17:00"
+            }
+          ],
+          "id": "d2-30"
+        },
+        {
+          "dayId": "d2",
+          "sortOrder": 35,
+          "period": "Milford 取消时",
+          "place": "Te Anau 湖边 · 鸟类保护区 · Kepler 湖边段",
+          "activity": "沿湖往南走到 Punanga Manu o Te Anau 鸟类保护区（日出到日落开放，免费，欢迎捐款），再到 Kepler Track 停车场，走一段湖边林间步道到 Dock Bay，往返约 1 小时。",
+          "highlight": "雨天备选",
+          "tip": "DOC 讲解团每天 10:30，每人约 NZ$10，在 DOC 游客中心买票，以当天为准。",
+          "choice": "雨天备选",
+          "miss": "Milford 峡湾和整条 Milford Road。",
+          "resources": [
+            {
+              "id": "r-715ed9d989",
+              "title": "Punanga Manu o Te Anau 鸟类保护区",
+              "type": "official",
+              "url": "https://www.doc.govt.nz/teanaubirdsanctuary",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "DOC"
+            },
+            {
+              "id": "r-fe7d4a5f9f",
+              "title": "DOC：游客中心到 Kepler Track 停车场",
+              "type": "official",
+              "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/visitor-centre-to-kepler-track-carpark-walk",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "DOC"
+            }
+          ],
+          "id": "d2-35"
+        },
+        {
+          "dayId": "d2",
+          "sortOrder": 40,
+          "period": "晚上",
+          "place": "The Redcliff",
+          "activity": "回镇上在 The Redcliff 吃晚饭，两人，12 Mokonui Street。Milford 约 17:00 回来，先回住处歇一下。",
+          "highlight": "晚饭",
+          "tip": "桌子保留 15 分钟，晚到先打电话 03 249 7431。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-44b13f5a55",
+              "title": "The Redcliff",
+              "type": "restaurant",
+              "url": "https://theredcliff.co.nz/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": ""
+            }
+          ],
+          "id": "d2-40"
+        },
+        {
+          "dayId": "d2",
+          "sortOrder": 50,
+          "period": "饭后",
+          "place": "Te Anau Lakefront",
+          "activity": "饭后沿湖边走走，看湖上日落，然后回住宿。",
+          "highlight": "饭后散步",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-7471fd434e",
+              "title": "到 RealNZ 集合点",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand&travelmode=walking",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "步行"
+            }
+          ],
+          "id": "d2-50"
+        },
+        {
+          "dayId": "d2",
+          "sortOrder": 90,
+          "period": "饮食",
+          "place": "路餐 / The Redcliff",
+          "activity": "早餐：住宿/镇上；午餐：自备路餐，船上饮品小吃可刷卡购买；晚餐：The Redcliff",
+          "highlight": "",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [],
+          "id": "d2-90"
+        }
+      ],
+      "dayNumber": 2
+    },
+    {
+      "id": "d3",
+      "label": "D3",
+      "city": "Te Anau → Kingston → Queenstown",
+      "base": "Queenstown",
+      "title": "从 Te Anau 到皇后镇，傍晚坐缆车",
+      "focus": "中午到 Frankton，有空就在 Kelvin 半岛沿湖走一圈，傍晚坐缆车看皇后镇。",
+      "lodging": "皇后镇 Frankton 一带的住处",
+      "lodgingStatus": "",
+      "climateNote": "Queenstown约10–24°C，晴天干燥、紫外线强，傍晚转凉。",
+      "clothingNote": "夏装＋晚间外套；湖边带驱蚊液。",
+      "coverImageUrl": "/nz/d12.jpg",
+      "coverImageAlt": "从 Te Anau 到皇后镇，傍晚坐缆车",
+      "cityImageUrl": "/nz/city-queenstown.jpg",
+      "transport": "自驾 · 纯驾驶约2–2.5小时",
+      "leaveBy": "09:30左右出发；提前到缆车站",
+      "notes": [
+        {
+          "label": "住宿",
+          "text": "皇后镇 Frankton 一带的住处，下午入住。"
+        },
+        {
+          "label": "进城",
+          "text": "坐缆车、吃晚饭都开车往返，停 Boundary Street 停车场（按小时收费），走到缆车站和餐厅都在 10 分钟内。傍晚车位紧，提前出门；满了就找附近有收费标识的车位，不停路边禁停区。开车的人不喝酒。"
+        }
+      ],
+      "lodgingResource": {
+        "id": "r-1348f237f1",
+        "title": "皇后镇 Frankton 一带的住处",
+        "type": "map",
+        "url": "https://www.google.com/maps/search/?api=1&query=Frankton%2C+Queenstown%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "Google Maps"
+      },
+      "primaryResource": {
+        "id": "r-64ef1a04e4",
+        "title": "完整路线到皇后镇",
+        "type": "map",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Mossburn%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CKingston%2C+Otago%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "导航08"
+      },
+      "ticketResource": {
+        "id": "r-c87ec07e4f",
+        "title": "Skyline缆车＋Luge 3圈",
+        "type": "booking",
+        "url": "https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown%2C+Brecon+Street%2C+Queenstown%2C+New+Zealand",
+        "imageUrl": "",
+        "imageAlt": "",
+        "sourceNote": "两人 ¥644"
+      },
+      "drive": {
+        "id": "r-ec2226647e",
+        "dayId": "d3",
+        "title": "Te Anau → 皇后镇",
+        "duration": "09:30左右出发；纯驾驶约2–2.5小时，12:00–13:00到Frankton；Kelvin半岛步道后下午入住，开车进城坐缆车。",
+        "sequence": "Te Anau 镇上 → SH94 / Mossburn → SH97 / Five Rivers → SH6 / Kingston → Frankton → Kelvin Heights → Frankton 一带",
+        "notes": "进城坐缆车、吃晚饭开车，停 Boundary Street 停车场。",
+        "legs": [
+          {
+            "sortOrder": 10,
+            "segment": "Te Anau → Mossburn / Five Rivers",
+            "driveTime": "约50–65分钟",
+            "stopNote": "需要时短休息，按SH97接SH6北行。"
+          },
+          {
+            "sortOrder": 20,
+            "segment": "Five Rivers → Kingston",
+            "driveTime": "约30–40分钟",
+            "stopNote": "湖边短停；来的路上已经看过就只歇一下。"
+          },
+          {
+            "sortOrder": 30,
+            "segment": "Kingston → Frankton",
+            "driveTime": "约40–50分钟",
+            "stopNote": "Frankton一带午餐，停商场或有标识的车位。"
+          },
+          {
+            "sortOrder": 40,
+            "segment": "Frankton → Kelvin Heights",
+            "driveTime": "约10分钟",
+            "stopNote": "停Peninsula Road / Grove Lane附近的公共车位，走雕塑环线约1小时。"
+          },
+          {
+            "sortOrder": 50,
+            "segment": "Kelvin Heights → Frankton 一带",
+            "driveTime": "约10–15分钟",
+            "stopNote": "回到 Frankton 一带的住处。缆车站在市中心 Brecon Street，开车进城，停 Boundary Street 停车场。"
+          }
+        ],
+        "resources": [
+          {
+            "id": "r-64ef1a04e4",
+            "title": "完整路线到皇后镇",
+            "type": "map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Mossburn%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CKingston%2C+Otago%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "导航08"
+          },
+          {
+            "id": "r-5460eb1471",
+            "title": "Kelvin Heights 雕塑环线起点",
+            "type": "map",
+            "url": "https://www.google.com/maps/search/?api=1&query=Peninsula+Road+and+Grove+Lane%2C+Kelvin+Heights%2C+Queenstown%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "Google Maps"
+          },
+          {
+            "id": "r-1348f237f1",
+            "title": "皇后镇 Frankton 一带的住处",
+            "type": "map",
+            "url": "https://www.google.com/maps/search/?api=1&query=Frankton%2C+Queenstown%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "Google Maps"
+          },
+          {
+            "id": "r-7495d6cf21",
+            "title": "QLDC停车地图与规则",
+            "type": "official",
+            "url": "https://www.qldc.govt.nz/parking",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "QLDC"
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "dayId": "d3",
+          "sortOrder": 10,
+          "period": "09:30左右",
+          "place": "Te Anau → Kingston",
+          "activity": "Te Anau退房出发。",
+          "highlight": "",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-64ef1a04e4",
+              "title": "完整路线到皇后镇",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Mossburn%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CKingston%2C+Otago%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "导航08"
+            }
+          ],
+          "id": "d3-10"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 20,
+          "period": "12:00–13:00",
+          "place": "Frankton",
+          "activity": "经Kingston到皇后镇附近，在Frankton一带吃午饭，不进市中心。",
+          "highlight": "午餐",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-7fe8af0eaf",
+              "title": "Frankton / Remarkables Park",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Remarkables+Park%2C+Frankton%2C+Queenstown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d3-20"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 30,
+          "period": "13:15–14:30",
+          "place": "Kelvin Peninsula Sculpture Trail",
+          "activity": "Kelvin Heights湖畔雕塑环线，绕高尔夫球场约3.5km、1小时，平路好走，对岸是Walter Peak和皇后镇。",
+          "highlight": "湖畔雕塑步道",
+          "tip": "起点在Peninsula Road和Grove Lane路口；午饭晚了就跳过：在 Frankton 多歇一会儿，15:00 再去住处入住。",
+          "choice": "可加 · Kelvin 半岛",
+          "miss": "午饭后歇一会儿的时间；要早点走完，才赶得上下午的缆车。",
+          "resources": [
+            {
+              "id": "r-5460eb1471",
+              "title": "Kelvin Heights 雕塑环线起点",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Peninsula+Road+and+Grove+Lane%2C+Kelvin+Heights%2C+Queenstown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-2fe985f0cd",
+              "title": "Kelvin Heights Peninsula Trail",
+              "type": "official",
+              "url": "https://www.queenstownnz.co.nz/listing/kelvin-heights-peninsula-trail/9101/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Queenstown NZ"
+            }
+          ],
+          "id": "d3-30"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 35,
+          "period": "15:00–15:45",
+          "place": "Frankton 一带",
+          "activity": "从 Kelvin Heights 开回住处，入住、放下行李。",
+          "highlight": "入住皇后镇",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-1348f237f1",
+              "title": "皇后镇 Frankton 一带的住处",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Frankton%2C+Queenstown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d3-35"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 37,
+          "period": "下午",
+          "place": "住处 → Boundary Street 停车场",
+          "activity": "开车进城，停 Boundary Street 停车场，再走约 8 分钟到 Brecon Street 缆车站。",
+          "highlight": "",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-503c1e6abc",
+              "title": "Boundary Street停车场",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Boundary+Street+Car+Park%2C+Queenstown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "中心停车参考"
+            }
+          ],
+          "id": "d3-37"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 40,
+          "period": "下午到傍晚",
+          "place": "Skyline Gondola + Luge · Bob’s Peak",
+          "activity": "Skyline缆车＋Luge滑道3圈，两人。坐缆车上Bob’s Peak看湖和Remarkables山脉，再滑3圈Luge。提前到 Brecon Street 缆车站：从 Boundary Street 停车场走约 8 分钟。",
+          "highlight": "缆车＋Luge",
+          "tip": "大风时可能停运，按Skyline通知改期；下山后走约10分钟到Blue Kanu。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-c87ec07e4f",
+              "title": "Skyline缆车＋Luge 3圈",
+              "type": "booking",
+              "url": "https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown%2C+Brecon+Street%2C+Queenstown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "两人 ¥644"
+            },
+            {
+              "id": "r-cc3b8e378d",
+              "title": "Skyline Gondola Queenstown",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown%2C+Brecon+Street%2C+Queenstown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-9088918673",
+              "title": "Skyline Queenstown官网",
+              "type": "official",
+              "url": "https://www.skyline.co.nz/en/queenstown/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网"
+            }
+          ],
+          "id": "d3-40"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 50,
+          "period": "晚上",
+          "place": "Blue Kanu",
+          "activity": "下了缆车，走到 16 Church Street 的 Blue Kanu 吃晚饭，两人。缆车停运就先去Queenstown Gardens湖边轻走。",
+          "highlight": "晚餐",
+          "tip": "桌子保留 15 分钟，晚到先打电话 03 442 6060。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-d8be534552",
+              "title": "Blue Kanu",
+              "type": "restaurant",
+              "url": "https://www.queenstownnz.co.nz/listing/blue-kanu-restaurant/1436/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": ""
+            }
+          ],
+          "id": "d3-50"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 60,
+          "period": "饭后",
+          "place": "Earnslaw Park / 湖边",
+          "activity": "饭后走几分钟到Earnslaw Park一带湖边，看日落；之后走回 Boundary Street 停车场，开车回住处。",
+          "highlight": "湖边日落",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-a128713d15",
+              "title": "Earnslaw Park",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Earnslaw+Park%2C+Queenstown%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d3-60"
+        },
+        {
+          "dayId": "d3",
+          "sortOrder": 90,
+          "period": "饮食",
+          "place": "Frankton / Blue Kanu",
+          "activity": "早餐：Te Anau；午餐：Frankton；晚餐：Blue Kanu",
+          "highlight": "",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [],
+          "id": "d3-90"
+        }
+      ],
+      "dayNumber": 3
+    }
+  ],
+  "dining": [
+    {
+      "dayId": "d2",
+      "meal": "dinner",
+      "place": "The Redcliff",
+      "time": "傍晚",
+      "status": "要提前订",
+      "bookingRef": "",
+      "note": "桌子保留 15 分钟，晚到先打电话 03 249 7431。",
+      "resources": [
+        {
+          "id": "r-44b13f5a55",
+          "title": "The Redcliff",
+          "type": "restaurant",
+          "url": "https://theredcliff.co.nz/",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": ""
+        }
+      ]
+    },
+    {
+      "dayId": "d3",
+      "meal": "dinner",
+      "place": "Blue Kanu",
+      "time": "晚上",
+      "status": "要提前订",
+      "bookingRef": "",
+      "note": "桌子保留 15 分钟。",
+      "resources": [
+        {
+          "id": "r-d8be534552",
+          "title": "Blue Kanu",
+          "type": "restaurant",
+          "url": "https://www.queenstownnz.co.nz/listing/blue-kanu-restaurant/1436/",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": ""
+        }
+      ]
+    }
+  ]
+}

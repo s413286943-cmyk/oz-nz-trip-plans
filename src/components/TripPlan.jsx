@@ -340,7 +340,7 @@ function CityStrip({ days }) {
 }
 
 // `canBack` / `canOn`: the day can move that way without leaving its stage.
-function DayCard({ day, editing, expanded, edit, first, last, canBack, canOn }) {
+export function DayCard({ day, editing = false, expanded, edit, first, last, canBack, canOn }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     const openFromHash = () => {

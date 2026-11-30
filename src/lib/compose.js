@@ -220,8 +220,9 @@ const keyOf = (key) => {
   return { trip, id };
 };
 
-// "au:d7" points into our 2026 Australia trip, "nz:d5" into the New Zealand one.
-const SOURCE = { au: "au2026", nz: "nz" };
+// "au:d7" points into our 2026 Australia trip, "nz:d5" into the New Zealand one, "tea:d2" into its other way
+// through Te Anau and Milford (data/nz-te-anau.json).
+const SOURCE = { au: "au2026", nz: "nz", tea: "teAnau" };
 const tripOf = (sources, trip) => sources[SOURCE[trip] || trip];
 
 function sourceDay(sources, key) {
@@ -272,7 +273,7 @@ function newGeneration() {
   return `g${Date.now().toString(36)}${generations.toString(36)}${Math.random().toString(36).slice(2, 6)}`;
 }
 
-// Builds the visitor's days. `sources` is { nz, au2026 }: our itineraries the library points into.
+// Builds the visitor's days. `sources` is { nz, teAnau, au2026 }: our itineraries the library points into.
 // Each plan made gets its own `plan.generation` (or `settings.generation`), and each reminder an id that
 // carries it: a plan made again from the route, even with the same stops, shares no reminder with the old one.
 export function composePlan(library, sources, settings) {

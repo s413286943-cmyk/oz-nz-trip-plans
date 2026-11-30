@@ -1,5 +1,5 @@
 {
-  "version": "624c66df8518",
+  "version": "838fbd475cf4",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -2194,8 +2194,8 @@
           "text": "住在镇外，进镇按开车安排；纯驾驶约2.5–3小时，留出午餐和停靠。"
         },
         {
-          "label": "绕路",
-          "text": "绕路 A（Cromwell + Bannockburn，优先）和绕路 B（Clay Cliffs）二选一；不想绕路就直接去 Wānaka。"
+          "label": "顺路",
+          "text": "想多看一处就去 Clay Cliffs，晚点到 Wānaka 也赶得上入住；不想绕就直接开过去。Cromwell 留到第 10 天，去 Dunedin 的路上会经过。"
         },
         {
           "label": "傍晚",
@@ -2253,13 +2253,7 @@
             "sortOrder": 30,
             "segment": "Lindis Pass → Tarras → Luggate",
             "driveTime": "约60–75分钟",
-            "stopNote": "沿SH8、SH8A，不向Cromwell绕行；午餐可在途中或Wānaka安排。"
-          },
-          {
-            "sortOrder": 35,
-            "segment": "（选绕路 A）Tarras → Cromwell → Bannockburn → Wānaka",
-            "driveTime": "约1小时30分（不含停留）",
-            "stopNote": "Tarras 沿 SH8 往南到 Cromwell，Felton Road 进 Bannockburn，回 Cromwell 后走 SH6 往北经 Luggate 到 Wānaka。"
+            "stopNote": "沿SH8，到Tarras转SH8A；午餐可在途中或Wānaka安排。"
           },
           {
             "sortOrder": 40,
@@ -2329,8 +2323,8 @@
           "activity": "Omarama 镇外看风蚀黏土尖塔：Quailburn Road 转 Henburn Road，约 3km 碎石路到私人农场大门，门口投币箱交进场费。Henburn Road 和大门后的农场私路问过 ACE，都可以开，直接开到停车场。到停车场后走 10–15 分钟到峡谷口，进去转转留 1 小时。",
           "highlight": "黏土尖塔",
           "tip": "带现金；碎石路慢开；下雨会烂泥，路况不好就停在大门外走进去。手机信号弱。",
-          "choice": "绕路 B · Clay Cliffs",
-          "miss": "Cromwell 老城和 Bannockburn 的淘金地貌；到 Wānaka 晚约 1 小时。",
+          "choice": "可加 · Clay Cliffs",
+          "miss": "Wānaka 湖边的午饭和散步；到 Wānaka 晚约 1–2 小时。",
           "resources": [
             {
               "id": "r-735a2a2122",
@@ -2375,38 +2369,6 @@
             }
           ],
           "id": "d8-20"
-        },
-        {
-          "dayId": "d8",
-          "sortOrder": 25,
-          "period": "中午–下午 · 约 2.5–3.5 小时",
-          "place": "Bannockburn Sluicings + Old Cromwell",
-          "activity": "过了 Lindis Pass 在 Tarras 不拐 SH8A，沿 SH8 往南约 30 分钟到 Cromwell，先去 Bannockburn Sluicings（Felton Road 进去约 1.7km 有标识，大停车场）：19 世纪水力淘金冲出来的红褐色沟壑和土丘，观景点走 10 分钟，或走约 1.5 小时的环线。再到 Lake Dunstan 湖边的 Old Cromwell 老街吃午饭、喝咖啡，在路边水果摊买当季水果，然后走 SH6 往北约 50 分钟到 Wānaka。",
-          "highlight": "淘金地貌、老街和夏天的水果",
-          "tip": "Bannockburn 没有厕所和水，先在 Cromwell 解决；停车场最后一段如果是碎石就不开进去，在路边观景点看（租车合同不让开碎石路）。",
-          "choice": "绕路 A · Cromwell + Bannockburn",
-          "miss": "Clay Cliffs 的黏土尖塔；约 15:30–16:30 才到 Wānaka，正好入住，但一天车程和走路都多，傍晚的 Diamond Lake 看体力。",
-          "resources": [
-            {
-              "id": "r-2444f7aa6d",
-              "title": "Bannockburn Sluicings",
-              "type": "official",
-              "url": "https://centralotagonz.com/explore/listing/bannockburn-sluicings",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "Central Otago NZ"
-            },
-            {
-              "id": "r-18bdd141fe",
-              "title": "Old Cromwell Town",
-              "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=Old+Cromwell+Town%2C+Melmore+Terrace%2C+Cromwell%2C+New+Zealand",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "Google Maps"
-            }
-          ],
-          "id": "d8-25"
         },
         {
           "dayId": "d8",
@@ -3034,10 +2996,10 @@
     {
       "id": "d10",
       "label": "D10",
-      "city": "Wānaka → Clyde → Ranfurly → Dunedin",
+      "city": "Wānaka → Cromwell → Ranfurly → Dunedin",
       "base": "Dunedin",
       "title": "穿过中奥塔哥，开到海边的但尼丁",
-      "focus": "金色的高原公路、石头老镇，傍晚在老城和太平洋边走走。",
+      "focus": "湖边的 Cromwell 老街、金色的高原公路，傍晚在但尼丁老城和太平洋边走走。",
       "lodging": "但尼丁的住处",
       "lodgingStatus": "",
       "climateNote": "中奥塔哥晴热干燥；但尼丁靠海，约10–20°C，风大、天气变得快。",
@@ -3046,7 +3008,7 @@
       "coverImageAlt": "D10 穿过中奥塔哥，开到海边的但尼丁",
       "cityImageUrl": "/nz/city-dunedin.jpg",
       "transport": "自驾 · 纯驾驶约4–4.5小时",
-      "leaveBy": "09:00左右出发；上午退房",
+      "leaveBy": "08:45出发；上午退房",
       "notes": [
         {
           "label": "住宿",
@@ -3078,7 +3040,7 @@
         "id": "r-f7817501ed",
         "title": "路线 A：经SH85到Dunedin",
         "type": "map",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Old+Cromwell+Town%2C+Cromwell%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "导航07"
@@ -3096,20 +3058,20 @@
         "id": "r-01231a7005",
         "dayId": "d10",
         "title": "导航07 · Wānaka → Dunedin",
-        "duration": "09:00左右出发；纯驾驶约4–4.5小时，连停靠、午饭到 15:00 前后到但尼丁。",
+        "duration": "08:45出发；纯驾驶约4–4.5小时，连停靠、午饭到 15:00 前后到但尼丁。",
         "sequence": "镇外住处 → SH6 / Cromwell → SH8 / Clyde → SH85 / Ophir → Ranfurly → Palmerston → SH1 → 但尼丁北边, Dunedin",
         "notes": "路线 B 从 Clyde 继续走 SH8，经 Alexandra、Roxburgh、Lawrence、Milton 进城，车程差不多。高原上信号差，先下离线地图；Palmerston 再加一次油。",
         "legs": [
           {
             "sortOrder": 10,
-            "segment": "Wānaka → Cromwell → Clyde",
-            "driveTime": "约1小时05分",
-            "stopNote": "Clyde 停 25 分钟，加满油。"
+            "segment": "Wānaka → Old Cromwell",
+            "driveTime": "约45–50分钟",
+            "stopNote": "Old Cromwell 停 35 分钟，喝咖啡、买水果、加满油。"
           },
           {
             "sortOrder": 20,
-            "segment": "Clyde → Ophir → Ranfurly",
-            "driveTime": "约1小时15分",
+            "segment": "Cromwell → Clyde → Ophir → Ranfurly",
+            "driveTime": "约1小时35分",
             "stopNote": "Ophir 看老镇 25 分钟，Ranfurly 午饭。"
           },
           {
@@ -3120,8 +3082,8 @@
           },
           {
             "sortOrder": 40,
-            "segment": "（选路线 B）Clyde → Roxburgh → Lawrence → Dunedin",
-            "driveTime": "约3小时",
+            "segment": "（选路线 B）Cromwell → Clyde → Roxburgh → Lawrence → Dunedin",
+            "driveTime": "约3小时20分",
             "stopNote": "沿 SH8 走，Roxburgh 或 Lawrence 午饭，从 Milton 进城。"
           }
         ],
@@ -3130,7 +3092,7 @@
             "id": "r-f7817501ed",
             "title": "路线 A：经SH85到Dunedin",
             "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Old+Cromwell+Town%2C+Cromwell%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "导航07"
@@ -3139,7 +3101,7 @@
             "id": "r-5cbc232e2e",
             "title": "路线 B：经SH8到Dunedin",
             "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CLawrence%2C+New+Zealand",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Old+Cromwell+Town%2C+Cromwell%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CLawrence%2C+New+Zealand",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "导航07"
@@ -3168,11 +3130,11 @@
         {
           "dayId": "d10",
           "sortOrder": 11,
-          "period": "09:00左右",
+          "period": "08:45左右",
           "place": "Wānaka → Cromwell → SH85 高原",
-          "activity": "退房出发。经 Cromwell 和 Clyde 上 SH85，沿着金色的 Maniototo 高原往海边开；路上车少，可以慢慢开。",
+          "activity": "退房出发。先到 Cromwell 停一停，再过 Clyde 上 SH85，沿着金色的 Maniototo 高原往海边开；路上车少，可以慢慢开。",
           "highlight": "高原公路",
-          "tip": "高原上加油站少，Clyde 或 Alexandra 加满；信号不稳，先下离线地图。",
+          "tip": "高原上加油站少，Cromwell 或 Alexandra 加满；信号不稳，先下离线地图。",
           "choice": "路线 A · 走高原（SH85）",
           "miss": "Roxburgh 的果园和 Lawrence 的淘金小镇（第 12 天回程会经过）。",
           "resources": [
@@ -3180,7 +3142,7 @@
               "id": "r-f7817501ed",
               "title": "路线 A：经SH85到Dunedin",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Old+Cromwell+Town%2C+Cromwell%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "导航07"
@@ -3191,9 +3153,9 @@
         {
           "dayId": "d10",
           "sortOrder": 13,
-          "period": "09:00左右",
+          "period": "08:45左右",
           "place": "Wānaka → Cromwell → SH8 河谷",
-          "activity": "经 Cromwell、Clyde、Alexandra 走 SH8，沿 Clutha 河经 Roxburgh 和 Lawrence，从 Milton 上 SH1 进但尼丁。",
+          "activity": "先到 Cromwell 停一停，再过 Clyde、Alexandra 走 SH8，沿 Clutha 河经 Roxburgh 和 Lawrence，从 Milton 上 SH1 进但尼丁。",
           "highlight": "河谷和小镇",
           "tip": "",
           "choice": "路线 B · 走河谷（SH8）",
@@ -3203,7 +3165,7 @@
               "id": "r-5cbc232e2e",
               "title": "路线 B：经SH8到Dunedin",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CLawrence%2C+New+Zealand",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Old+Cromwell+Town%2C+Cromwell%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CLawrence%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "导航07"
@@ -3236,26 +3198,35 @@
         },
         {
           "dayId": "d10",
-          "sortOrder": 18,
-          "period": "10:05–10:30",
-          "place": "Clyde",
-          "activity": "石头老街上走走，喝杯咖啡，上洗手间、加油。",
-          "highlight": "石头老街",
-          "tip": "",
+          "sortOrder": 16,
+          "period": "09:35–10:10",
+          "place": "Old Cromwell",
+          "activity": "进城时路过那组大水果，停下拍一张；再到 Lake Dunstan 湖边的老街走走，喝杯咖啡，上洗手间、加油。路边水果摊买点水果。",
+          "highlight": "湖边老街和夏天的水果",
+          "tip": "早上老街小店不一定都开门，咖啡馆没开就到路上再喝；10:10 走，后面不赶。",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-8e4dd9e616",
-              "title": "Clyde",
+              "id": "r-18bdd141fe",
+              "title": "Old Cromwell Town",
               "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=Clyde%2C+Central+Otago%2C+New+Zealand",
+              "url": "https://www.google.com/maps/search/?api=1&query=Old+Cromwell+Town%2C+Melmore+Terrace%2C+Cromwell%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-63e552f3ed",
+              "title": "Cromwell",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Cromwell+Giant+Fruit+Sculpture%2C+Cromwell%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "Google Maps"
             }
           ],
-          "id": "d10-18"
+          "id": "d10-16"
         },
         {
           "dayId": "d10",
@@ -4192,7 +4163,7 @@
           "place": "Cromwell",
           "activity": "停一下拍那组大水果，路边摊买点当季水果。",
           "highlight": "Cromwell 水果",
-          "tip": "第 8 天已经去过就不停。",
+          "tip": "第 10 天停过、水果也买了就不停。",
           "choice": "可加 · Cromwell",
           "miss": "早点到 Frankton 的时间。",
           "resources": [

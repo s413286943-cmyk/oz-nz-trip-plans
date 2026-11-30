@@ -9,7 +9,7 @@ import { tripToMarkdown } from "../src/lib/markdown.js";
 
 const read = (file) => JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), "utf8"));
 const library = read("data/places.json");
-const sources = { nz: read("data/nz.json"), au2026: read("data/au2026.json") };
+const sources = { nz: read("data/nz.json"), teAnau: read("data/nz-te-anau.json"), au2026: read("data/au2026.json") };
 
 const id = (name) => library.places.find((place) => place.name.startsWith(name)).id;
 const stops = (...list) => list.map(([name, nights], index) => (
@@ -31,6 +31,15 @@ describe("our two routes, laid out as stops", () => {
   it("the Australia preset gives back our days from landing in Melbourne", () => {
     const data = composePlan(library, sources, settings(presetStops(library, "au2026"), { adults: 4, rooms: 2 }));
     assert.deepEqual(froms(data), sources.au2026.days.slice(1).map((day) => `au:${day.id}`));
+  });
+
+  it("the other way through Te Anau swaps three days and keeps the rest", () => {
+    const data = composePlan(library, sources, settings(presetStops(library, "te-anau")));
+    const swap = { "nz:d10": "tea:d1", "nz:d11": "tea:d2", "nz:d12": "tea:d3" };
+    assert.deepEqual(froms(data), sources.nz.days.map((day) => swap[`nz:${day.id}`] || `nz:${day.id}`));
+    assert.equal(data.days.find((day) => day.from === "tea:d2").blocks.some((block) => block.place === "Milford Sound"), true);
+    assert.ok(data.dining.some((row) => row.place === "The Redcliff"));
+    assert.doesNotMatch(JSON.stringify(data.days.filter((day) => day.from?.startsWith("tea:"))), /参考路线的 D\d/);
   });
 
   it("costs for our own routes come back close to what we spent", () => {

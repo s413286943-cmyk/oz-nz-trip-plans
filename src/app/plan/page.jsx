@@ -4,6 +4,7 @@ import FeedbackLink from "@/components/FeedbackLink";
 import RouteBuilder from "@/components/RouteBuilder";
 import au2026 from "@data/au2026.json";
 import nz from "@data/nz.json";
+import teAnau from "@data/nz-te-anau.json";
 import places from "@data/places.json";
 import { pageMeta } from "@/lib/meta";
 
@@ -17,7 +18,7 @@ export default function PlanPage() {
         <Link href="/method">排路线的方法</Link>
       </header>
       <main className="nz-main">
-        <RouteBuilder library={places} sources={{ nz, au2026 }} />
+        <RouteBuilder library={places} sources={{ nz, teAnau, au2026 }} />
         <FeedbackLink />
       </main>
     </div>
