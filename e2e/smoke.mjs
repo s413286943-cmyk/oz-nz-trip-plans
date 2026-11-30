@@ -185,6 +185,21 @@ try {
   check(await page.locator(".share-stopcard small").innerText() === "第 10 到 11 天，住 2 晚", "tapping a stop shows its days");
   check(await page.locator(".share-ridge").count() === 1, "/nz shows how long each day's drive is");
   check(await page.locator(".share-lightrow, .share-road").count() === 0, "/nz has no light rows or weather: those belong to a dated plan");
+  await page.locator("#day-d6 .nz-day-head").click();
+  const about = page.locator("#day-d6 .share-facts");
+  check(await about.count() >= 4, "day 6 steps say what is worth knowing there");
+  await about.first().locator("summary").click();
+  check(await about.first().locator("li").count() >= 1 && await about.first().locator("li p").first().isVisible(), "a step's facts open under it");
+  check(!await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), "open facts do not scroll sideways");
+  await page.emulateMedia({ media: "print" });
+  const factsOnPaper = await page.locator(".share-facts").evaluateAll((list) => list.map((item) => [item.open, item.getClientRects().length > 0]));
+  check(factsOnPaper.some(([open]) => open) && factsOnPaper.every(([open, visible]) => open === visible), "only the facts that are open are printed");
+  await page.emulateMedia({ media: null });
+  await page.locator("#day-d6 .nz-day-head").click();
+  // The other routes share the day cards but not the facts.
+  await page.goto(`${base}/au2026/days`);
+  await page.locator("#day-d11 .nz-day-head").click();
+  check(await page.locator("#day-d11 .nz-timeline").isVisible() && await page.locator(".share-facts").count() === 0, "the 2026 days carry no facts of the other route");
 
   // Edit, reload, export, reset, import.
   await page.goto(`${base}/nz`);

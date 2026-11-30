@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 
 import DayRuler from "@/components/DayRuler";
+import StopFacts from "@/components/StopFacts";
 import { shortDate } from "@/lib/format";
 import { sunWords } from "@/lib/light";
 import { daySun, dayWeather, firstStep, nextStep, placeOfDay, previewDay, todayOf, weatherLine, weatherShort } from "@/lib/tripDays";
@@ -52,6 +53,7 @@ export default function RoadBoard({ library, data, forecasts, preview = false })
           <strong>{step.place || "下一步"}</strong>
           {step.activity && <span>{String(step.activity).split(/[。；]/)[0]}</span>}
           {navTarget && <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(navTarget)}`} target="_blank" rel="noreferrer">在地图里打开</a>}
+          <StopFacts key={step.id} block={step} />
         </div>
       ) : (
         <div className="share-road-next is-done">

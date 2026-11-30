@@ -35,6 +35,7 @@ import { checksKey, emptyPrep, mergePrep, prepKey, readChecks, readPrep, writeOp
 import CopyNotes from "./CopyNotes";
 import NzOverview from "./NzOverview";
 import { OwnPlanTop } from "./PlanOverview";
+import StopFacts from "./StopFacts";
 import { download, useTripCopy } from "@/lib/useTripCopy";
 
 const linkLabels = { map: "地图", official: "官网", booking: "预订", restaurant: "餐厅", photo: "图片" };
@@ -442,6 +443,7 @@ export function DayCard({ day, editing = false, expanded, edit, first, last, can
                 {block.tip && <small>{block.tip}</small>}
                 {block.miss && <small className="nz-miss">选这个会错过：{block.miss}</small>}
                 <Links resources={block.resources} />
+                <StopFacts block={block} />
               </li>
             )))}
           </ol>

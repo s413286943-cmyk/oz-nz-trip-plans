@@ -2347,3 +2347,109 @@ body:has(.share-light) {
     display: none !important;
   }
 }
+
+/* Worth knowing at a step */
+.share-facts {
+  margin-top: 6px;
+}
+
+.share-facts > summary {
+  display: flex;
+  align-items: center;
+  column-gap: 0.5em;
+  min-height: 44px;
+  color: var(--nz-soft);
+  font-size: 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.share-facts > summary::-webkit-details-marker {
+  display: none;
+}
+
+.share-facts > summary::after {
+  content: "›";
+  margin-left: auto;
+  padding: 0 4px;
+  font-size: 18px;
+}
+
+.share-facts[open] > summary::after {
+  transform: rotate(90deg);
+}
+
+.share-facts > summary b {
+  color: var(--nz-mint);
+}
+
+.share-facts ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nz .share-facts li {
+  position: static;
+  padding: 10px 0;
+  border-top: 1px solid var(--nz-line);
+}
+
+.nz .share-facts li::before {
+  content: none;
+}
+
+.share-facts li b {
+  display: block;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.share-facts em {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: var(--nz-surface-2);
+  color: var(--nz-text);
+  font-size: 13px;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.nz .share-facts li p {
+  margin: 3px 0 0;
+  color: var(--nz-text);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* On the yellow sign of the road page */
+.nz .share-road-next .share-facts :is(summary, summary b, li b, li p) {
+  color: inherit;
+}
+
+.nz .share-road-next .share-facts li {
+  border-color: rgb(23 32 31 / 25%);
+}
+
+.share-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* On paper a closed line cannot be opened: only what the reader opened is printed. */
+@media print {
+  .share-facts:not([open]),
+  .share-facts > summary::after {
+    display: none !important;
+  }
+
+  .share-facts[open] > summary {
+    min-height: 0;
+  }
+}

@@ -43,6 +43,14 @@ const nzPatterns = [
   [/\b(?!SH)[A-Za-z]{2}\s?\d{2,4}\b/, "flight number"],
 ];
 
+// What is worth knowing at each step is history: past years and their months are fine, the rest of the rules hold.
+const factsFile = "data/stop-facts.json";
+const AGREED = /四个周日|Black Sunday|January\s+1863/g;
+// The 2026 route's year and later are not past; everything before it is.
+const lastPast = Number(JSON.parse(readFileSync(path.join(root, "data/au2026.json"), "utf8")).days[0].date.slice(0, 4)) - 1;
+const datedYear = /(?<!\d)(\d{4})(?!\d)(?:\s*年(?:\s*\d{1,2}\s*月(?:\s*\d{1,2}\s*[日号]|底|初)?(?:\s*[和到至]\s*\d{1,2}\s*月)?)?)?/g;
+const withoutPast = (text) => text.replace(datedYear, (whole, year) => (Number(year) <= lastPast ? "" : whole));
+
 const files = trackedFiles().filter((file) => file !== self && !BINARY.test(file) && file !== "package-lock.json");
 const window = routeWindow(JSON.parse(readFileSync(path.join(root, "data/au2026.json"), "utf8")));
 const problems = [];
@@ -58,6 +66,13 @@ for (const file of files) {
     if (match) problems.push(`${file}: ${label} (${match[0].slice(0, 2)}…)`);
   }
   if (!ownDates.test(file)) problems.push(...exampleDateProblems(text, window).map((problem) => `${file}: ${problem}`));
+  if (file === factsFile) {
+    const facts = withoutPast(text.replace(AGREED, "")).replace(/4\.3 光年|同年 10 月/g, "");
+    for (const [pattern, label] of [...nzPatterns, [/(?<!\d)\d{1,2}\s*月(?!亮|台|牙|球|光)/, "month with no past year"]]) {
+      const match = facts.match(pattern);
+      if (match) problems.push(`${file}: ${label} (${match[0]})`);
+    }
+  }
   if (nzFiles.test(file)) {
     // Links and the 2026 route's own name are not text a reader sees as a date or a flight.
     const checked = (file.endsWith(".json") ? withoutLinks(text) : text).replace(/\bau2026\b/g, "");
