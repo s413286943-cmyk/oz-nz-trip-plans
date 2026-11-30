@@ -1,5 +1,5 @@
 {
-  "version": "838fbd475cf4",
+  "version": "88c9a4c7ff77",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -1188,7 +1188,7 @@
       "notes": [
         {
           "label": "取车",
-          "text": "10:00 ACE Rental Cars 基督城机场店，起亚 Seltos 或同级。门店在机场外：166 Orchard Road, Harewood，从酒店直接打车去门店，不去航站楼；每天 08:30–17:00，电话 +64 3 358 3010。带护照、中国驾照、英文翻译件和信用卡。第 14 天 10:00 在 ACE 皇后镇店（50 Grant Road, Frankton）还车。"
+          "text": "10:00 ACE Rental Cars 基督城机场店，起亚 Seltos 或同级。门店在机场外：166 Orchard Road, Harewood，从酒店直接打车去门店，不去航站楼；每天 08:30–17:00，电话 +64 3 358 3010。两个人都登记成驾驶人，加第二位收不收费问店员，一起写进合同；两人都带护照、中国驾照和英文翻译件，再带信用卡。第 14 天 10:00 在 ACE 皇后镇店（50 Grant Road, Frankton）还车。"
         },
         {
           "label": "保险",
@@ -1315,7 +1315,7 @@
           "sortOrder": 10,
           "period": "08:30–10:00",
           "place": "基督城市中心的酒店 → ACE 基督城门店",
-          "activity": "酒店附近吃早餐、退房，09:20 打车直接去 ACE 门店（166 Orchard Road, Harewood，约 20–25 分钟），10:00 取车，在门店加买 MDW（起赔额降到 0），绕车检查一圈、拍照留底；开出 60 分钟内发现的划痕或玻璃小坑也拍照留证。",
+          "activity": "酒店附近吃早餐、退房，09:20 打车直接去 ACE 门店（166 Orchard Road, Harewood，约 20–25 分钟），10:00 取车，把第二位驾驶人也登记上，在门店加买 MDW（起赔额降到 0），绕车检查一圈、拍照留底；开出 60 分钟内发现的划痕或玻璃小坑也拍照留证。",
           "highlight": "取车",
           "tip": "ACE 在机场外，不要打车去航站楼。",
           "choice": "",
@@ -3175,29 +3175,6 @@
         },
         {
           "dayId": "d10",
-          "sortOrder": 15,
-          "period": "下午 · 约 45 分钟",
-          "place": "Moeraki Boulders",
-          "activity": "走高原的话，从 Palmerston 往北多开约 20 分钟，到海滩看一排排圆石；再回头往但尼丁开。",
-          "highlight": "海滩上的圆石",
-          "tip": "低潮时看得最全，看潮汐表。",
-          "choice": "可加 · Moeraki 圆石",
-          "miss": "老城慢走的时间；到但尼丁晚约 1 小时 20 分。",
-          "resources": [
-            {
-              "id": "r-00f5d5e4a1",
-              "title": "Moeraki Boulders",
-              "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=Moeraki+Boulders%2C+New+Zealand",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "Google Maps"
-            }
-          ],
-          "id": "d10-15"
-        },
-        {
-          "dayId": "d10",
           "sortOrder": 16,
           "period": "09:35–10:10",
           "place": "Old Cromwell",
@@ -3282,6 +3259,29 @@
             }
           ],
           "id": "d10-20"
+        },
+        {
+          "dayId": "d10",
+          "sortOrder": 22,
+          "period": "约 14:25–15:10",
+          "place": "Moeraki Boulders",
+          "activity": "走高原的话，从 Palmerston 往北多开约 20 分钟，到海滩看一排排圆石；再回头往但尼丁开。",
+          "highlight": "海滩上的圆石",
+          "tip": "低潮时看得最全，看潮汐表。",
+          "choice": "可加 · Moeraki 圆石",
+          "miss": "老城慢走的时间；到但尼丁晚约 1 小时 20 分。",
+          "resources": [
+            {
+              "id": "r-00f5d5e4a1",
+              "title": "Moeraki Boulders",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Moeraki+Boulders%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d10-22"
         },
         {
           "dayId": "d10",
@@ -3519,7 +3519,7 @@
         },
         {
           "label": "套票",
-          "text": "Triple Crown 三合一套票，两人 NZ$342：13:00 信天翁、15:30 出海、17:00 黄眼企鹅，三处之间开车 5–10 分钟，每项提前 15 分钟报到。主办方会发行程单，顺序有变以那份为准。"
+          "text": "Triple Crown 三合一套票，两人 NZ$342：13:00 信天翁、15:30 出海、17:00 黄眼企鹅，三处之间开车 5–10 分钟，每项提前 15 分钟报到。主办方会发行程单，顺序有变以那份为准。自己要取消得提前 24 小时以上打电话，没去按全价收；因天气停航停团，退全款或换成下次可用的额度。"
         },
         {
           "label": "碎石路",
@@ -5849,7 +5849,7 @@
       "dueDate": "",
       "dueLabel": "提前预约",
       "title": "订 Triple Crown 三合一（第 11 天，信天翁、出海、黄眼企鹅）",
-      "detail": "两人，共 NZ$342：13:00 信天翁、15:30 出海、17:00 黄眼企鹅。收到主办方行程单后存进两部手机，核对顺序和报到时间；看退改条款。"
+      "detail": "两人，共 NZ$342：13:00 信天翁、15:30 出海、17:00 黄眼企鹅。收到主办方行程单后存进两部手机，核对顺序和报到时间。"
     },
     {
       "id": "r-cccf1e7a68",
@@ -5904,6 +5904,15 @@
       "dueLabel": "出发前",
       "title": "下载 Google Maps 离线地图",
       "detail": "两部手机都下：悉尼、基督城到 Mackenzie、Wānaka、中奥塔哥和但尼丁、皇后镇、奥克兰。下完开飞行模式试一次，没信号时点“地图”才看得到路。"
+    },
+    {
+      "id": "r-9241902d32",
+      "sortOrder": 278,
+      "kind": "prep",
+      "dueDate": "",
+      "dueLabel": "第 5 天取车时",
+      "title": "把第二位驾驶人登记到租车合同上",
+      "detail": "第 10–12 天路长，两个人轮流开，没登记的人别开。加人收不收费问店员，写进合同；两人都要带护照、中国驾照和英文翻译件。"
     }
   ],
   "advice": [
@@ -5917,7 +5926,7 @@
         "d12"
       ],
       "detail": "第 10 天和第 12 天各开约 4 小时，第 11 天半岛也要开 2 小时多，没有完全不开车的一天。",
-      "action": "两个人都登记成驾驶人就轮流开；每 2 小时停一次。第 11 天晚上深夜前睡，第 12 天 08:00 出发。累了先砍 Sandfly Bay 和 Tunnel Beach。",
+      "action": "取车时两个人都登记成驾驶人，轮流开；每 2 小时停一次。第 11 天晚上深夜前睡，第 12 天 08:00 出发。累了先砍 Sandfly Bay 和 Tunnel Beach。",
       "resources": []
     },
     {
