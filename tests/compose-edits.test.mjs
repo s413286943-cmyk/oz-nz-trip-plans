@@ -113,7 +113,7 @@ describe("the car on roads we never drove", () => {
 
   it("a place of the visitor's own between two drives keeps the car too", () => {
     const own = { placeId: "", name: "Dunedin", country: "nz" };
-    const data = composePlan(library, sources, settings(stops(["基督城", 1], ["Twizel", 2], [own, 1], ["Te Anau", 2])));
+    const data = composePlan(library, sources, settings(stops(["基督城", 1], ["Twizel", 2], [own, 1], ["但尼丁", 2])));
     assert.ok(data.days.filter((day) => day.stopKey !== "s1" && day.stopKey !== "home").every((day) => day.car));
     assert.equal(data.days.filter((day) => noteText(day, "还车")).length, 1);
   });
@@ -121,7 +121,7 @@ describe("the car on roads we never drove", () => {
   it("far apart, across the strait or the continent, is not taken as a drive", () => {
     assert.equal(hop(library, { placeId: id("Twizel") }, { placeId: id("奥克兰") }).drivable, undefined);
     assert.equal(hop(library, { placeId: id("Apollo Bay") }, { placeId: id("凯恩斯") }).drivable, undefined);
-    assert.equal(hop(library, { placeId: id("基督城") }, { placeId: id("Te Anau") }).drivable, true);
+    assert.equal(hop(library, { placeId: id("基督城") }, { placeId: id("但尼丁") }).drivable, true);
   });
 
   it("a place of the visitor's own does not carry the car across a strait, a continent or outside our countries", () => {
@@ -160,7 +160,7 @@ describe("the car on roads we never drove", () => {
   });
 
   it("starting where we only returned the car still says where the car comes from", () => {
-    const data = composePlan(library, sources, settings(stops(["皇后镇", 2], ["Te Anau", 2], ["Wānaka", 2])));
+    const data = composePlan(library, sources, settings(stops(["皇后镇", 2], ["但尼丁", 2], ["Wānaka", 2])));
     const first = at(data, "s1");
     assert.ok(first.some((day) => day.car), "the Glenorchy day has the car");
     assert.ok(first.some((day) => noteText(day, "取车")));

@@ -40,7 +40,7 @@ describe("our two routes, laid out as stops", () => {
     assert.equal(line("flight").CNY, 22960);
     // Nightly prices of the New Zealand route are published rounded to tens.
     assert.ok(Math.abs(line("lodging").CNY - 8804.01) < 60, `lodging ${line("lodging").CNY}`);
-    assert.ok(Math.abs(line("lodging").NZD - 1008) < 30, `lodging ${line("lodging").NZD}`);
+    assert.ok(Math.abs(line("lodging").NZD - 788) < 30, `lodging ${line("lodging").NZD}`);
     assert.equal(budget.counts.carDays, 9);
     assert.ok(Math.abs(line("car").CNY - 3382) < 0.1);
 
@@ -62,11 +62,11 @@ describe("a route of the visitor's own", () => {
   });
 
   it("a road we drove the other way round is used, with a word about the direction", () => {
-    const data = composePlan(library, sources, settings(stops(["皇后镇", 2], ["Te Anau", 2], ["奥克兰", 2])));
+    const data = composePlan(library, sources, settings(stops(["皇后镇", 2], ["但尼丁", 2], ["奥克兰", 2])));
     const arrival = data.days[2];
-    assert.match(arrival.transport, /2–2\.5 小时/);
+    assert.match(arrival.transport, /4–4\.5 小时/);
     assert.ok(arrival.notes.some((note) => /反方向/.test(note.text)));
-    assert.ok(data.days.some((day) => day.from === "nz:d11"), "Milford is on the Te Anau day");
+    assert.ok(data.days.some((day) => day.from === "nz:d11"), "the peninsula is on the Dunedin day");
   });
 
   it("a place we never went gets blank days and an arrival that says to look it up", () => {
@@ -79,7 +79,7 @@ describe("a route of the visitor's own", () => {
   });
 
   it("our mentions of day numbers follow the visitor's numbering, or say they were ours", () => {
-    const data = composePlan(library, sources, settings(stops(["基督城", 1], ["Twizel", 3], ["Wānaka", 2], ["Te Anau", 2], ["皇后镇", 2], ["奥克兰", 3])));
+    const data = composePlan(library, sources, settings(stops(["基督城", 1], ["Twizel", 3], ["Wānaka", 2], ["但尼丁", 2], ["皇后镇", 2], ["奥克兰", 3])));
     const text = JSON.stringify([data.days, data.advice]);
     // Our day 14 (fly to Auckland) is the visitor's day 11: no Sydney, an arrival day of their own.
     assert.equal(data.days.findIndex((day) => day.from === "nz:d14") + 1, 11);
@@ -128,38 +128,35 @@ describe("route checks", () => {
   });
 
   it("flags long drives, moving every night, roads we never took and stops without flights", () => {
-    const text = texts(stops(["Wānaka", 1], ["Te Anau", 1], ["Twizel", 1], ["基督城", 1]));
+    const text = texts(stops(["Wānaka", 1], ["但尼丁", 1], ["Twizel", 1], ["基督城", 1]));
     assert.match(text, /没有国际航班，第一站/);
     assert.match(text, /长途/);
     assert.match(text, /只住一晚：搬家太频繁/);
-    assert.match(text, /Te Anau → Twizel：参考路线没走过这段/);
+    assert.match(text, /但尼丁 → Twizel：参考路线没走过这段/);
   });
 
   it("knows 皇后镇 flies only to Australia, and says so instead of 'no international flights'", () => {
     const text = texts(stops(["基督城", 1], ["Twizel", 3], ["Wānaka", 2], ["皇后镇", 2]));
     assert.doesNotMatch(text, /皇后镇没有国际航班/);
     assert.match(text, /皇后镇只有飞澳洲的国际航班/);
-    const opening = texts(stops(["皇后镇", 2], ["Te Anau", 2], ["奥克兰", 2]));
+    const opening = texts(stops(["皇后镇", 2], ["但尼丁", 2], ["奥克兰", 2]));
     assert.match(opening, /皇后镇只有从澳洲飞来的国际航班/);
     assert.match(opening, /从国内去要在澳洲或奥克兰转机/, "New Zealand alone needs no Australian stop");
     assert.equal(hop(library, stops(["悉尼", 1])[0], stops(["皇后镇", 1])[0]).mode, "flight");
   });
 
   it("adds season notes only when the first day puts a stop in those months", () => {
-    const south = stops(["基督城", 1], ["Twizel", 2], ["Wānaka", 2], ["Te Anau", 2], ["皇后镇", 2]);
+    const south = stops(["基督城", 1], ["Twizel", 2], ["Wānaka", 2], ["但尼丁", 2], ["皇后镇", 2]);
     const at = (route, start) => reviewRoute(library, route, start).map((note) => note.text).join("\n");
     assert.doesNotMatch(at(south, ""), /雪链|防蜇/, "no first day, no season notes");
     const winter = reviewRoute(library, south, "2030-06-10");
     const snow = winter.filter((note) => /雪链/.test(note.text));
-    assert.equal(snow.length, 2, "South Island passes once, Milford Road once");
-    assert.equal(snow.find((note) => /Milford Road/.test(note.text)).at, 3, "at Te Anau");
+    assert.equal(snow.length, 1, "South Island passes once");
     assert.equal(snow.find((note) => /Lindis Pass/.test(note.text)).at, 1, "at the first South Island inland stop");
     assert.doesNotMatch(at(south, "2030-03-04"), /雪链/, "autumn");
-    // Milford Road can still ask for chains in spring, after the passes' winter note ends.
-    assert.match(at(south, "2030-10-20"), /Milford Road/);
     assert.doesNotMatch(at(south, "2030-10-20"), /Lindis Pass/);
     // The month of each night counts: a stop that starts in late May reaches June.
-    assert.match(at(stops(["基督城", 1], ["Twizel", 2], ["Wānaka", 2], ["Te Anau", 2]), "2030-05-28"), /Lindis Pass/);
+    assert.match(at(stops(["基督城", 1], ["Twizel", 2], ["Wānaka", 2], ["但尼丁", 2]), "2030-05-28"), /Lindis Pass/);
     const cairns = stops(["凯恩斯", 3]);
     assert.match(at(cairns, "2030-11-10"), /防蜇网/);
     assert.doesNotMatch(at(cairns, "2030-09-01"), /防蜇/);
@@ -184,10 +181,10 @@ describe("route checks", () => {
 
 describe("bookings, getting ready and the text export", () => {
   it("lists what to book for the days the visitor kept, on their dates", () => {
-    const data = composePlan(library, sources, settings(stops(["基督城", 1], ["Twizel", 2], ["Wānaka", 2], ["Te Anau", 2], ["皇后镇", 2], ["奥克兰", 2])));
+    const data = composePlan(library, sources, settings(stops(["基督城", 1], ["Twizel", 2], ["Wānaka", 2], ["但尼丁", 2], ["皇后镇", 2], ["奥克兰", 2])));
     const items = ownTimeline(library, data, "2030-03-04", "2029-11-20");
     const titles = items.map((item) => item.title).join("|");
-    assert.match(titles, /Milford/);
+    assert.match(titles, /三合一/);
     assert.match(titles, /NZeTA/);
     assert.match(titles, /订租车/);
     assert.doesNotMatch(titles, /Gidley|外礁/);
@@ -215,7 +212,7 @@ describe("bookings, getting ready and the text export", () => {
   it("lists every meal the reference route booked ahead", () => {
     const data = composePlan(library, sources, settings(presetStops(library, "nz")));
     const titles = ownTimeline(library, data).map((item) => item.title).join("|");
-    for (const place of ["Kika", "Redcliff", "Blue Kanu", "Amano", "Gidley"]) assert.match(titles, new RegExp(place));
+    for (const place of ["Kika", "但尼丁", "Blue Kanu", "Amano", "Gidley"]) assert.match(titles, new RegExp(place));
   });
 
   it("skips car items when the visitor never drives", () => {

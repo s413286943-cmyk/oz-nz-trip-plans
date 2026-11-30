@@ -1,12 +1,12 @@
 {
-  "version": "09324ce65c3f",
+  "version": "624c66df8518",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
     "dates": "南半球夏天 · 17 天",
     "travelers": "2位成人",
-    "route": "悉尼3晚 → 基督城1晚 → Twizel3晚 → Wānaka2晚 → Te Anau2晚 → Queenstown2晚 → Auckland2晚 → 夜航回国",
-    "summary": "每天保留一个主要体验：悉尼Bondi海岸与城市漫步、湖区公路与星空、Mt Cook徒步、Wānaka的一顿晚餐、Milford峡湾、Glenorchy公路、Waitomo萤火虫洞和Hobbiton。",
+    "route": "悉尼3晚 → 基督城1晚 → Twizel3晚 → Wānaka2晚 → Dunedin2晚 → Queenstown2晚 → Auckland2晚 → 夜航回国",
+    "summary": "每天保留一个主要体验：悉尼Bondi海岸与城市漫步、湖区公路与星空、Mt Cook徒步、Wānaka的一顿晚餐、但尼丁的老城和海边动物、Glenorchy公路、Waitomo萤火虫洞和Hobbiton。",
     "statusNote": "时间都是当地时间。",
     "coverImageUrl": "/nz/cover.jpg",
     "coverImageAlt": "澳新 17 天：悉尼 + 新西兰南北岛"
@@ -37,7 +37,7 @@
     },
     {
       "id": "r-8ae35e1eb7",
-      "title": "Wānaka · 峡湾 · 皇后镇",
+      "title": "Wānaka · 但尼丁 · 皇后镇",
       "dayIds": [
         "d8",
         "d9",
@@ -47,7 +47,7 @@
         "d13"
       ],
       "imageUrl": "",
-      "summary": "Lindis Pass、Wānaka慢一天、Milford大巴游船、Glenorchy湖边公路。"
+      "summary": "Lindis Pass、Wānaka慢一天、但尼丁老城和奥塔哥半岛的信天翁企鹅、Glenorchy湖边公路。"
     },
     {
       "id": "r-79b487b344",
@@ -1192,7 +1192,7 @@
         },
         {
           "label": "保险",
-          "text": "基本险：碰撞起赔额 NZ$5,900，不含玻璃、轮胎、底盘，也不含道路救援。取车时在门店加买 MDW（Maximum Damage Waiver）：每天 NZ$48 另加手续费，9 天约 NZ$432，起赔额降到 0。另一档 LDW 每天 NZ$37，起赔额 NZ$1,500，只便宜约 NZ$99，所以选 MDW。MDW 含不含玻璃、轮胎和道路救援，取车时问清楚，请店员写进合同。费用刷卡另付。注意租车条款：在碎石路上开（施工路段和通往营地、住宿的路除外）、或开车弄坏底盘，都算禁止用途，买了 MDW 也不赔，最高要赔整车。Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road 和 Deer Park Heights 我们问过 ACE，都可以开，但出了损坏仍按合同条款算，底盘撞坏照样不赔。其他碎石路别开；租车前自己也发邮件问清，回信存在手机里随身带。"
+          "text": "基本险：碰撞起赔额 NZ$5,900，不含玻璃、轮胎、底盘，也不含道路救援。取车时在门店加买 MDW（Maximum Damage Waiver）：每天 NZ$48 另加手续费，9 天约 NZ$432，起赔额降到 0。另一档 LDW 每天 NZ$37，起赔额 NZ$1,500，只便宜约 NZ$99，所以选 MDW。MDW 含不含玻璃、轮胎和道路救援，取车时问清楚，请店员写进合同。费用刷卡另付。注意租车条款：在碎石路上开（施工路段和通往营地、住宿的路除外）、或开车弄坏底盘，都算禁止用途，买了 MDW 也不赔，最高要赔整车。Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road 和 Deer Park Heights 我们问过 ACE，都可以开；ACE 回信写明 Clay Cliffs 进场路、Moke Lake Road 和 Deer Park Heights 不算禁止用途，遵守其他条款时 MDW 照常有效。底盘、车顶和挡风玻璃以上、涉水、疏忽造成的损坏照样不赔；Deer Park Heights 只走园区指定的碎石路，被动物弄坏的不赔，别在车里喂、别让它们靠近车。其他碎石路别开；租车前自己也发邮件问清，请车行在租车单上加备注，回信存在手机里随身带。"
         },
         {
           "label": "住宿",
@@ -3034,47 +3034,51 @@
     {
       "id": "d10",
       "label": "D10",
-      "city": "Wānaka → Crown Range → Arrowtown → Kingston → Te Anau",
-      "base": "Te Anau",
-      "title": "翻Crown Range、经Arrowtown去Te Anau",
-      "focus": "完成最长的一次南岛转场，为Milford留足体力。",
-      "lodging": "Te Anau 的住处",
+      "city": "Wānaka → Clyde → Ranfurly → Dunedin",
+      "base": "Dunedin",
+      "title": "穿过中奥塔哥，开到海边的但尼丁",
+      "focus": "金色的高原公路、石头老镇，傍晚在老城和太平洋边走走。",
+      "lodging": "但尼丁的住处",
       "lodgingStatus": "",
-      "climateNote": "Central Otago晴热干燥；Te Anau约9–19°C，Fiordland多雨、云层变化快。",
-      "clothingNote": "车上备外套和雨具；到Te Anau后气温明显降低；带驱蚊液防沙蝇。",
+      "climateNote": "中奥塔哥晴热干燥；但尼丁靠海，约10–20°C，风大、天气变得快。",
+      "clothingNote": "路上夏装，到但尼丁加防风外套；Tunnel Beach 穿防滑的鞋。",
       "coverImageUrl": "/nz/d10.jpg",
-      "coverImageAlt": "D10 翻Crown Range、经Arrowtown去Te Anau",
-      "cityImageUrl": "/nz/city-te-anau.jpg",
-      "transport": "自驾 · 纯驾驶约3.5–4.5小时",
+      "coverImageAlt": "D10 穿过中奥塔哥，开到海边的但尼丁",
+      "cityImageUrl": "/nz/city-dunedin.jpg",
+      "transport": "自驾 · 纯驾驶约4–4.5小时",
       "leaveBy": "09:00左右出发；上午退房",
       "notes": [
         {
           "label": "住宿",
-          "text": "Te Anau 的住处，下午入住。"
+          "text": "但尼丁北边的住处，下午入住，有停车位。"
         },
         {
           "label": "驾驶安排",
-          "text": "纯驾驶约3.5–4.5小时，加Arrowtown午餐和停靠留5–6小时；抵达时间随休息调整。"
+          "text": "纯驾驶约4–4.5小时，路线 A 走 SH85 的高原公路，路线 B 走 SH8 经 Roxburgh 和 Lawrence，两条车程只差十来分钟。加停靠和午饭，15:00 前后到但尼丁。"
         },
         {
-          "label": "坏天气",
-          "text": "起雾、大风或下雨时别翻Crown Range，改走Cromwell（导航里有备选链接），从Frankton起两条路一样。"
+          "label": "老城",
+          "text": "火车站和 Octagon 下午可能人多，傍晚会松一些。"
+        },
+        {
+          "label": "海边",
+          "text": "Tunnel Beach 停车场晚上锁门；高潮或浪大时不下海滩，出发前看潮汐。来回约 1 小时，回程一路上坡。"
         }
       ],
       "lodgingResource": {
-        "id": "r-3f7df88979",
-        "title": "Te Anau 的住处",
+        "id": "r-e81c74ebdb",
+        "title": "但尼丁的住处",
         "type": "map",
-        "url": "https://www.google.com/maps/search/?api=1&query=Te+Anau%2C+New+Zealand",
+        "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "Google Maps"
       },
       "primaryResource": {
-        "id": "r-a0b77e1bd9",
-        "title": "第一段经Crown Range、Arrowtown到Frankton",
+        "id": "r-f7817501ed",
+        "title": "路线 A：经SH85到Dunedin",
         "type": "map",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cardrona+Hotel%2C+Cardrona%2C+New+Zealand%7CCrown+Range+Summit%2C+New+Zealand%7CArrowtown%2C+New+Zealand",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "导航07"
@@ -3091,75 +3095,69 @@
       "drive": {
         "id": "r-01231a7005",
         "dayId": "d10",
-        "title": "导航07 · Wānaka经Crown Range、Arrowtown → Te Anau",
-        "duration": "09:00左右出发；纯驾驶约3.5–4.5小时，加Arrowtown午餐和停靠留5–6小时，入住后不再远行。",
-        "sequence": "镇外住处 → Cardrona Valley Road / Cardrona → Crown Range Summit → Arrow Junction / Arrowtown → SH6 / Frankton → Kingston → Five Rivers → SH97 / Mossburn → SH94 / Te Anau → Te Anau 镇上",
-        "notes": "导航时把Cardrona、Arrowtown设为途经点，否则手机可能改走Cromwell。Crown Range是新西兰最高的铺装主干道之一（约1,076米），Queenstown一侧连续急弯；起雾、大风或下雨时改走备选的Cromwell路线（经Kawarau Gorge到Frankton，多约50公里、20–30分钟）。Frankton补油后继续南下，皇后镇中心游览留给第 12 天。",
+        "title": "导航07 · Wānaka → Dunedin",
+        "duration": "09:00左右出发；纯驾驶约4–4.5小时，连停靠、午饭到 15:00 前后到但尼丁。",
+        "sequence": "镇外住处 → SH6 / Cromwell → SH8 / Clyde → SH85 / Ophir → Ranfurly → Palmerston → SH1 → 但尼丁北边, Dunedin",
+        "notes": "路线 B 从 Clyde 继续走 SH8，经 Alexandra、Roxburgh、Lawrence、Milton 进城，车程差不多。高原上信号差，先下离线地图；Palmerston 再加一次油。",
         "legs": [
           {
             "sortOrder": 10,
-            "segment": "Wānaka → Cardrona → Crown Range Summit",
-            "driveTime": "约40–50分钟",
-            "stopNote": "山顶观景停车场短停10–15分钟；Cardrona Hotel可顺路拍照。"
+            "segment": "Wānaka → Cromwell → Clyde",
+            "driveTime": "约1小时05分",
+            "stopNote": "Clyde 停 25 分钟，加满油。"
           },
           {
             "sortOrder": 20,
-            "segment": "Crown Range → Arrowtown → Frankton",
-            "driveTime": "约30–40分钟（含绕进Arrowtown）",
-            "stopNote": "下山急弯慢行；Arrowtown按标识停车，午餐60–90分钟；Frankton加油。"
+            "segment": "Clyde → Ophir → Ranfurly",
+            "driveTime": "约1小时15分",
+            "stopNote": "Ophir 看老镇 25 分钟，Ranfurly 午饭。"
           },
           {
             "sortOrder": 30,
-            "segment": "Frankton → Kingston",
-            "driveTime": "约40–50分钟",
-            "stopNote": "湖边短休息10–20分钟；今天以转场为主。"
+            "segment": "Ranfurly → Palmerston → Dunedin",
+            "driveTime": "约1小时50分",
+            "stopNote": "Palmerston 短停 10 分钟；想看 Moeraki 就先往北再回来，多约 40 分钟车程。"
           },
           {
             "sortOrder": 40,
-            "segment": "Kingston → Five Rivers → Mossburn → Te Anau",
-            "driveTime": "约1.5–2小时",
-            "stopNote": "Five Rivers转SH97，Mossburn接SH94；不必默认绕到Lumsden。"
-          },
-          {
-            "sortOrder": 50,
-            "segment": "Te Anau → Te Anau 镇上",
-            "driveTime": "镇内短距离",
-            "stopNote": "下午入住，随后买翌日路餐。"
+            "segment": "（选路线 B）Clyde → Roxburgh → Lawrence → Dunedin",
+            "driveTime": "约3小时",
+            "stopNote": "沿 SH8 走，Roxburgh 或 Lawrence 午饭，从 Milton 进城。"
           }
         ],
         "resources": [
           {
-            "id": "r-a0b77e1bd9",
-            "title": "第一段经Crown Range、Arrowtown到Frankton",
+            "id": "r-f7817501ed",
+            "title": "路线 A：经SH85到Dunedin",
             "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cardrona+Hotel%2C+Cardrona%2C+New+Zealand%7CCrown+Range+Summit%2C+New+Zealand%7CArrowtown%2C+New+Zealand",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "导航07"
           },
           {
-            "id": "r-91f60433d3",
-            "title": "第二段Frankton到Te Anau",
+            "id": "r-5cbc232e2e",
+            "title": "路线 B：经SH8到Dunedin",
             "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=Te+Anau%2C+New+Zealand&travelmode=driving&waypoints=Kingston%2C+Otago%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CMossburn%2C+New+Zealand",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CLawrence%2C+New+Zealand",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "导航07"
           },
           {
-            "id": "r-bc8a15840e",
-            "title": "备选：经Cromwell到Frankton",
+            "id": "r-00f5d5e4a1",
+            "title": "Moeraki Boulders",
             "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cromwell+Heritage+Precinct%2C+Cromwell%2C+New+Zealand",
+            "url": "https://www.google.com/maps/search/?api=1&query=Moeraki+Boulders%2C+New+Zealand",
             "imageUrl": "",
             "imageAlt": "",
-            "sourceNote": "导航07"
+            "sourceNote": "Google Maps"
           },
           {
-            "id": "r-d9809c187d",
-            "title": "NZTA Five Rivers路口资料",
+            "id": "r-f77437c00f",
+            "title": "NZTA路况",
             "type": "official",
-            "url": "https://www.nzta.govt.nz/driving-skills/safe-driving-habits/following-speed-limits/state-highway-speed-management/speed-limit-reviews-under-the-2024-rule/targeted-speed-limit-reviews-canterbury-west-coast-southland/sh6-five-riverssh97-isz-approved-speed-limit-change-100kmh-100-60kmh-variable",
+            "url": "https://www.journeys.nzta.govt.nz/journey-planner",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "NZTA"
@@ -3169,89 +3167,144 @@
       "blocks": [
         {
           "dayId": "d10",
-          "sortOrder": 10,
+          "sortOrder": 11,
           "period": "09:00左右",
-          "place": "Wānaka → Cardrona → Crown Range",
-          "activity": "退房出发，沿Cardrona Valley Road经Cardrona小镇（在老 Cardrona Hotel 门口停一下拍照）翻Crown Range；山顶观景点短停，下山到 Arrow Junction。",
-          "highlight": "最长转场日",
-          "tip": "下山一侧连续急弯，低速档慢下。",
-          "choice": "路线 A · 翻 Crown Range",
-          "miss": "Cromwell 那条更好开的路；Crown Range 下山急弯多，开车更累。",
+          "place": "Wānaka → Cromwell → SH85 高原",
+          "activity": "退房出发。经 Cromwell 和 Clyde 上 SH85，沿着金色的 Maniototo 高原往海边开；路上车少，可以慢慢开。",
+          "highlight": "高原公路",
+          "tip": "高原上加油站少，Clyde 或 Alexandra 加满；信号不稳，先下离线地图。",
+          "choice": "路线 A · 走高原（SH85）",
+          "miss": "Roxburgh 的果园和 Lawrence 的淘金小镇（第 12 天回程会经过）。",
           "resources": [
             {
-              "id": "r-a0b77e1bd9",
-              "title": "第一段经Crown Range、Arrowtown到Frankton",
+              "id": "r-f7817501ed",
+              "title": "路线 A：经SH85到Dunedin",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cardrona+Hotel%2C+Cardrona%2C+New+Zealand%7CCrown+Range+Summit%2C+New+Zealand%7CArrowtown%2C+New+Zealand",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7COphir%2C+New+Zealand%7CRanfurly%2C+New+Zealand%7CPalmerston%2C+Otago%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "导航07"
             }
           ],
-          "id": "d10-10"
+          "id": "d10-11"
         },
         {
           "dayId": "d10",
-          "sortOrder": 12,
+          "sortOrder": 13,
           "period": "09:00左右",
-          "place": "Wānaka → Cromwell → Kawarau 峡谷",
-          "activity": "起雾、大风或下雨就走这条：经 Cromwell 和 Kawarau 峡谷到 Arrow Junction，多约 50 公里、20–30 分钟，照样去 Arrowtown；第 8 天没去 Cromwell 的话，可以在 Old Cromwell 老街停一下。",
-          "highlight": "坏天气改道",
+          "place": "Wānaka → Cromwell → SH8 河谷",
+          "activity": "经 Cromwell、Clyde、Alexandra 走 SH8，沿 Clutha 河经 Roxburgh 和 Lawrence，从 Milton 上 SH1 进但尼丁。",
+          "highlight": "河谷和小镇",
           "tip": "",
-          "choice": "路线 B · 经 Cromwell",
-          "miss": "Crown Range 山顶观景和 Cardrona 小镇。",
+          "choice": "路线 B · 走河谷（SH8）",
+          "miss": "Ophir 和 Maniototo 高原；第 12 天回程要再走一遍这条路。",
           "resources": [
             {
-              "id": "r-bc8a15840e",
-              "title": "备选：经Cromwell到Frankton",
+              "id": "r-5cbc232e2e",
+              "title": "路线 B：经SH8到Dunedin",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cromwell+Heritage+Precinct%2C+Cromwell%2C+New+Zealand",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Dunedin%2C+New+Zealand&travelmode=driving&waypoints=Clyde%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CLawrence%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "导航07"
             }
           ],
-          "id": "d10-12"
+          "id": "d10-13"
         },
         {
           "dayId": "d10",
           "sortOrder": 15,
-          "period": "上午 · 约 15 分钟",
-          "place": "Kawarau Bridge 蹦极点",
-          "activity": "老吊桥上看人蹦极，免费停车、免费看，有咖啡和洗手间。走 A 线从 Arrow Junction 往东多开约 5 分钟；走 B 线会直接路过。",
-          "highlight": "看蹦极",
-          "tip": "营业约 9:30–16:00，以当天为准。",
-          "choice": "可加 · 看蹦极",
-          "miss": "到 Te Anau 晚 20–30 分钟。",
+          "period": "下午 · 约 45 分钟",
+          "place": "Moeraki Boulders",
+          "activity": "走高原的话，从 Palmerston 往北多开约 20 分钟，到海滩看一排排圆石；再回头往但尼丁开。",
+          "highlight": "海滩上的圆石",
+          "tip": "低潮时看得最全，看潮汐表。",
+          "choice": "可加 · Moeraki 圆石",
+          "miss": "老城慢走的时间；到但尼丁晚约 1 小时 20 分。",
           "resources": [
             {
-              "id": "r-0032708378",
-              "title": "Kawarau Bridge 蹦极中心",
-              "type": "official",
-              "url": "https://www.bungy.co.nz/queenstown/kawarau-bungy-centre/",
+              "id": "r-00f5d5e4a1",
+              "title": "Moeraki Boulders",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Moeraki+Boulders%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "AJ Hackett"
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d10-15"
         },
         {
           "dayId": "d10",
-          "sortOrder": 20,
-          "period": "上午后段至中午",
-          "place": "Arrowtown",
-          "activity": "Arrowtown老街散步、午餐或咖啡，约60–90分钟；之后到Frankton加油。",
-          "highlight": "淘金小镇午餐",
+          "sortOrder": 18,
+          "period": "10:05–10:30",
+          "place": "Clyde",
+          "activity": "石头老街上走走，喝杯咖啡，上洗手间、加油。",
+          "highlight": "石头老街",
           "tip": "",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-68dbbc27ac",
-              "title": "Arrowtown",
+              "id": "r-8e4dd9e616",
+              "title": "Clyde",
               "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=Arrowtown%2C+New+Zealand",
+              "url": "https://www.google.com/maps/search/?api=1&query=Clyde%2C+Central+Otago%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d10-18"
+        },
+        {
+          "dayId": "d10",
+          "sortOrder": 19,
+          "period": "11:00–11:25",
+          "place": "Ophir",
+          "activity": "走高原时停一下：老邮局和石头屋小镇，走 15–20 分钟就够。",
+          "highlight": "石头小镇",
+          "tip": "只停镇上铺装的路边。",
+          "choice": "可加 · Ophir 小镇",
+          "miss": "午饭前约 25 分钟的休息。",
+          "resources": [
+            {
+              "id": "r-4d14a65189",
+              "title": "Ophir",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ophir%2C+Central+Otago%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d10-19"
+        },
+        {
+          "dayId": "d10",
+          "sortOrder": 20,
+          "period": "12:10–12:55",
+          "place": "路上的小镇",
+          "activity": "走高原在 Ranfurly 吃午饭，顺便看看 Art Deco 老房子；走河谷就在 Roxburgh 或 Lawrence 找家咖啡馆。",
+          "highlight": "中途午饭",
+          "tip": "小镇的咖啡馆关门早，13:00 前进门。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-29ff998d13",
+              "title": "Ranfurly",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ranfurly%2C+Otago%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-5ff1f4eb4b",
+              "title": "Roxburgh",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Roxburgh%2C+Otago%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "Google Maps"
@@ -3261,46 +3314,23 @@
         },
         {
           "dayId": "d10",
-          "sortOrder": 22,
-          "period": "午饭前后 · 约 40 分钟",
-          "place": "Arrowtown 华人淘金者遗址",
-          "activity": "从主街走 5 分钟到河边的 Chinese Settlement：19 世纪华人淘金者住过的石屋和 Ah Lum's Store，边走边看说明，最多 40 分钟。免费。",
-          "highlight": "华人淘金史",
-          "tip": "Ah Lum's Store 每天开放，具体时间以当天为准。",
-          "choice": "可加 · 华人淘金者遗址",
-          "miss": "Arrowtown 主街逛街、喝咖啡的时间。",
-          "resources": [
-            {
-              "id": "r-6bc883edf0",
-              "title": "Arrowtown Chinese Settlement",
-              "type": "official",
-              "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/arrowtown-area/things-to-do/arrowtown-chinese-settlement/",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "DOC"
-            }
-          ],
-          "id": "d10-22"
-        },
-        {
-          "dayId": "d10",
           "sortOrder": 30,
-          "period": "中午至下午",
-          "place": "Kingston → Five Rivers → Mossburn",
-          "activity": "经Kingston、Five Rivers、Mossburn到Te Anau；Kingston湖边短停，分段休息。",
-          "highlight": "分段休息",
+          "period": "13:00–15:00",
+          "place": "→ Dunedin",
+          "activity": "走高原从 Palmerston 接 SH1，从北边进城；走河谷从 Milton 接 SH1，从南边进城。",
+          "highlight": "看见海了",
           "tip": "",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-91f60433d3",
-              "title": "第二段Frankton到Te Anau",
+              "id": "r-e81c74ebdb",
+              "title": "但尼丁的住处",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=Te+Anau%2C+New+Zealand&travelmode=driving&waypoints=Kingston%2C+Otago%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CMossburn%2C+New+Zealand",
+              "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "导航07"
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d10-30"
@@ -3308,77 +3338,183 @@
         {
           "dayId": "d10",
           "sortOrder": 40,
-          "period": "15:00–16:30左右",
-          "place": "Te Anau",
-          "activity": "入住，购买翌日路餐、看一眼明早RealNZ的集合点。",
-          "highlight": "为Milford准备",
+          "period": "15:00–15:40",
+          "place": "但尼丁北边",
+          "activity": "自助入住，车停门口，歇一会儿。",
+          "highlight": "入住但尼丁",
           "tip": "",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-3f7df88979",
-              "title": "Te Anau 的住处",
+              "id": "r-e81c74ebdb",
+              "title": "但尼丁的住处",
               "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=Te+Anau%2C+New+Zealand",
+              "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "Google Maps"
-            },
-            {
-              "id": "r-f8b6323430",
-              "title": "RealNZ Visitor Centre",
-              "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "集合点"
             }
           ],
           "id": "d10-40"
         },
         {
           "dayId": "d10",
-          "sortOrder": 50,
-          "period": "17:30",
-          "place": "Te Anau镇上",
-          "activity": "早点吃晚饭。",
-          "highlight": "",
-          "tip": "",
-          "choice": "",
-          "miss": "",
-          "resources": [],
-          "id": "d10-50"
-        },
-        {
-          "dayId": "d10",
-          "sortOrder": 60,
-          "period": "傍晚",
-          "place": "Te Anau Lakefront",
-          "activity": "沿Lakefront Drive散步，湖岸朝西，看日落落在湖上，看完回去早点睡。",
-          "highlight": "湖上日落",
-          "tip": "明早09:15去Milford报到。",
+          "sortOrder": 45,
+          "period": "16:00–17:15",
+          "place": "但尼丁火车站 → Toitū → Octagon",
+          "activity": "开车进城停有标识的车位：先看火车站的外立面和马赛克大厅，再去旁边的 Toitū 移民博物馆（10:00–17:00，免费），最后走到 Octagon 看 St Paul’s 大教堂。",
+          "highlight": "苏格兰移民的老城",
+          "tip": "Toitū 17:00 关门，先去它。",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-7471fd434e",
-              "title": "到 RealNZ 集合点",
+              "id": "r-27dd37b690",
+              "title": "Dunedin Railway Station",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand&travelmode=walking",
+              "url": "https://www.google.com/maps/search/?api=1&query=Dunedin+Railway+Station%2C+Anzac+Square%2C+Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "步行"
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-7c2815463b",
+              "title": "Toitū Otago Settlers Museum",
+              "type": "official",
+              "url": "https://www.toituosm.com/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "每天 10:00–17:00，免费"
+            },
+            {
+              "id": "r-8bdc9ba18e",
+              "title": "The Octagon",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=The+Octagon%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d10-45"
+        },
+        {
+          "dayId": "d10",
+          "sortOrder": 50,
+          "period": "傍晚",
+          "place": "Tunnel Beach",
+          "activity": "开约 15 分钟到 Tunnel Beach，来回 2.6km、约 1 小时，走到崖边看拱门和凿穿的隧道。",
+          "highlight": "崖边和隧道",
+          "tip": "停车场晚上锁门，高潮或浪大时只到第一个观景点；停车场可能是碎石，没问过 ACE 就不开进去。",
+          "choice": "可加 · Tunnel Beach",
+          "miss": "在城里和海边慢慢走的时间；回程是上坡。",
+          "resources": [
+            {
+              "id": "r-f9a70e40b9",
+              "title": "Tunnel Beach Walk",
+              "type": "official",
+              "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/dunedin-area/things-to-do/tunnel-beach-walk/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "DOC"
+            },
+            {
+              "id": "r-612a41686f",
+              "title": "Tunnel Beach 停车场",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Tunnel+Beach+Car+Park%2C+Tunnel+Beach+Road%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d10-50"
+        },
+        {
+          "dayId": "d10",
+          "sortOrder": 55,
+          "period": "下雨或大风时",
+          "place": "Toitū 博物馆",
+          "activity": "在 Toitū 多待一会儿，再去 Octagon 边上喝杯热的，不去海边。",
+          "highlight": "雨天备选",
+          "tip": "",
+          "choice": "雨天备选",
+          "miss": "Tunnel Beach 和 St Clair 海滩。",
+          "resources": [
+            {
+              "id": "r-7c2815463b",
+              "title": "Toitū Otago Settlers Museum",
+              "type": "official",
+              "url": "https://www.toituosm.com/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "每天 10:00–17:00，免费"
+            }
+          ],
+          "id": "d10-55"
+        },
+        {
+          "dayId": "d10",
+          "sortOrder": 60,
+          "period": "晚上",
+          "place": "The Esplanade",
+          "activity": "在 St Clair 海边的 Esplanade 吃晚饭，窗外就是太平洋。",
+          "highlight": "海边晚饭",
+          "tip": "晚上关门，要订位。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-50f014dc5c",
+              "title": "The Esplanade",
+              "type": "restaurant",
+              "url": "https://www.esplanade.co/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": ""
+            },
+            {
+              "id": "r-bbe0a1c413",
+              "title": "St Clair Beach",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=St+Clair+Beach%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d10-60"
         },
         {
           "dayId": "d10",
+          "sortOrder": 65,
+          "period": "饭后",
+          "place": "St Clair Beach",
+          "activity": "饭后在海滩走走，看晚上的日落，再开回住处。",
+          "highlight": "海边日落",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-bbe0a1c413",
+              "title": "St Clair Beach",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=St+Clair+Beach%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d10-65"
+        },
+        {
+          "dayId": "d10",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Wānaka / Arrowtown / Te Anau",
-          "activity": "早餐：Wānaka；午餐：Arrowtown；晚餐：17:30在Te Anau镇上",
+          "place": "Wānaka / 路上 / St Clair",
+          "activity": "早餐：Wānaka；午餐：Ranfurly（走河谷就在 Roxburgh 或 Lawrence）；晚餐：The Esplanade（要订）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -3392,212 +3528,453 @@
     {
       "id": "d11",
       "label": "D11",
-      "city": "Te Anau ↔ Milford Sound",
-      "base": "Te Anau",
-      "title": "Milford Sound大巴与游船日",
-      "focus": "把今天交给RealNZ，坐在车窗和船边看峡湾。",
-      "lodging": "Te Anau 的住处",
+      "city": "Dunedin ↔ Otago Peninsula",
+      "base": "Dunedin",
+      "title": "奥塔哥半岛：信天翁、海狮和黄眼企鹅",
+      "focus": "沿半岛开一圈，看皇家信天翁的巢区，再坐船出海，傍晚找黄眼企鹅。",
+      "lodging": "但尼丁的住处",
       "lodgingStatus": "",
-      "climateNote": "Milford Sound全年多雨，约8–17°C，船头风大、水雾重。",
-      "clothingNote": "防水外套＋保暖层、防滑鞋、驱蚊液；雨天瀑布反而更壮观。",
+      "climateNote": "半岛约9–19°C，海边风大，阵雨来得快。",
+      "clothingNote": "防水防风外套＋保暖层、防滑鞋；船上也借得到外套。",
       "coverImageUrl": "/nz/d11.jpg",
-      "coverImageAlt": "D11 Milford Sound大巴与游船日",
-      "cityImageUrl": "/nz/city-te-anau.jpg",
-      "transport": "RealNZ大巴＋游船",
-      "leaveBy": "09:15到前台，09:30前完成报到",
+      "coverImageAlt": "D11 奥塔哥半岛：信天翁、海狮和黄眼企鹅",
+      "cityImageUrl": "/nz/city-dunedin.jpg",
+      "transport": "自驾半岛 · 合计约2小时20分",
+      "leaveBy": "09:15 出发；12:45 前到信天翁中心报到",
       "notes": [
         {
           "label": "住宿",
-          "text": "Te Anau 的住处，第二晚。"
+          "text": "但尼丁的住处，第二晚。"
         },
         {
-          "label": "天气",
-          "text": "暴雨、落石时Milford Road（SH94）会临时封路，RealNZ可能取消或改期。前一晚和当天早上看RealNZ通知；若取消，按时间线里的“雨天备选”在 Te Anau 走走，不临时补订其他项目。"
+          "label": "套票",
+          "text": "Triple Crown 三合一套票，两人 NZ$342：13:00 信天翁、15:30 出海、17:00 黄眼企鹅，三处之间开车 5–10 分钟，每项提前 15 分钟报到。主办方会发行程单，顺序有变以那份为准。"
         },
         {
-          "label": "沙蝇",
-          "text": "Milford码头和Te Anau湖边沙蝇多，叮咬会痒好几天；下车前喷驱蚊液，长袖长裤更稳。"
+          "label": "碎石路",
+          "text": "只走铺装的 Highcliff Road、Portobello Road、Harington Point Road 和 Seal Point Road；Allans Beach、Cape Saunders、Sandymount、Hoopers Inlet、Papanui Inlet 这些碎石路 ACE 没说可以开，导航带过去就掉头。"
         },
         {
-          "label": "集合",
-          "text": "09:15到前台；有行李或下雨时打车提前到。不含午餐。"
+          "label": "动物",
+          "text": "海狮和企鹅不保证看得到。离海狮至少 20 米、企鹅至少 50 米，不用闪光灯。"
         },
         {
-          "label": "路上看什么",
-          "text": "Eglinton Valley 的草谷、Mirror Lakes、Homer Tunnel 两侧的 U 形冰川谷和花岗岩山壁。在哪儿停由司机安排；Lake Gunn 森林步道要自己开车才走得了，这次不安排。"
+          "label": "加油吃饭",
+          "text": "出城前加满油；半岛上吃的少，在信天翁中心的咖啡厅吃午饭，企鹅团前备点零食。"
         }
       ],
       "lodgingResource": {
-        "id": "r-3f7df88979",
-        "title": "Te Anau 的住处",
+        "id": "r-e81c74ebdb",
+        "title": "但尼丁的住处",
         "type": "map",
-        "url": "https://www.google.com/maps/search/?api=1&query=Te+Anau%2C+New+Zealand",
+        "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "Google Maps"
       },
       "primaryResource": {
-        "id": "r-f8b6323430",
-        "title": "RealNZ Visitor Centre",
+        "id": "r-3e4f409019",
+        "title": "奥塔哥半岛到信天翁中心",
         "type": "map",
-        "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Dunedin%2C+New+Zealand&destination=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand&travelmode=driving&waypoints=Highcliff+Road%2C+Dunedin%2C+New+Zealand%7CPortobello%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
-        "sourceNote": "集合点"
+        "sourceNote": "导航11"
       },
       "ticketResource": {
-        "id": "r-5fae72ce4a",
-        "title": "RealNZ Te Anau 往返大巴＋Milford游船",
+        "id": "r-236170862d",
+        "title": "Triple Crown 三合一：信天翁＋出海＋黄眼企鹅",
         "type": "booking",
-        "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+        "url": "https://albatross.org.nz/combo-tours/triple-crown-combo/",
         "imageUrl": "",
         "imageAlt": "",
-        "sourceNote": "09:30前报到，09:50–17:00"
+        "sourceNote": "13:00 / 15:30 / 17:00，每项提前 15 分钟报到"
       },
-      "drive": null,
+      "drive": {
+        "id": "r-921ada3f6a",
+        "dayId": "d11",
+        "title": "导航11 · 奥塔哥半岛",
+        "duration": "09:15 出发；全天约 80km，开车合计约2小时20分，傍晚 19:20 前后回城。",
+        "sequence": "但尼丁北边 → Highcliff Road → Sandfly Bay（Seal Point Road） → Portobello → 信天翁中心（1259 Harington Point Road） → Wellers Rock Wharf（813 Harington Point Road） → The OPERA（45 Pakihau Road） → Portobello Road → 城里 Etrusco → 住处",
+        "notes": "三处都在半岛尽头，之间开 5–10 分钟。只走铺装路；Allans Beach、Cape Saunders、Sandymount、Hoopers Inlet、Papanui Inlet 这些碎石路不开。别走 SH88 到 Port Chalmers，那边过不来。",
+        "legs": [
+          {
+            "sortOrder": 10,
+            "segment": "住处 → Highcliff Road → Sandfly Bay",
+            "driveTime": "约25分钟",
+            "stopNote": "不去就 10:45 直接去 Portobello。"
+          },
+          {
+            "sortOrder": 20,
+            "segment": "Sandfly Bay → Portobello → 信天翁中心",
+            "driveTime": "约40分钟",
+            "stopNote": "Portobello 短停。"
+          },
+          {
+            "sortOrder": 30,
+            "segment": "信天翁中心 → Wellers Rock → The OPERA",
+            "driveTime": "各约5–7分钟",
+            "stopNote": "15:15 前到码头，16:45 前到 The OPERA。"
+          },
+          {
+            "sortOrder": 40,
+            "segment": "The OPERA → 城里",
+            "driveTime": "约45分钟",
+            "stopNote": "沿 Portobello Road 回城。"
+          }
+        ],
+        "resources": [
+          {
+            "id": "r-3e4f409019",
+            "title": "奥塔哥半岛到信天翁中心",
+            "type": "map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Dunedin%2C+New+Zealand&destination=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand&travelmode=driving&waypoints=Highcliff+Road%2C+Dunedin%2C+New+Zealand%7CPortobello%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "导航11"
+          },
+          {
+            "id": "r-6ac5bc0655",
+            "title": "Sandfly Bay 停车场",
+            "type": "map",
+            "url": "https://www.google.com/maps/search/?api=1&query=Sandfly+Bay+Car+Park%2C+Seal+Point+Road%2C+Otago+Peninsula%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "Google Maps"
+          },
+          {
+            "id": "r-6a026975c4",
+            "title": "Royal Albatross Centre",
+            "type": "map",
+            "url": "https://www.google.com/maps/search/?api=1&query=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "Google Maps"
+          },
+          {
+            "id": "r-a5fd8ec83e",
+            "title": "Wellers Rock Wharf",
+            "type": "map",
+            "url": "https://www.google.com/maps/search/?api=1&query=Wellers+Rock+Wharf%2C+813+Harington+Point+Road%2C+Otakou%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "Google Maps"
+          },
+          {
+            "id": "r-755793467d",
+            "title": "The OPERA",
+            "type": "map",
+            "url": "https://www.google.com/maps/search/?api=1&query=The+OPERA%2C+45+Pakihau+Road%2C+Harington+Point%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "Google Maps"
+          }
+        ]
+      },
       "blocks": [
         {
           "dayId": "d11",
           "sortOrder": 10,
-          "period": "08:00左右",
-          "place": "Te Anau",
-          "activity": "早餐，带好防水外套、保暖层、防滑鞋、路餐和饮水。",
+          "period": "08:30–09:15",
+          "place": "住处 · 出发准备",
+          "activity": "早餐，带好防水外套、保暖层、零食和水；出城前把油加满。",
           "highlight": "装备检查",
-          "tip": "",
-          "choice": "",
-          "miss": "",
-          "resources": [],
-          "id": "d11-10"
-        },
-        {
-          "dayId": "d11",
-          "sortOrder": 20,
-          "period": "09:15左右到，09:30前完成报到",
-          "place": "RealNZ Visitor Centre",
-          "activity": "RealNZ Visitor Centre前台，85 Lakefront Drive, Te Anau。",
-          "highlight": "集合",
           "tip": "",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-f8b6323430",
-              "title": "RealNZ Visitor Centre",
+              "id": "r-e81c74ebdb",
+              "title": "但尼丁的住处",
               "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+              "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "集合点"
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d11-10"
+        },
+        {
+          "dayId": "d11",
+          "sortOrder": 20,
+          "period": "09:40–10:50",
+          "place": "Sandfly Bay",
+          "activity": "走 Highcliff Road 高处过去，停 Seal Point Road 尽头，走到观景台看海湾；想看海狮就顺沙丘下到海滩。",
+          "highlight": "海湾和海狮",
+          "tip": "夏天部分沙滩不让进，按指示牌从观景台下去；沙丘陡，回来费力。停车场可能是碎石，没问过 ACE 就停铺装路边。离海狮 20 米以上。",
+          "choice": "可加 · Sandfly Bay",
+          "miss": "早上多睡一会儿；不去就 10:45 出发。",
+          "resources": [
+            {
+              "id": "r-8a36d2b3fe",
+              "title": "Sandfly Bay Track",
+              "type": "official",
+              "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/otago-peninsula-area/things-to-do/sandfly-bay-track/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "DOC"
             },
             {
-              "id": "r-7471fd434e",
-              "title": "到 RealNZ 集合点",
+              "id": "r-6ac5bc0655",
+              "title": "Sandfly Bay 停车场",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand&travelmode=walking",
+              "url": "https://www.google.com/maps/search/?api=1&query=Sandfly+Bay+Car+Park%2C+Seal+Point+Road%2C+Otago+Peninsula%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "步行"
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d11-20"
         },
         {
           "dayId": "d11",
-          "sortOrder": 30,
-          "period": "09:50–17:00",
-          "place": "Milford Sound",
-          "activity": "Te Anau 往返大巴＋Milford特色游船，2成人。以运营商安排的沿途停靠为准。",
-          "highlight": "峡湾",
+          "sortOrder": 25,
+          "period": "11:10–11:25",
+          "place": "Portobello",
+          "activity": "港湾边的小镇，喝杯咖啡歇一下。",
+          "highlight": "港湾小镇",
           "tip": "",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-5fae72ce4a",
-              "title": "RealNZ Te Anau 往返大巴＋Milford游船",
-              "type": "booking",
-              "url": "https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand",
+              "id": "r-aed6d10957",
+              "title": "Portobello",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Portobello%2C+Otago+Peninsula%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "09:30前报到，09:50–17:00"
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d11-25"
+        },
+        {
+          "dayId": "d11",
+          "sortOrder": 30,
+          "period": "11:50–12:40",
+          "place": "Royal Albatross Centre",
+          "activity": "开到半岛尽头的皇家信天翁中心，在 Toroa Café 吃午饭。",
+          "highlight": "半岛尽头",
+          "tip": "信天翁团 12:45 前报到。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-6a026975c4",
+              "title": "Royal Albatross Centre",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-204f83c26b",
+              "title": "皇家信天翁中心",
+              "type": "official",
+              "url": "https://albatross.org.nz/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网"
             }
           ],
           "id": "d11-30"
         },
         {
           "dayId": "d11",
-          "sortOrder": 35,
-          "period": "Milford 取消时",
-          "place": "Te Anau 湖边 · 鸟类保护区 · Kepler 湖边段",
-          "activity": "沿湖往南走到 Punanga Manu o Te Anau 鸟类保护区（日出到日落开放，免费，欢迎捐款），再到 Kepler Track 停车场，走一段湖边林间步道到 Dock Bay，往返约 1 小时。",
-          "highlight": "雨天备选",
-          "tip": "DOC 讲解团每天 10:30，每人约 NZ$10，在 DOC 游客中心买票，以当天为准。",
-          "choice": "雨天备选",
-          "miss": "Milford 峡湾和整条 Milford Road。",
+          "sortOrder": 32,
+          "period": "13:00–14:00",
+          "place": "Royal Albatross Centre",
+          "activity": "信天翁 Albatross Tour，先听讲解看短片，再走上坡到玻璃观测室看巢区，约半小时。",
+          "highlight": "信天翁",
+          "tip": "12:45 前报到，不用闪光灯；上坡有点陡。",
+          "choice": "",
+          "miss": "",
           "resources": [
             {
-              "id": "r-715ed9d989",
-              "title": "Punanga Manu o Te Anau 鸟类保护区",
-              "type": "official",
-              "url": "https://www.doc.govt.nz/teanaubirdsanctuary",
+              "id": "r-236170862d",
+              "title": "Triple Crown 三合一：信天翁＋出海＋黄眼企鹅",
+              "type": "booking",
+              "url": "https://albatross.org.nz/combo-tours/triple-crown-combo/",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "DOC"
+              "sourceNote": "13:00 / 15:30 / 17:00，每项提前 15 分钟报到"
             },
             {
-              "id": "r-fe7d4a5f9f",
-              "title": "DOC：游客中心到 Kepler Track 停车场",
+              "id": "r-204f83c26b",
+              "title": "皇家信天翁中心",
               "type": "official",
-              "url": "https://doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/visitor-centre-to-kepler-track-carpark-walk",
+              "url": "https://albatross.org.nz/",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "DOC"
+              "sourceNote": "官网"
+            }
+          ],
+          "id": "d11-32"
+        },
+        {
+          "dayId": "d11",
+          "sortOrder": 34,
+          "period": "14:00–15:00",
+          "place": "信天翁中心 → Wellers Rock",
+          "activity": "在崖边观景台看海鸟、上洗手间，15:00 开车去 Wellers Rock 码头（约 7 分钟）。",
+          "highlight": "崖边看海",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-a5fd8ec83e",
+              "title": "Wellers Rock Wharf",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Wellers+Rock+Wharf%2C+813+Harington+Point+Road%2C+Otakou%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d11-34"
+        },
+        {
+          "dayId": "d11",
+          "sortOrder": 35,
+          "period": "出海停航时",
+          "place": "Portobello · Larnach Castle",
+          "activity": "船停了就别赶，去 Larnach Castle 看花园和城堡，或在 Portobello 喝咖啡，再按企鹅团的时间去 The OPERA。",
+          "highlight": "雨天备选",
+          "tip": "城堡夏天最后入场 17:00。",
+          "choice": "雨天备选",
+          "miss": "出海看信天翁、海狮和海豚。",
+          "resources": [
+            {
+              "id": "r-b97d55780b",
+              "title": "Larnach Castle",
+              "type": "official",
+              "url": "https://www.larnachcastle.co.nz/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网"
             }
           ],
           "id": "d11-35"
         },
         {
           "dayId": "d11",
-          "sortOrder": 40,
-          "period": "晚上",
-          "place": "The Redcliff",
-          "activity": "回镇上在 The Redcliff 吃晚饭，两人，12 Mokonui Street。Milford 约 17:00 回来，先回住处歇一下。",
-          "highlight": "晚饭",
-          "tip": "桌子保留 15 分钟，晚到先打电话 03 249 7431。",
+          "sortOrder": 36,
+          "period": "15:30–16:30",
+          "place": "Wellers Rock Wharf",
+          "activity": "Wildlife Cruise 一小时，绕 Taiaroa Head 出海，看信天翁、海狮，运气好看到小蓝企鹅或海豚。",
+          "highlight": "坐船出海",
+          "tip": "15:15 前到码头报到；怕晕船先吃药，船上有防水外套。",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-44b13f5a55",
-              "title": "The Redcliff",
-              "type": "restaurant",
-              "url": "https://theredcliff.co.nz/",
+              "id": "r-236170862d",
+              "title": "Triple Crown 三合一：信天翁＋出海＋黄眼企鹅",
+              "type": "booking",
+              "url": "https://albatross.org.nz/combo-tours/triple-crown-combo/",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": ""
+              "sourceNote": "13:00 / 15:30 / 17:00，每项提前 15 分钟报到"
+            },
+            {
+              "id": "r-a5fd8ec83e",
+              "title": "Wellers Rock Wharf",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Wellers+Rock+Wharf%2C+813+Harington+Point+Road%2C+Otakou%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d11-36"
+        },
+        {
+          "dayId": "d11",
+          "sortOrder": 40,
+          "period": "17:00–18:30",
+          "place": "The OPERA",
+          "activity": "黄眼企鹅保护区讲解团，走丛林小径，在隐蔽的观察点找企鹅，约 90 分钟。",
+          "highlight": "黄眼企鹅",
+          "tip": "16:45 前报到；有坡和台阶，穿防滑鞋，不保证看得到企鹅。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-236170862d",
+              "title": "Triple Crown 三合一：信天翁＋出海＋黄眼企鹅",
+              "type": "booking",
+              "url": "https://albatross.org.nz/combo-tours/triple-crown-combo/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "13:00 / 15:30 / 17:00，每项提前 15 分钟报到"
+            },
+            {
+              "id": "r-755793467d",
+              "title": "The OPERA",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=The+OPERA%2C+45+Pakihau+Road%2C+Harington+Point%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d11-40"
         },
         {
           "dayId": "d11",
-          "sortOrder": 50,
-          "period": "饭后",
-          "place": "Te Anau Lakefront",
-          "activity": "饭后沿湖边走走，看湖上日落，然后回住宿。",
-          "highlight": "饭后散步",
+          "sortOrder": 45,
+          "period": "18:30–19:20",
+          "place": "Portobello Road → 城里",
+          "activity": "沿港湾的 Portobello Road 慢慢开回城，约 45 分钟，直接停到餐厅附近。",
+          "highlight": "港湾公路",
           "tip": "",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-7471fd434e",
-              "title": "到 RealNZ 集合点",
+              "id": "r-69a1dd5960",
+              "title": "Etrusco at the Savoy",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau%2C+New+Zealand&travelmode=walking",
+              "url": "https://www.google.com/maps/search/?api=1&query=Etrusco+at+the+Savoy%2C+Moray+Place%2C+Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "步行"
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d11-45"
+        },
+        {
+          "dayId": "d11",
+          "sortOrder": 50,
+          "period": "19:30–21:00",
+          "place": "Etrusco at the Savoy",
+          "activity": "在城里的老意大利餐厅 Etrusco 吃晚饭，吃完早点回去。",
+          "highlight": "城里晚饭",
+          "tip": "每天 17:30 起营业，先订位，问清最晚点单；明早 08:00 出发，22:00 前睡。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-690bb32468",
+              "title": "Etrusco at the Savoy",
+              "type": "restaurant",
+              "url": "https://www.etrusco.co.nz/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": ""
+            },
+            {
+              "id": "r-69a1dd5960",
+              "title": "Etrusco at the Savoy",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Etrusco+at+the+Savoy%2C+Moray+Place%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d11-50"
@@ -3606,8 +3983,8 @@
           "dayId": "d11",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "路餐 / The Redcliff",
-          "activity": "早餐：住宿/镇上；午餐：自备路餐，船上饮品小吃可刷卡购买；晚餐：The Redcliff",
+          "place": "Toroa Café / Etrusco",
+          "activity": "早餐：住处；午餐：信天翁中心的 Toroa Café；企鹅团前备点零食；晚餐：Etrusco（要订）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -3621,23 +3998,27 @@
     {
       "id": "d12",
       "label": "D12",
-      "city": "Te Anau → Kingston → Queenstown",
+      "city": "Dunedin → Clyde → Cromwell → Queenstown",
       "base": "Queenstown",
-      "title": "从 Te Anau 到皇后镇，傍晚坐缆车",
-      "focus": "中午到 Frankton，有空就在 Kelvin 半岛沿湖走一圈，傍晚坐缆车看皇后镇。",
+      "title": "从但尼丁到皇后镇，傍晚坐缆车",
+      "focus": "一早沿 SH8 往内陆开，14:00 前到 Frankton，傍晚坐缆车看皇后镇。",
       "lodging": "皇后镇 Frankton 一带的住处",
       "lodgingStatus": "",
       "climateNote": "Queenstown约10–24°C，晴天干燥、紫外线强，傍晚转凉。",
       "clothingNote": "夏装＋晚间外套；湖边带驱蚊液。",
       "coverImageUrl": "/nz/d12.jpg",
-      "coverImageAlt": "D12 从 Te Anau 到皇后镇，傍晚坐缆车",
+      "coverImageAlt": "D12 从但尼丁到皇后镇，傍晚坐缆车",
       "cityImageUrl": "/nz/city-queenstown.jpg",
-      "transport": "自驾 · 纯驾驶约2–2.5小时",
-      "leaveBy": "09:30左右出发；提前到缆车站",
+      "transport": "自驾 · 纯驾驶约4–4.5小时",
+      "leaveBy": "08:00 出发；提前到缆车站",
       "notes": [
         {
           "label": "住宿",
           "text": "皇后镇 Frankton 一带的住处，下午入住。"
+        },
+        {
+          "label": "赶时间",
+          "text": "08:00 出发、只短停两三次，13:30 前后到 Frankton；08:30 出发也赶得上缆车，但到 Frankton 就过 14:00 了。前一晚加满油、收好行李，累了就多停一次。"
         },
         {
           "label": "进城",
@@ -3657,7 +4038,7 @@
         "id": "r-64ef1a04e4",
         "title": "完整路线到皇后镇公寓",
         "type": "map",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Mossburn%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CKingston%2C+Otago%2C+New+Zealand",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Dunedin%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Lawrence%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CClyde%2C+New+Zealand%7CCromwell%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "导航08"
@@ -3674,40 +4055,34 @@
       "drive": {
         "id": "r-ec2226647e",
         "dayId": "d12",
-        "title": "导航08 · Te Anau → 皇后镇公寓",
-        "duration": "09:30左右出发；纯驾驶约2–2.5小时，12:00–13:00到Frankton；Kelvin半岛步道后下午入住，开车进城坐缆车。",
-        "sequence": "Te Anau 镇上 → SH94 / Mossburn → SH97 / Five Rivers → SH6 / Kingston → Frankton → Kelvin Heights → Frankton 一带",
+        "title": "导航08 · Dunedin → 皇后镇公寓",
+        "duration": "08:00 出发；纯驾驶约4–4.5小时，加短停 13:30–14:00 到 Frankton；15:00 入住，开车进城坐缆车。",
+        "sequence": "但尼丁北边 → SH1 / Milton → SH8 / Lawrence → Roxburgh → Alexandra → Clyde → SH6 / Cromwell → Kawarau 峡谷 → Frankton → SH6A Frankton Road → Frankton 一带",
         "notes": "进城坐缆车、吃晚饭开车，停 Boundary Street 停车场。",
         "legs": [
           {
             "sortOrder": 10,
-            "segment": "Te Anau → Mossburn / Five Rivers",
-            "driveTime": "约50–65分钟",
-            "stopNote": "需要时短休息，按SH97接SH6北行。"
+            "segment": "Dunedin → Milton → Lawrence",
+            "driveTime": "约1小时20分",
+            "stopNote": "Lawrence 短停 15 分钟，喝咖啡。"
           },
           {
             "sortOrder": 20,
-            "segment": "Five Rivers → Kingston",
-            "driveTime": "约30–40分钟",
-            "stopNote": "湖边短停；若第 10 天已充分看过，今天只休息即可。"
+            "segment": "Lawrence → Roxburgh → Clyde",
+            "driveTime": "约1小时30分",
+            "stopNote": "Clyde 午饭 45 分钟；Roxburgh 可买水果。"
           },
           {
             "sortOrder": 30,
-            "segment": "Kingston → Frankton",
-            "driveTime": "约40–50分钟",
-            "stopNote": "Frankton一带午餐，停商场或有标识的车位。"
+            "segment": "Clyde → Cromwell → Frankton",
+            "driveTime": "约1小时20分",
+            "stopNote": "Kawarau 峡谷弯多，慢开；Frankton 补给。"
           },
           {
             "sortOrder": 40,
-            "segment": "Frankton → Kelvin Heights",
+            "segment": "Frankton → Frankton 一带",
             "driveTime": "约10分钟",
-            "stopNote": "停Peninsula Road / Grove Lane附近的公共车位，走雕塑环线约1小时。"
-          },
-          {
-            "sortOrder": 50,
-            "segment": "Kelvin Heights → Frankton 一带",
-            "driveTime": "约10–15分钟",
-            "stopNote": "回到 Frankton 一带的住处。缆车站在市中心 Brecon Street，开车进城，停 Boundary Street 停车场。"
+            "stopNote": "沿 Frankton Road 往市区方向到住处。缆车站在市中心 Brecon Street，开车约 15 分钟，停 Boundary Street 停车场。"
           }
         ],
         "resources": [
@@ -3715,19 +4090,10 @@
             "id": "r-64ef1a04e4",
             "title": "完整路线到皇后镇公寓",
             "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Mossburn%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CKingston%2C+Otago%2C+New+Zealand",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Dunedin%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Lawrence%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CClyde%2C+New+Zealand%7CCromwell%2C+New+Zealand",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "导航08"
-          },
-          {
-            "id": "r-5460eb1471",
-            "title": "Kelvin Heights 雕塑环线起点",
-            "type": "map",
-            "url": "https://www.google.com/maps/search/?api=1&query=Peninsula+Road+and+Grove+Lane%2C+Kelvin+Heights%2C+Queenstown%2C+New+Zealand",
-            "imageUrl": "",
-            "imageAlt": "",
-            "sourceNote": "Google Maps"
           },
           {
             "id": "r-1348f237f1",
@@ -3753,9 +4119,9 @@
         {
           "dayId": "d12",
           "sortOrder": 10,
-          "period": "09:30左右",
-          "place": "Te Anau → Kingston",
-          "activity": "Te Anau退房出发。",
+          "period": "08:00",
+          "place": "Dunedin → Lawrence",
+          "activity": "退房出发，走 SH1 到 Milton，再上 SH8 往内陆开。",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -3765,7 +4131,7 @@
               "id": "r-64ef1a04e4",
               "title": "完整路线到皇后镇公寓",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Te+Anau%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Mossburn%2C+New+Zealand%7CFive+Rivers%2C+Southland%2C+New+Zealand%7CKingston%2C+Otago%2C+New+Zealand",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Dunedin%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Lawrence%2C+New+Zealand%7CRoxburgh%2C+New+Zealand%7CClyde%2C+New+Zealand%7CCromwell%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "导航08"
@@ -3775,11 +4141,80 @@
         },
         {
           "dayId": "d12",
+          "sortOrder": 12,
+          "period": "10:20–10:35",
+          "place": "Roxburgh",
+          "activity": "路边的水果摊买点当季水果，歇一会儿。",
+          "highlight": "路边水果摊",
+          "tip": "",
+          "choice": "可加 · Roxburgh 果园",
+          "miss": "早点到 Frankton 的时间。",
+          "resources": [
+            {
+              "id": "r-5ff1f4eb4b",
+              "title": "Roxburgh",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Roxburgh%2C+Otago%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d12-12"
+        },
+        {
+          "dayId": "d12",
           "sortOrder": 20,
-          "period": "12:00–13:00",
-          "place": "Frankton",
-          "activity": "经Kingston到皇后镇附近，在Frankton一带吃午饭，不进市中心。",
+          "period": "11:20–12:05",
+          "place": "Clyde",
+          "activity": "在石头老街的咖啡馆吃午饭。",
           "highlight": "午餐",
+          "tip": "",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-8e4dd9e616",
+              "title": "Clyde",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Clyde%2C+Central+Otago%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d12-20"
+        },
+        {
+          "dayId": "d12",
+          "sortOrder": 25,
+          "period": "12:25–12:40",
+          "place": "Cromwell",
+          "activity": "停一下拍那组大水果，路边摊买点当季水果。",
+          "highlight": "Cromwell 水果",
+          "tip": "第 8 天已经去过就不停。",
+          "choice": "可加 · Cromwell",
+          "miss": "早点到 Frankton 的时间。",
+          "resources": [
+            {
+              "id": "r-63e552f3ed",
+              "title": "Cromwell",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Cromwell+Giant+Fruit+Sculpture%2C+Cromwell%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d12-25"
+        },
+        {
+          "dayId": "d12",
+          "sortOrder": 30,
+          "period": "13:30–14:30",
+          "place": "Frankton",
+          "activity": "经 Kawarau 峡谷到 Frankton，买点补给、歇一会儿；朋友已在公寓的话，先去放行李。",
+          "highlight": "到皇后镇",
           "tip": "",
           "choice": "",
           "miss": "",
@@ -3794,46 +4229,14 @@
               "sourceNote": "Google Maps"
             }
           ],
-          "id": "d12-20"
-        },
-        {
-          "dayId": "d12",
-          "sortOrder": 30,
-          "period": "13:15–14:30",
-          "place": "Kelvin Peninsula Sculpture Trail",
-          "activity": "Kelvin Heights湖畔雕塑环线，绕高尔夫球场约3.5km、1小时，平路好走，对岸是Walter Peak和皇后镇。",
-          "highlight": "湖畔雕塑步道",
-          "tip": "起点在Peninsula Road和Grove Lane路口；午饭晚了就跳过：在 Frankton 多歇一会儿，15:00 再去住处入住。",
-          "choice": "可加 · Kelvin 半岛",
-          "miss": "午饭后歇一会儿的时间；要早点走完，才赶得上下午的缆车。",
-          "resources": [
-            {
-              "id": "r-5460eb1471",
-              "title": "Kelvin Heights 雕塑环线起点",
-              "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=Peninsula+Road+and+Grove+Lane%2C+Kelvin+Heights%2C+Queenstown%2C+New+Zealand",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "Google Maps"
-            },
-            {
-              "id": "r-2fe985f0cd",
-              "title": "Kelvin Heights Peninsula Trail",
-              "type": "official",
-              "url": "https://www.queenstownnz.co.nz/listing/kelvin-heights-peninsula-trail/9101/",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "Queenstown NZ"
-            }
-          ],
           "id": "d12-30"
         },
         {
           "dayId": "d12",
           "sortOrder": 35,
-          "period": "15:00–15:45",
+          "period": "15:00–15:30",
           "place": "Frankton 一带",
-          "activity": "从 Kelvin Heights 开回住处，入住、放下行李。",
+          "activity": "开约 10 分钟到住处，入住、放下行李，歇一会儿再进城。",
           "highlight": "入住皇后镇公寓",
           "tip": "",
           "choice": "",
@@ -3965,8 +4368,8 @@
           "dayId": "d12",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Frankton / Blue Kanu",
-          "activity": "早餐：Te Anau；午餐：Frankton；晚餐：Blue Kanu",
+          "place": "Clyde / Blue Kanu",
+          "activity": "早餐：住处，路上补咖啡；午餐：Clyde；晚餐：Blue Kanu",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -4016,7 +4419,7 @@
         },
         {
           "label": "碎石路",
-          "text": "Moke Lake Road后段约8km碎石路，窄、陡、有弯，有对向来车。问过 ACE，可以开，损坏仍按合同条款算，底盘撞坏不赔。车速压到30–40km/h，大雨后不去；累了也不去，在皇后镇湖边看日落。"
+          "text": "Moke Lake Road后段约8km碎石路，窄、陡、有弯，有对向来车。问过 ACE，可以开，不算禁止用途，MDW 照常有效，但底盘、涉水和疏忽造成的损坏不赔。车速压到30–40km/h，大雨后不去；累了也不去，在皇后镇湖边看日落。"
         }
       ],
       "lodgingResource": {
@@ -5297,14 +5700,14 @@
     },
     {
       "sortOrder": 60,
-      "name": "Te Anau 的住处",
-      "room": "两晚共约 NZ$480",
-      "detail": "Te Anau 镇上",
+      "name": "但尼丁的住处",
+      "room": "单间公寓，两晚共约 NZ$260",
+      "detail": "但尼丁北边",
       "resource": {
-        "id": "r-3f7df88979",
-        "title": "Te Anau 的住处",
+        "id": "r-e81c74ebdb",
+        "title": "但尼丁的住处",
         "type": "map",
-        "url": "https://www.google.com/maps/search/?api=1&query=Te+Anau%2C+New+Zealand",
+        "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "Google Maps"
@@ -5376,7 +5779,7 @@
       "dueDate": "",
       "dueLabel": "出发前",
       "title": "租车前问清碎石路能不能开",
-      "detail": "租车前发邮件问清这些碎石路能不能开，回信存进手机，取车时带着：Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road、Deer Park Heights。我们问过 ACE，都可以开；损坏仍按合同条款算，底盘撞坏不赔。Skippers Canyon 和海滩不能开，Glenorchy 也不往 Paradise 方向开。"
+      "detail": "租车前发邮件问清这些碎石路能不能开，回信存进手机，取车时带着：Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road、Deer Park Heights。我们问过 ACE，都可以开；ACE 回信写明 Clay Cliffs 进场路、Moke Lake Road、Deer Park Heights 不算禁止用途，遵守其他条款时 MDW 照常有效。底盘、车顶和挡风玻璃以上、涉水、疏忽造成的损坏照样不赔；Deer Park Heights 只走园区指定的碎石路，被动物弄坏的不赔，别在车里喂、别让它们靠近车。Skippers Canyon 和海滩不能开，Glenorchy 也不往 Paradise 方向开。"
     },
     {
       "id": "r-2c89580bb4",
@@ -5460,13 +5863,22 @@
       "detail": "两人，订位时要付 NZ$50 保证金，之后会退回。"
     },
     {
-      "id": "r-6d69cb386a",
+      "id": "r-ebbe73d407",
       "sortOrder": 120,
       "kind": "book",
       "dueDate": "",
       "dueLabel": "提前预约",
-      "title": "订 The Redcliff（第 11 天晚餐，Te Anau）",
-      "detail": "两人。"
+      "title": "订但尼丁的两顿晚饭（The Esplanade 和 Etrusco）",
+      "detail": "第 10 天晚上 The Esplanade（St Clair 海边），第 11 天晚上 Etrusco（城里，问清最晚点单），都是两人。"
+    },
+    {
+      "id": "r-e12e7866c4",
+      "sortOrder": 122,
+      "kind": "book",
+      "dueDate": "",
+      "dueLabel": "提前预约",
+      "title": "订 Triple Crown 三合一（第 11 天，信天翁、出海、黄眼企鹅）",
+      "detail": "两人，共 NZ$342：13:00 信天翁、15:30 出海、17:00 黄眼企鹅。收到主办方行程单后存进两部手机，核对顺序和报到时间；看退改条款。"
     },
     {
       "id": "r-cccf1e7a68",
@@ -5505,15 +5917,6 @@
       "detail": "订不到就跳过。"
     },
     {
-      "id": "r-e688def3f4",
-      "sortOrder": 170,
-      "kind": "prep",
-      "dueDate": "",
-      "dueLabel": "出发前",
-      "title": "查 Milford 游船的天气退改规则",
-      "detail": "自己取消一般要提前 24 小时；Milford Road 封路或 RealNZ 取消时是全额退款还是改期，订之前问清楚，电话 +64 3 249 6000。"
-    },
-    {
       "id": "r-3025e5cf4b",
       "sortOrder": 183,
       "kind": "prep",
@@ -5529,39 +5932,22 @@
       "dueDate": "",
       "dueLabel": "出发前",
       "title": "下载 Google Maps 离线地图",
-      "detail": "两部手机都下：悉尼、基督城到 Mackenzie、Wānaka、皇后镇、Te Anau 和 Milford、奥克兰。下完开飞行模式试一次，没信号时点“地图”才看得到路。"
+      "detail": "两部手机都下：悉尼、基督城到 Mackenzie、Wānaka、中奥塔哥和但尼丁、皇后镇、奥克兰。下完开飞行模式试一次，没信号时点“地图”才看得到路。"
     }
   ],
   "advice": [
     {
       "sortOrder": 10,
-      "title": "天气不好就别翻 Crown Range",
-      "verdict": "第 10 天",
+      "title": "这三天开车多，分着来",
+      "verdict": "第 10–12 天",
       "dayIds": [
-        "d10"
+        "d10",
+        "d11",
+        "d12"
       ],
-      "detail": "Crown Range 是新西兰最高的铺装公路之一，皇后镇一侧连续急弯。起雾、大风或下雨时，改走 Cromwell 和 Kawarau 峡谷，多约 50 公里、20–30 分钟，从 Frankton 起路线一样。",
-      "action": "导航时把 Cardrona、Arrowtown 设为途经点，不然手机可能直接带你走 Cromwell。",
-      "resources": [
-        {
-          "id": "r-a0b77e1bd9",
-          "title": "第一段经Crown Range、Arrowtown到Frankton",
-          "type": "map",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cardrona+Hotel%2C+Cardrona%2C+New+Zealand%7CCrown+Range+Summit%2C+New+Zealand%7CArrowtown%2C+New+Zealand",
-          "imageUrl": "",
-          "imageAlt": "",
-          "sourceNote": "导航07"
-        },
-        {
-          "id": "r-bc8a15840e",
-          "title": "备选：经Cromwell到Frankton",
-          "type": "map",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Cromwell+Heritage+Precinct%2C+Cromwell%2C+New+Zealand",
-          "imageUrl": "",
-          "imageAlt": "",
-          "sourceNote": "导航07"
-        }
-      ]
+      "detail": "第 10 天和第 12 天各开约 4 小时，第 11 天半岛也要开 2 小时多，没有完全不开车的一天。",
+      "action": "两个人都登记成驾驶人就轮流开；每 2 小时停一次。第 11 天晚上深夜前睡，第 12 天 08:00 出发。累了先砍 Sandfly Bay 和 Tunnel Beach。",
+      "resources": []
     },
     {
       "sortOrder": 20,
@@ -5734,22 +6120,80 @@
       ]
     },
     {
-      "dayId": "d11",
+      "dayId": "d10",
       "meal": "dinner",
-      "place": "The Redcliff",
-      "time": "傍晚",
+      "place": "The Esplanade",
+      "time": "晚上",
       "status": "要提前订",
       "bookingRef": "",
-      "note": "桌子保留 15 分钟，晚到先打电话 03 249 7431。",
+      "note": "St Clair 海边的意大利餐厅，晚上关门。",
       "resources": [
         {
-          "id": "r-44b13f5a55",
-          "title": "The Redcliff",
+          "id": "r-50f014dc5c",
+          "title": "The Esplanade",
           "type": "restaurant",
-          "url": "https://theredcliff.co.nz/",
+          "url": "https://www.esplanade.co/",
           "imageUrl": "",
           "imageAlt": "",
           "sourceNote": ""
+        },
+        {
+          "id": "r-bbe0a1c413",
+          "title": "St Clair Beach",
+          "type": "map",
+          "url": "https://www.google.com/maps/search/?api=1&query=St+Clair+Beach%2C+Dunedin%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
+    },
+    {
+      "dayId": "d11",
+      "meal": "lunch",
+      "place": "Toroa Café（信天翁中心）",
+      "time": "11:50–12:40",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "12:45 前要去信天翁团报到。",
+      "resources": [
+        {
+          "id": "r-6a026975c4",
+          "title": "Royal Albatross Centre",
+          "type": "map",
+          "url": "https://www.google.com/maps/search/?api=1&query=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
+    },
+    {
+      "dayId": "d11",
+      "meal": "dinner",
+      "place": "Etrusco at the Savoy",
+      "time": "19:30",
+      "status": "要提前订",
+      "bookingRef": "",
+      "note": "每天 17:30 起；企鹅团 18:30 结束，19:20 前后回城，订位时问清最晚点单。",
+      "resources": [
+        {
+          "id": "r-690bb32468",
+          "title": "Etrusco at the Savoy",
+          "type": "restaurant",
+          "url": "https://www.etrusco.co.nz/",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": ""
+        },
+        {
+          "id": "r-69a1dd5960",
+          "title": "Etrusco at the Savoy",
+          "type": "map",
+          "url": "https://www.google.com/maps/search/?api=1&query=Etrusco+at+the+Savoy%2C+Moray+Place%2C+Dunedin%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
         }
       ]
     },

@@ -31,9 +31,9 @@
         "activity": {
           "amounts": {
             "CNY": 111.24,
-            "NZD": 17
+            "NZD": 10.06
           },
-          "note": "新西兰参考路线两人门票和活动共 ¥3,782 + NZ$578（Milford 大巴加游船、萤火虫洞加 Hobbiton 一日团、缆车等），按每人每天摊开算。"
+          "note": "新西兰参考路线两人门票和活动共 ¥3,782 + NZ$342（半岛信天翁加出海加企鹅、萤火虫洞加 Hobbiton 一日团、缆车等），按每人每天摊开算。"
         }
       }
     },
@@ -545,30 +545,30 @@
       ]
     },
     {
-      "id": "r-c62ef12c38",
-      "name": "Te Anau",
+      "id": "r-871aa844bf",
+      "name": "但尼丁",
       "country": "nz",
       "ll": [
-        167.72,
-        -45.41
+        170.5,
+        -45.87
       ],
       "tz": "Pacific/Auckland",
       "mapLabel": [
-        6,
-        28,
-        "end"
+        13,
+        18,
+        "start"
       ],
-      "image": "/nz/city-te-anau.jpg",
-      "summary": "去 Milford Sound 的出发地，坐大巴加游船看峡湾。",
+      "image": "/nz/city-dunedin.jpg",
+      "summary": "苏格兰移民的老城，奥塔哥半岛看信天翁、企鹅和海狮。",
       "nights": {
         "suggest": 2,
         "max": 3
       },
       "lodging": {
         "amounts": {
-          "NZD": 240
+          "NZD": 130
         },
-        "note": "参考路线住镇上，每晚约 NZ$240"
+        "note": "参考路线住市区北边，每晚约 NZ$130"
       },
       "arrive": [
         {
@@ -579,15 +579,15 @@
       "days": [
         {
           "day": "nz:d11",
-          "title": "Milford Sound 大巴加游船",
+          "title": "奥塔哥半岛：信天翁、出海、黄眼企鹅",
           "weather": true,
           "must": true
         }
       ],
       "extra": [
         {
-          "place": "Lake Te Anau",
-          "activity": "湖边步道走一段，傍晚在镇上慢慢吃饭。"
+          "place": "St Clair 海滩",
+          "activity": "海边散步，傍晚在海边吃饭。"
         }
       ],
       "climate": [
@@ -598,58 +598,58 @@
         },
         {
           "high": 19,
-          "low": 10,
-          "rain": 46
+          "low": 11,
+          "rain": 41
         },
         {
           "high": 17,
-          "low": 9,
-          "rain": 43
+          "low": 10,
+          "rain": 37
         },
         {
-          "high": 14,
-          "low": 7,
-          "rain": 47
-        },
-        {
-          "high": 11,
-          "low": 5,
-          "rain": 51
-        },
-        {
-          "high": 9,
-          "low": 3,
-          "rain": 44
-        },
-        {
-          "high": 8,
-          "low": 2,
-          "rain": 55
-        },
-        {
-          "high": 9,
-          "low": 3,
-          "rain": 52
-        },
-        {
-          "high": 11,
-          "low": 4,
-          "rain": 52
+          "high": 15,
+          "low": 8,
+          "rain": 40
         },
         {
           "high": 13,
+          "low": 6,
+          "rain": 39
+        },
+        {
+          "high": 10,
+          "low": 4,
+          "rain": 38
+        },
+        {
+          "high": 10,
+          "low": 3,
+          "rain": 35
+        },
+        {
+          "high": 11,
+          "low": 3,
+          "rain": 38
+        },
+        {
+          "high": 12,
           "low": 5,
-          "rain": 56
+          "rain": 45
+        },
+        {
+          "high": 14,
+          "low": 6,
+          "rain": 48
         },
         {
           "high": 16,
-          "low": 7,
+          "low": 8,
           "rain": 53
         },
         {
-          "high": 18,
-          "low": 9,
-          "rain": 55
+          "high": 17,
+          "low": 10,
+          "rain": 52
         }
       ]
     },
@@ -663,9 +663,9 @@
       ],
       "tz": "Pacific/Auckland",
       "mapLabel": [
-        13,
-        7,
-        "start"
+        -10,
+        21,
+        "end"
       ],
       "airport": "tasman",
       "image": "/nz/city-queenstown.jpg",
@@ -683,7 +683,7 @@
       "carReturn": "参考路线的还车点在 Frankton 的 ACE 门店，还完坐接驳车去航站楼。",
       "arrive": [
         {
-          "from": "r-c62ef12c38",
+          "from": "r-871aa844bf",
           "day": "nz:d12"
         }
       ],
@@ -1387,75 +1387,83 @@
     },
     {
       "from": "r-5b7c6a0e4d",
-      "to": "r-c62ef12c38",
+      "to": "r-871aa844bf",
       "mode": "drive",
-      "time": "纯开车约 3.5–4.5 小时",
+      "time": "纯开车约 4–4.5 小时",
       "hours": 4.5,
       "day": "nz:d10",
-      "note": "翻 Crown Range、经 Arrowtown 和 Kingston。天气不好改走 Cromwell。",
+      "note": "经 Clyde 走高原的 SH85，从 Palmerston 到海边。也可以走 SH8 经 Roxburgh 和 Lawrence，差不多久。",
       "path": [
         [
           169.14,
           -44.7
         ],
         [
-          169.01,
-          -44.87
+          169.2,
+          -45.04
         ],
         [
-          168.95,
-          -44.99
+          169.32,
+          -45.19
         ],
         [
-          168.83,
-          -44.94
+          169.61,
+          -45.11
         ],
         [
-          168.73,
-          -45.02
+          170.1,
+          -45.13
         ],
         [
-          168.71,
-          -45.33
+          170.71,
+          -45.48
         ],
         [
-          168.45,
-          -45.63
-        ],
-        [
-          168.24,
-          -45.67
-        ],
-        [
-          167.72,
-          -45.41
+          170.5,
+          -45.87
         ]
       ]
     },
     {
-      "from": "r-c62ef12c38",
+      "from": "r-871aa844bf",
       "to": "r-c4d3714a08",
       "mode": "drive",
-      "time": "纯开车约 2–2.5 小时",
-      "hours": 2.5,
+      "time": "纯开车约 4–4.5 小时",
+      "hours": 4.5,
       "day": "nz:d12",
-      "note": "经 Mossburn、Five Rivers 和 Kingston。",
+      "note": "走 SH8 经 Lawrence、Roxburgh、Clyde，再经 Cromwell 和 Kawarau 峡谷。",
       "path": [
         [
-          167.72,
-          -45.41
+          170.5,
+          -45.87
         ],
         [
-          168.24,
-          -45.67
+          169.96,
+          -46.12
         ],
         [
-          168.45,
-          -45.63
+          169.69,
+          -45.91
         ],
         [
-          168.71,
-          -45.33
+          169.31,
+          -45.54
+        ],
+        [
+          169.38,
+          -45.25
+        ],
+        [
+          169.32,
+          -45.19
+        ],
+        [
+          169.2,
+          -45.04
+        ],
+        [
+          168.9,
+          -45.01
         ],
         [
           168.73,
@@ -1473,7 +1481,7 @@
       "mode": "drive",
       "time": "纯开车约 70–90 分钟",
       "hours": 1.5,
-      "note": "翻 Crown Range、经 Arrowtown 到 Frankton，就是参考路线去 Te Anau 那天的前两段。",
+      "note": "翻 Crown Range、经 Arrowtown 到 Frankton。",
       "path": [
         [
           169.14,
@@ -1624,7 +1632,7 @@
     {
       "trip": "nz",
       "name": "新西兰参考路线",
-      "line": "悉尼 3 晚 → 基督城 1 晚 → Twizel 3 晚 → Wānaka 2 晚 → Te Anau 2 晚 → 皇后镇 2 晚 → 奥克兰 2 晚",
+      "line": "悉尼 3 晚 → 基督城 1 晚 → Twizel 3 晚 → Wānaka 2 晚 → 但尼丁 2 晚 → 皇后镇 2 晚 → 奥克兰 2 晚",
       "stops": [
         [
           "r-79d939bec5",
@@ -1643,7 +1651,7 @@
           2
         ],
         [
-          "r-c62ef12c38",
+          "r-871aa844bf",
           2
         ],
         [
@@ -1743,9 +1751,9 @@
       "needs": "car:au"
     },
     {
-      "id": "r-f6a56aae4d",
-      "title": "订 Milford 大巴加游船",
-      "detail": "Te Anau 出发的大巴加游船，两人 NZ$578。参考路线用的这种票，出发前 24 小时还能取消；峡湾天气多变，订之前看清天气退改规则。",
+      "id": "r-67a09f65c3",
+      "title": "订半岛三合一：信天翁、出海、黄眼企鹅",
+      "detail": "Royal Albatross Centre 的 Triple Crown 套票，三处自己开车，之间各 5–10 分钟，两人约 NZ$342。先挑时段，企鹅团的名额先满。",
       "ref": "nz:d11",
       "before": 60
     },
@@ -1771,9 +1779,9 @@
       "before": 21
     },
     {
-      "id": "r-ca6e9c162c",
-      "title": "订 The Redcliff（Te Anau 晚餐）",
-      "detail": "坐完 Milford 回来那天的晚饭，订晚一点的位子。",
+      "id": "r-1dfe858ffd",
+      "title": "订但尼丁的晚饭",
+      "detail": "海边的 The Esplanade 和城里的 Etrusco。企鹅团结束得晚，订晚一点的位子，问清最晚点单。",
       "ref": "nz:d11",
       "before": 21
     },
@@ -1919,7 +1927,7 @@
       "places": [
         "r-09003b3bc9",
         "r-5b7c6a0e4d",
-        "r-c62ef12c38",
+        "r-871aa844bf",
         "r-c4d3714a08"
       ],
       "months": [
@@ -1929,20 +1937,6 @@
         9
       ],
       "text": "南岛冬季：内陆的山口（例如 Lindis Pass、Crown Range）可能下雪结冰、临时封路。租车时问清能不能配雪链，每天出发前在 NZTA 官网看路况。"
-    },
-    {
-      "places": [
-        "r-c62ef12c38"
-      ],
-      "months": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "text": "Milford Road（去 Milford Sound 的路）这段时间路况牌可能要求随车带雪链，没带被查到会罚款；也会因雪崩风险临时封路，封路时大巴和游船也去不了。出发前在 NZTA 官网看 Milford Road 的路况和雪崩提示。"
     },
     {
       "places": [
@@ -1966,8 +1960,9 @@
     "nz:d7": 1.2,
     "nz:d8": 2.75,
     "nz:d9": 0.75,
-    "nz:d10": 4,
-    "nz:d12": 2.25,
+    "nz:d10": 4.25,
+    "nz:d11": 2.3,
+    "nz:d12": 4.25,
     "nz:d13": 2.5,
     "nz:d14": 0.25,
     "au:d3": 3.33,

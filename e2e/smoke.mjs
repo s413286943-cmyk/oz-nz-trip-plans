@@ -181,7 +181,7 @@ try {
   check(await page.locator(".nz-cities small").first().innerText().then((text) => text.startsWith("D1")), "where-we-stay counts days");
   check(await page.locator(".nz-cities img").first().getAttribute("src").then((src) => /city-sydney/.test(src || "")), "where-we-stay cards use the city pictures");
   check(await page.locator(".share-map-pin").count() === 7, "/nz route map shows every stop");
-  await page.locator(".share-map-pin", { hasText: "Te Anau" }).click();
+  await page.locator(".share-map-pin", { hasText: "但尼丁" }).click();
   check(await page.locator(".share-stopcard small").innerText() === "第 10 到 11 天，住 2 晚", "tapping a stop shows its days");
   check(await page.locator(".share-ridge").count() === 1, "/nz shows how long each day's drive is");
   check(await page.locator(".share-lightrow, .share-road").count() === 0, "/nz has no light rows or weather: those belong to a dated plan");
@@ -292,9 +292,9 @@ try {
   check(await page.locator(".share-lightrow").first().innerText().then((text) => /日落 \d{2}:\d{2}/.test(text) && /约 \d+–\d+°/.test(text)), "light rows give the sunset and the usual weather");
   check(await page.locator(".share-map-pin").count() >= 6, "the plan's route is on the map");
   check(await page.locator(".share-road").count() === 0, "no on-the-road view before the trip");
-  const milford = page.locator(".nz-day", { hasText: "Milford Sound大巴与游船日" });
-  await milford.locator(".nz-day-head").click();
-  await milford.getByRole("button", { name: "在后面加一天" }).click();
+  const peninsula = page.locator(".nz-day", { hasText: "奥塔哥半岛：信天翁" });
+  await peninsula.locator(".nz-day-head").click();
+  await peninsula.getByRole("button", { name: "在后面加一天" }).click();
   check(await page.locator(".nz-day").count() === 16, "a day can be added");
   const added = page.locator(".nz-day", { hasText: "新的一天" });
   await added.locator(".nz-day-head").click();
@@ -318,7 +318,7 @@ try {
   check(await page.locator(".share-budget-lines li.is-edited").innerText().then((text) => text.includes("¥9,000")), "a budget line the visitor typed in stays");
 
   await page.goto(`${base}/mine/prep`);
-  check(await page.locator(".nz-check-group", { hasText: "什么时候订什么" }).innerText().then((text) => text.includes("Milford") && !text.includes("Gidley")), "bookings follow the visitor's route");
+  check(await page.locator(".nz-check-group", { hasText: "什么时候订什么" }).innerText().then((text) => text.includes("三合一") && !text.includes("Gidley")), "bookings follow the visitor's route");
   check(await page.locator(".nz-check-group", { hasText: "出发前要办的" }).innerText().then((text) => text.includes("NZeTA")), "getting-ready items follow the countries");
   check(await page.locator(".nz-check-meta b").first().innerText().then((text) => /^\d+\/\d+ 前/.test(text)), "bookings carry the visitor's dates");
   await page.getByLabel("要办的事").fill("换一点外币现金");
