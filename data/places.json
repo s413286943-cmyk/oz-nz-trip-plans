@@ -30,10 +30,10 @@
         },
         "activity": {
           "amounts": {
-            "CNY": 111.24,
+            "CNY": 146.41,
             "NZD": 10.06
           },
-          "note": "新西兰参考路线两人门票和活动共 ¥3,782 + NZ$342（半岛信天翁加出海加企鹅、萤火虫洞加 Hobbiton 一日团、缆车等），按每人每天摊开算。"
+          "note": "新西兰参考路线两人门票和活动共 ¥4,978 + NZ$342（半岛信天翁加出海加企鹅、萤火虫洞加 Hobbiton 一日团、缆车、喷射快艇等），按每人每天摊开算。"
         }
       }
     },
@@ -778,7 +778,7 @@
       ],
       "airport": "tasman",
       "image": "/nz/city-queenstown.jpg",
-      "summary": "湖边公路去 Glenorchy、百年蒸汽船、缆车，南岛自驾的终点。",
+      "summary": "湖边公路去 Glenorchy、峡谷喷射快艇、缆车，南岛自驾的终点。",
       "nights": {
         "suggest": 2,
         "max": 4
@@ -803,7 +803,7 @@
       "days": [
         {
           "day": "nz:d13",
-          "title": "Glenorchy 湖边公路和蒸汽船"
+          "title": "Glenorchy 湖边公路和 Shotover 喷射快艇"
         }
       ],
       "climate": [
@@ -2058,9 +2058,9 @@
       "before": 21
     },
     {
-      "id": "r-a0b568a3cc",
-      "title": "订 TSS Earnslaw 蒸汽船",
-      "detail": "皇后镇的百年蒸汽船游湖，傍晚那班坐的人多。",
+      "id": "r-32b8dafb58",
+      "title": "订 Shotover Jet 喷射快艇",
+      "detail": "Arthurs Point 出发，峡谷里约 25 分钟，两人约 ¥1,196。提前 30 分钟报到，迟到一般不退；参考路线用的这种票，前一天同一时间之前还能取消。",
       "ref": "nz:d13",
       "before": 21
     },
@@ -2236,7 +2236,7 @@
     "nz:d10": 4.25,
     "nz:d11": 2,
     "nz:d12": 4.25,
-    "nz:d13": 2.5,
+    "nz:d13": 2.75,
     "nz:d14": 0.25,
     "tea:d1": 4,
     "tea:d3": 2.25,

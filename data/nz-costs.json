@@ -28,13 +28,13 @@
       "category": "activity",
       "label": "门票和活动",
       "amounts": {
-        "CNY": 3782,
+        "CNY": 4977.8,
         "NZD": 342
       }
     }
   ],
   "totals": {
-    "CNY": 38928.01,
+    "CNY": 40123.81,
     "NZD": 1130.35
   }
 }
