@@ -1,5 +1,5 @@
 {
-  "version": "88c9a4c7ff77",
+  "version": "8b09a9bfd256",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -3332,14 +3332,23 @@
         {
           "dayId": "d10",
           "sortOrder": 45,
-          "period": "16:00–17:15",
-          "place": "但尼丁火车站 → Toitū → Octagon",
-          "activity": "开车进城停有标识的车位：先看火车站的外立面和马赛克大厅，再去旁边的 Toitū 移民博物馆（10:00–17:00，免费），最后走到 Octagon 看 St Paul’s 大教堂。",
+          "period": "16:00–17:30",
+          "place": "Toitū → 但尼丁火车站 → First Church → Octagon",
+          "activity": "开车进城停有标识的车位：先去 Toitū 移民博物馆（10:00–17:00，免费）看 40 分钟，再到旁边看火车站的外立面和马赛克大厅；然后走到 First Church 看尖塔和石头外墙，最后到 Octagon 看 St Paul’s 大教堂外观。",
           "highlight": "苏格兰移民的老城",
-          "tip": "Toitū 17:00 关门，先去它。",
+          "tip": "Toitū 17:00 关门，先去它；火车站大厅和两座教堂傍晚不一定能进，看外观就好。",
           "choice": "",
           "miss": "",
           "resources": [
+            {
+              "id": "r-7c2815463b",
+              "title": "Toitū Otago Settlers Museum",
+              "type": "official",
+              "url": "https://www.toituosm.com/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "每天 10:00–17:00，免费"
+            },
             {
               "id": "r-27dd37b690",
               "title": "Dunedin Railway Station",
@@ -3350,13 +3359,13 @@
               "sourceNote": "Google Maps"
             },
             {
-              "id": "r-7c2815463b",
-              "title": "Toitū Otago Settlers Museum",
-              "type": "official",
-              "url": "https://www.toituosm.com/",
+              "id": "r-169909be69",
+              "title": "First Church of Otago",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=First+Church+of+Otago%2C+Moray+Place%2C+Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "每天 10:00–17:00，免费"
+              "sourceNote": "Google Maps"
             },
             {
               "id": "r-8bdc9ba18e",
@@ -3375,7 +3384,7 @@
           "sortOrder": 50,
           "period": "傍晚",
           "place": "Tunnel Beach",
-          "activity": "开约 15 分钟到 Tunnel Beach，来回 2.6km、约 1 小时，走到崖边看拱门和凿穿的隧道。",
+          "activity": "从城里开约 15 分钟到 Tunnel Beach，来回 2.6km、约 1 小时，走到崖边看拱门和凿穿的隧道。",
           "highlight": "崖边和隧道",
           "tip": "停车场晚上锁门，高潮或浪大时只到第一个观景点；停车场可能是碎石，没问过 ACE 就不开进去。",
           "choice": "可加 · Tunnel Beach",
@@ -3430,7 +3439,7 @@
           "sortOrder": 60,
           "period": "晚上",
           "place": "The Esplanade",
-          "activity": "在 St Clair 海边的 Esplanade 吃晚饭，窗外就是太平洋。",
+          "activity": "在 St Clair 海边的 Esplanade 吃晚饭，窗外就是太平洋。没去 Tunnel Beach 就早点过来，饭前先在海边慢慢走。",
           "highlight": "海边晚饭",
           "tip": "晚上关门，要订位。",
           "choice": "",
@@ -3502,7 +3511,7 @@
       "city": "Dunedin ↔ Otago Peninsula",
       "base": "Dunedin",
       "title": "奥塔哥半岛：信天翁、海狮和黄眼企鹅",
-      "focus": "沿半岛开一圈，看皇家信天翁的巢区，再坐船出海，傍晚找黄眼企鹅。",
+      "focus": "上午在城里走走或去 Sandfly Bay，再沿半岛看皇家信天翁的巢区、坐船出海，傍晚找黄眼企鹅。",
       "lodging": "但尼丁的住处",
       "lodgingStatus": "",
       "climateNote": "半岛约9–19°C，海边风大，阵雨来得快。",
@@ -3510,8 +3519,8 @@
       "coverImageUrl": "/nz/d11.jpg",
       "coverImageAlt": "D11 奥塔哥半岛：信天翁、海狮和黄眼企鹅",
       "cityImageUrl": "/nz/city-dunedin.jpg",
-      "transport": "自驾半岛 · 合计约2小时20分",
-      "leaveBy": "09:15 出发；12:45 前到信天翁中心报到",
+      "transport": "自驾半岛 · 合计约2小时",
+      "leaveBy": "08:45 出门（去 Sandfly Bay 09:15）；12:45 前到信天翁中心报到",
       "notes": [
         {
           "label": "住宿",
@@ -3520,6 +3529,10 @@
         {
           "label": "套票",
           "text": "Triple Crown 三合一套票，两人 NZ$342：13:00 信天翁、15:30 出海、17:00 黄眼企鹅，三处之间开车 5–10 分钟，每项提前 15 分钟报到。主办方会发行程单，顺序有变以那份为准。自己要取消得提前 24 小时以上打电话，没去按全价收；因天气停航停团，退全款或换成下次可用的额度。"
+        },
+        {
+          "label": "上午",
+          "text": "二选一：A 在城里吃早餐、逛 George Street 和大学，走平路，开车也少；B 去 Sandfly Bay 看海湾，沙丘费腿。第 10 天去过 Tunnel Beach 就选 A；天气好、想多看海就选 B。大学主要看老建筑。"
         },
         {
           "label": "碎石路",
@@ -3544,10 +3557,10 @@
         "sourceNote": "Google Maps"
       },
       "primaryResource": {
-        "id": "r-3e4f409019",
-        "title": "奥塔哥半岛到信天翁中心",
+        "id": "r-c55fdbda00",
+        "title": "大学经Portobello到信天翁中心",
         "type": "map",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Dunedin%2C+New+Zealand&destination=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand&travelmode=driving&waypoints=Highcliff+Road%2C+Dunedin%2C+New+Zealand%7CPortobello%2C+New+Zealand",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=University+of+Otago+Clocktower+Building%2C+Dunedin%2C+New+Zealand&destination=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand&travelmode=driving&waypoints=Portobello%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "导航11"
@@ -3565,21 +3578,39 @@
         "id": "r-921ada3f6a",
         "dayId": "d11",
         "title": "导航11 · 奥塔哥半岛",
-        "duration": "09:15 出发；全天约 80km，开车合计约2小时20分，傍晚 19:20 前后回城。",
-        "sequence": "但尼丁北边 → Highcliff Road → Sandfly Bay（Seal Point Road） → Portobello → 信天翁中心（1259 Harington Point Road） → Wellers Rock Wharf（813 Harington Point Road） → The OPERA（45 Pakihau Road） → Portobello Road → 城里 Etrusco → 住处",
-        "notes": "三处都在半岛尽头，之间开 5–10 分钟。只走铺装路；Allans Beach、Cape Saunders、Sandymount、Hoopers Inlet、Papanui Inlet 这些碎石路不开。别走 SH88 到 Port Chalmers，那边过不来。",
+        "duration": "选 A 08:45 出门，选 B 09:15；全天 70–80km，开车合计约2小时（选 B 约2小时20分），傍晚 19:20 前后回城。",
+        "sequence": "但尼丁北边 → George Street / 奥塔哥大学 → Portobello Road → Portobello → 信天翁中心（1259 Harington Point Road） → Wellers Rock Wharf（813 Harington Point Road） → The OPERA（45 Pakihau Road） → Portobello Road → 城里 Etrusco → 住处",
+        "notes": "选 B 改走 Highcliff Road 到 Sandfly Bay（Seal Point Road），再下到 Portobello。三处都在半岛尽头，之间开 5–10 分钟。只走铺装路；Allans Beach、Cape Saunders、Sandymount、Hoopers Inlet、Papanui Inlet 这些碎石路不开。别走 SH88 到 Port Chalmers，那边过不来。",
         "legs": [
           {
             "sortOrder": 10,
-            "segment": "住处 → Highcliff Road → Sandfly Bay",
+            "segment": "（选 A）住处 → George Street",
+            "driveTime": "约10分钟",
+            "stopNote": "停有标识的车位，走路逛到大学再回车上。"
+          },
+          {
+            "sortOrder": 12,
+            "segment": "（选 A）大学 → Portobello",
+            "driveTime": "约30分钟",
+            "stopNote": "10:40 出发，沿 Portobello Road 走，贴着港湾，弯多慢开。"
+          },
+          {
+            "sortOrder": 15,
+            "segment": "（选 B）住处 → Highcliff Road → Sandfly Bay",
             "driveTime": "约25分钟",
-            "stopNote": "不去就 10:45 直接去 Portobello。"
+            "stopNote": "09:15 出发。"
+          },
+          {
+            "sortOrder": 17,
+            "segment": "（选 B）Sandfly Bay → Portobello",
+            "driveTime": "约15–20分钟",
+            "stopNote": "10:50 出发。"
           },
           {
             "sortOrder": 20,
-            "segment": "Sandfly Bay → Portobello → 信天翁中心",
-            "driveTime": "约40分钟",
-            "stopNote": "Portobello 短停。"
+            "segment": "Portobello → 信天翁中心",
+            "driveTime": "约20–25分钟",
+            "stopNote": "Portobello 短停 15 分钟。"
           },
           {
             "sortOrder": 30,
@@ -3596,8 +3627,17 @@
         ],
         "resources": [
           {
+            "id": "r-c55fdbda00",
+            "title": "大学经Portobello到信天翁中心",
+            "type": "map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=University+of+Otago+Clocktower+Building%2C+Dunedin%2C+New+Zealand&destination=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand&travelmode=driving&waypoints=Portobello%2C+New+Zealand",
+            "imageUrl": "",
+            "imageAlt": "",
+            "sourceNote": "导航11"
+          },
+          {
             "id": "r-3e4f409019",
-            "title": "奥塔哥半岛到信天翁中心",
+            "title": "走 Highcliff Road 到信天翁中心",
             "type": "map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Dunedin%2C+New+Zealand&destination=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand&travelmode=driving&waypoints=Highcliff+Road%2C+Dunedin%2C+New+Zealand%7CPortobello%2C+New+Zealand",
             "imageUrl": "",
@@ -3646,9 +3686,9 @@
         {
           "dayId": "d11",
           "sortOrder": 10,
-          "period": "08:30–09:15",
+          "period": "08:15–08:45",
           "place": "住处 · 出发准备",
-          "activity": "早餐，带好防水外套、保暖层、零食和水；出城前把油加满。",
+          "activity": "带好防水外套、保暖层、零食和水，出门就把油加满。去城里就到咖啡馆吃早餐；去 Sandfly Bay 就在住处吃完，09:15 出发。",
           "highlight": "装备检查",
           "tip": "",
           "choice": "",
@@ -3668,14 +3708,55 @@
         },
         {
           "dayId": "d11",
+          "sortOrder": 15,
+          "period": "09:00–10:40",
+          "place": "George Street → 奥塔哥大学",
+          "activity": "开进城约 10 分钟，停有标识的车位。先在 George Street 一带的咖啡馆慢慢吃早餐，再沿街走二十来分钟，看看沿街的老房子和小店；然后走约 10 分钟到奥塔哥大学，看 Leith 河边的青石钟楼。10:40 开车出城，沿港湾的 Portobello Road 去半岛。",
+          "highlight": "老街和青石钟楼",
+          "tip": "车位分时收费，看清限时牌；咖啡馆和小店几点开以当天为准。校园里走走就好，楼里不一定能进。",
+          "choice": "上午 A · 城里走走",
+          "miss": "Sandfly Bay 的海湾和沙丘，还有 Highcliff Road 高处的风景。",
+          "resources": [
+            {
+              "id": "r-a63d31c979",
+              "title": "George Street",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=George+Street%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-72c8a5c80e",
+              "title": "奥塔哥大学钟楼",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=University+of+Otago+Clocktower+Building%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-c55fdbda00",
+              "title": "大学经Portobello到信天翁中心",
+              "type": "map",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=University+of+Otago+Clocktower+Building%2C+Dunedin%2C+New+Zealand&destination=Royal+Albatross+Centre%2C+1259+Harington+Point+Road%2C+Harington+Point%2C+New+Zealand&travelmode=driving&waypoints=Portobello%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "导航11"
+            }
+          ],
+          "id": "d11-15"
+        },
+        {
+          "dayId": "d11",
           "sortOrder": 20,
           "period": "09:40–10:50",
           "place": "Sandfly Bay",
           "activity": "走 Highcliff Road 高处过去，停 Seal Point Road 尽头，走到观景台看海湾；想看海狮就顺沙丘下到海滩。",
           "highlight": "海湾和海狮",
           "tip": "夏天部分沙滩不让进，按指示牌从观景台下去；沙丘陡，回来费力。停车场可能是碎石，没问过 ACE 就停铺装路边。离海狮 20 米以上。",
-          "choice": "可加 · Sandfly Bay",
-          "miss": "早上多睡一会儿；不去就 10:45 出发。",
+          "choice": "上午 B · Sandfly Bay",
+          "miss": "城里的早餐、George Street 和大学的青石钟楼；沙丘费腿，开车多约 20 分钟。",
           "resources": [
             {
               "id": "r-8a36d2b3fe",
@@ -3954,8 +4035,8 @@
           "dayId": "d11",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Toroa Café / Etrusco",
-          "activity": "早餐：住处；午餐：信天翁中心的 Toroa Café；企鹅团前备点零食；晚餐：Etrusco（要订）",
+          "place": "城里 / Toroa Café / Etrusco",
+          "activity": "早餐：城里咖啡馆（去 Sandfly Bay 就在住处吃）；午餐：信天翁中心的 Toroa Café；企鹅团前备点零食；晚餐：Etrusco（要订）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -5925,8 +6006,8 @@
         "d11",
         "d12"
       ],
-      "detail": "第 10 天和第 12 天各开约 4 小时，第 11 天半岛也要开 2 小时多，没有完全不开车的一天。",
-      "action": "取车时两个人都登记成驾驶人，轮流开；每 2 小时停一次。第 11 天晚上深夜前睡，第 12 天 08:00 出发。累了先砍 Sandfly Bay 和 Tunnel Beach。",
+      "detail": "第 10 天和第 12 天各开约 4 小时，第 11 天半岛也要开约 2 小时，没有完全不开车的一天。",
+      "action": "取车时两个人都登记成驾驶人，轮流开；每 2 小时停一次。第 11 天晚上深夜前睡，第 12 天 08:00 出发。累了就不去 Tunnel Beach，第 11 天上午选城里走走。",
       "resources": []
     },
     {
