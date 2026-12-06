@@ -51,7 +51,7 @@ describe("our two routes, laid out as stops", () => {
     assert.ok(Math.abs(line("lodging").CNY - 8804.01) < 60, `lodging ${line("lodging").CNY}`);
     assert.ok(Math.abs(line("lodging").NZD - 788) < 30, `lodging ${line("lodging").NZD}`);
     assert.equal(budget.counts.carDays, 9);
-    assert.ok(Math.abs(line("car").CNY - 3382) < 0.1);
+    assert.ok(Math.abs(line("car").CNY - 3024) < 0.1);
 
     const au = composePlan(library, sources, settings(presetStops(library, "au2026"), { adults: 4, rooms: 2 }));
     assert.equal(estimateOwnBudget(library, au, { adults: 4, rooms: 2, cars: 1 }).counts.carDays, 6);

@@ -1915,13 +1915,8 @@
       ]
     },
     {
-      "place": "Sails / SOUL Bar & Bistro",
+      "place": "Sails Restaurant",
       "facts": [
-        {
-          "kind": "冷知识",
-          "title": "花篮也有替补",
-          "text": "SOUL 露台花篮的点子，来自创始人 Judith Tabron 在旧金山餐厅 La Mar 门口的一瞥。露台上挂着 130 只，苗圃里同时从播种开始培育另外 130 只，一年换四次，清晨五点半开工。"
-        },
         {
           "kind": "人物",
           "title": "从 Orsini’s 到 Sails",
@@ -1937,6 +1932,11 @@
     {
       "place": "Westhaven → Wynyard Quarter → Viaduct",
       "facts": [
+        {
+          "kind": "冷知识",
+          "title": "花篮也有替补",
+          "text": "走到 Viaduct 会路过 SOUL Bar & Bistro，露台上挂满花篮。这个点子来自创始人 Judith Tabron 在旧金山餐厅 La Mar 门口的一瞥。露台上挂着 130 只，苗圃里同时从播种开始培育另外 130 只，一年换四次，清晨五点半开工。"
+        },
         {
           "kind": "冷知识",
           "title": "日本造的四条车道",

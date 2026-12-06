@@ -1,5 +1,5 @@
 {
-  "version": "f3223bf307e0",
+  "version": "750d75567458",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -1232,7 +1232,7 @@
         "url": "https://www.google.com/maps/search/?api=1&query=ACE+Rental+Cars%2C+166+Orchard+Road%2C+Harewood%2C+Christchurch%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
-        "sourceNote": "¥3,382；第 5 天 10:00 基督城店（166 Orchard Road）取，第 14 天 10:00 皇后镇店（50 Grant Road）还；取车时加买 MDW（每天 NZ$48，起赔额 0）"
+        "sourceNote": "¥3,024；第 5 天 10:00 基督城店（166 Orchard Road）取，第 14 天 10:00 皇后镇店（50 Grant Road）还；取车时加买 MDW（每天 NZ$48，起赔额 0）"
       },
       "drive": {
         "id": "r-bdad968a42",
@@ -1337,7 +1337,7 @@
               "url": "https://www.google.com/maps/search/?api=1&query=ACE+Rental+Cars%2C+166+Orchard+Road%2C+Harewood%2C+Christchurch%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "¥3,382；第 5 天 10:00 基督城店（166 Orchard Road）取，第 14 天 10:00 皇后镇店（50 Grant Road）还；取车时加买 MDW（每天 NZ$48，起赔额 0）"
+              "sourceNote": "¥3,024；第 5 天 10:00 基督城店（166 Orchard Road）取，第 14 天 10:00 皇后镇店（50 Grant Road）还；取车时加买 MDW（每天 NZ$48，起赔额 0）"
             }
           ],
           "id": "d5-10"
@@ -5049,7 +5049,7 @@
         },
         {
           "label": "当天",
-          "text": "晚餐在 Sails（Westhaven Marina，103–113 Westhaven Drive）和 SOUL Bar & Bistro（18 Lower Hobson Street，Viaduct 海港边）里挑，看哪家当天开门、订得到。Sails 订傍晚的双人桌，要靠窗看海港大桥；SOUL 要海港侧座位，露台看天气。"
+          "text": "晚餐在 Sails（Westhaven Marina，103–113 Westhaven Drive），订傍晚的双人桌，从酒店打车约 10 分钟；订位时写上要靠窗看海港大桥。它每周有两天不营业，先看官网的营业时间。"
         }
       ],
       "lodgingResource": {
@@ -5223,10 +5223,10 @@
           "dayId": "d14",
           "sortOrder": 50,
           "period": "傍晚",
-          "place": "Sails / SOUL Bar & Bistro",
-          "activity": "晚饭要提前订，Sails 和 SOUL 看哪家当天开门、订得到。Sails 在 Westhaven 游艇码头边，大玻璃窗看游艇和海港大桥，日落在饭桌上就能看到；SOUL 在 Viaduct 海港边，热闹一些。",
+          "place": "Sails Restaurant",
+          "activity": "晚饭要提前订。Westhaven 游艇码头边，大玻璃窗看游艇和海港大桥，日落在饭桌上就能看到，从酒店打车约 10 分钟。",
           "highlight": "海港晚餐",
-          "tip": "订位时写上靠窗或海港侧座位。",
+          "tip": "订位时写上靠窗看海港大桥。第二天一早出发的话，别吃太晚。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -5237,16 +5237,16 @@
               "url": "https://www.sailsrestaurant.co.nz/",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "官网"
+              "sourceNote": ""
             },
             {
-              "id": "r-56907b2a0d",
-              "title": "SOUL Bar & Bistro（Viaduct）",
-              "type": "restaurant",
-              "url": "https://www.soulbar.co.nz/",
+              "id": "r-9411467b94",
+              "title": "Sails Restaurant",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Sails+Restaurant%2C+103-113+Westhaven+Drive%2C+Auckland%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "官网"
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d14-50"
@@ -5256,7 +5256,7 @@
           "sortOrder": 60,
           "period": "晚上",
           "place": "Westhaven → Wynyard Quarter → Viaduct",
-          "activity": "饭后沿海边散步：Westhaven 码头 → Wynyard Quarter / Silo Park → Viaduct，约 30–40 分钟，看海港夜色；在 SOUL 吃的话就在 Viaduct 海边走走。",
+          "activity": "饭后沿海边散步：Westhaven 码头 → Wynyard Quarter / Silo Park → Viaduct，约 30–40 分钟，看海港夜色。",
           "highlight": "海港夜色",
           "tip": "明早06:00出发，累了就打车回去。",
           "choice": "可加 · 沿海边走回酒店",
@@ -5288,7 +5288,7 @@
           "sortOrder": 90,
           "period": "饮食",
           "place": "Queenstown / Auckland",
-          "activity": "早餐：Remarkables Park 早午饭；午餐：机场里简单吃；晚餐：海港晚餐（Sails / SOUL）",
+          "activity": "早餐：Remarkables Park 早午饭；午餐：机场里简单吃；晚餐：Sails",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -6027,8 +6027,8 @@
       "kind": "book",
       "dueDate": "",
       "dueLabel": "提前预约",
-      "title": "订第 14 天海港晚餐（奥克兰，Sails 或 SOUL）",
-      "detail": "两人。Sails（Westhaven Marina，官网 Reservations 订）要靠窗看海港大桥，SOUL Bar & Bistro（Viaduct）要海港侧座位，看哪家当天开门、订得到。要提前订。"
+      "title": "订 Sails（第 14 天晚餐，奥克兰）",
+      "detail": "傍晚，两人，单点。到店时问能不能坐靠窗看海港大桥的位子；改期或取消打 09 378 9890。"
     },
     {
       "id": "r-7f4bbbd729",
@@ -6435,11 +6435,11 @@
     {
       "dayId": "d14",
       "meal": "dinner",
-      "place": "海港晚餐（Sails / SOUL）",
+      "place": "Sails",
       "time": "傍晚",
       "status": "要提前订",
       "bookingRef": "",
-      "note": "看哪家当天开门、订得到：Sails 要靠窗位，SOUL 要海港侧。",
+      "note": "订位时写上靠窗看海港大桥。第二天一早出发的话，别吃太晚。",
       "resources": [
         {
           "id": "r-08df347e3c",
@@ -6448,16 +6448,16 @@
           "url": "https://www.sailsrestaurant.co.nz/",
           "imageUrl": "",
           "imageAlt": "",
-          "sourceNote": "官网"
+          "sourceNote": ""
         },
         {
-          "id": "r-56907b2a0d",
-          "title": "SOUL Bar & Bistro（Viaduct）",
-          "type": "restaurant",
-          "url": "https://www.soulbar.co.nz/",
+          "id": "r-9411467b94",
+          "title": "Sails Restaurant",
+          "type": "map",
+          "url": "https://www.google.com/maps/search/?api=1&query=Sails+Restaurant%2C+103-113+Westhaven+Drive%2C+Auckland%2C+New+Zealand",
           "imageUrl": "",
           "imageAlt": "",
-          "sourceNote": "官网"
+          "sourceNote": "Google Maps"
         }
       ]
     },
