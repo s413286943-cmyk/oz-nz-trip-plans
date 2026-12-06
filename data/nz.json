@@ -1,5 +1,5 @@
 {
-  "version": "47bd19d45c35",
+  "version": "f3223bf307e0",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -2410,13 +2410,22 @@
           "dayId": "d8",
           "sortOrder": 45,
           "period": "17:30",
-          "place": "Wānaka镇上 · Big Fig",
-          "activity": "早点吃晚饭，吃不用订位的：湖边的 Big Fig（105 Ardmore Street）自选盘，慢烤肉和沙拉，选好就吃，也能外带去湖边。",
+          "place": "Kai Kikokiko · 慢烤肉餐车",
+          "activity": "早点吃晚饭，去 Brownston Street 餐车区对面的 Kai Kikokiko（51 Brownston Street）：慢烤牛肉、羊腿、猪肉，配薯条和沙拉，份量足。不用订位，在公共餐桌吃，也能带去湖边。",
           "highlight": "",
-          "tip": "营业时间以当天为准。",
+          "tip": "网上营业时间说法不一，有的写某天休息，出发前在地图里看一下；不开就去湖边的 Big Fig（105 Ardmore Street），同样是慢烤肉和沙拉。去早点，晚了要排队，卖完就收。",
           "choice": "",
           "miss": "",
           "resources": [
+            {
+              "id": "r-0c1213d595",
+              "title": "Kai Kikokiko, 51 Brownston Street",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kai+Kikokiko%2C+51+Brownston+Street%2C+Wanaka%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "不用订"
+            },
             {
               "id": "r-311be0b57d",
               "title": "Big Fig, 105 Ardmore Street",
@@ -2466,7 +2475,7 @@
           "sortOrder": 90,
           "period": "饮食",
           "place": "途中 / Wānaka",
-          "activity": "早餐：Twizel；午餐：途中或Wānaka；晚餐：Wānaka镇上（Big Fig 之类不用订的）",
+          "activity": "早餐：Twizel；午餐：途中或Wānaka；晚餐：Kai Kikokiko 餐车（不开就去 Big Fig）",
           "highlight": "",
           "tip": "",
           "choice": "",
