@@ -1,5 +1,5 @@
 {
-  "version": "750d75567458",
+  "version": "d4d76be3c020",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -2898,38 +2898,6 @@
             }
           ],
           "id": "d9-33"
-        },
-        {
-          "dayId": "d9",
-          "sortOrder": 35,
-          "period": "下午 · 45–60 分钟",
-          "place": "Rippon品酒",
-          "activity": "Rippon湖景酒庄品酒，需提前预约场次；开车的人不喝。",
-          "highlight": "湖景酒庄",
-          "tip": "订不到场次就跳过，不影响晚餐。",
-          "choice": "可加 · Rippon 品酒",
-          "miss": "45–60 分钟的湖边时间；要先订。",
-          "resources": [
-            {
-              "id": "r-44b8e952b1",
-              "title": "Rippon品酒预约说明",
-              "type": "official",
-              "url": "https://rippon.co.nz/pages/tastings",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "官网"
-            },
-            {
-              "id": "r-b2166aabb1",
-              "title": "Rippon酒庄",
-              "type": "map",
-              "url": "https://www.google.com/maps/search/?api=1&query=Rippon+Vineyard%2C+Wanaka%2C+New+Zealand",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "Google Maps"
-            }
-          ],
-          "id": "d9-35"
         },
         {
           "dayId": "d9",
@@ -6083,15 +6051,6 @@
       "dueLabel": "提前预约",
       "title": "订 Shotover Jet 喷射快艇（第 13 天 16:00）",
       "detail": "2 位成人，Klook 预订，¥1,195.8。15:30 前到 3 Arthurs Point Road 河边基地报到，出示电子凭证，迟到或没到不退款；电话 03 442 8570。凭证存进两部手机。"
-    },
-    {
-      "id": "r-5295198638",
-      "sortOrder": 150,
-      "kind": "book",
-      "dueDate": "",
-      "dueLabel": "可选",
-      "title": "订 Rippon 品酒（第 9 天下午）",
-      "detail": "订不到就跳过。"
     },
     {
       "id": "r-3025e5cf4b",
