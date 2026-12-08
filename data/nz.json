@@ -1,5 +1,5 @@
 {
-  "version": "d4d76be3c020",
+  "version": "70b7eeb7ace1",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -1471,7 +1471,7 @@
           "sortOrder": 50,
           "period": "傍晚",
           "place": "Twizel",
-          "activity": "抵Twizel，办理入住，附近晚餐。",
+          "activity": "抵Twizel，办理入住，放下行李。",
           "highlight": "连住三晚",
           "tip": "",
           "choice": "",
@@ -1488,6 +1488,38 @@
             }
           ],
           "id": "d5-50"
+        },
+        {
+          "dayId": "d5",
+          "sortOrder": 55,
+          "period": "傍晚",
+          "place": "Mint Folk & Co",
+          "activity": "从营地开车几分钟到镇中心 Market Place，Four Square 超市对面的 Mint Folk & Co 吃晚饭：白天是咖啡馆，晚上有分享着吃的菜，还有精酿和鸡尾酒，菜单常换。",
+          "highlight": "镇中心晚饭",
+          "tip": "有几天不开晚饭，先看营业时间；店里说常常客满，先打电话订。订不到就早点去碰运气，或在镇上别家吃。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-e88e5dd2c7",
+              "title": "Mint Folk & Co",
+              "type": "restaurant",
+              "url": "https://mintfolks.co.nz/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网 ·"
+            },
+            {
+              "id": "r-fdec6ca074",
+              "title": "Mint Folk & Co, 4 Market Place",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Mint+Folk+%26+Co%2C+4+Market+Place%2C+Twizel%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d5-55"
         },
         {
           "dayId": "d5",
@@ -1517,7 +1549,7 @@
           "sortOrder": 90,
           "period": "饮食",
           "place": "Fairlie / Twizel",
-          "activity": "早餐：酒店附近；午餐：Fairlie Bakehouse；晚餐：Twizel镇上",
+          "activity": "早餐：酒店附近；午餐：Fairlie Bakehouse；晚餐：Mint Folk & Co（Twizel 镇中心）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -5999,6 +6031,15 @@
       "detail": "傍晚，两人，单点。到店时问能不能坐靠窗看海港大桥的位子；改期或取消打 09 378 9890。"
     },
     {
+      "id": "r-b01741c3b2",
+      "sortOrder": 108,
+      "kind": "book",
+      "dueDate": "",
+      "dueLabel": "提前预约",
+      "title": "订 Mint Folk & Co（第 5 天晚餐，Twizel）",
+      "detail": "两人傍晚。店里不在网上订位，打电话 +64 3 435 3155 订。"
+    },
+    {
       "id": "r-7f4bbbd729",
       "sortOrder": 110,
       "kind": "book",
@@ -6183,6 +6224,35 @@
           "imageUrl": "",
           "imageAlt": "",
           "sourceNote": "官网"
+        }
+      ]
+    },
+    {
+      "dayId": "d5",
+      "meal": "dinner",
+      "place": "Mint Folk & Co",
+      "time": "傍晚",
+      "status": "要提前订",
+      "bookingRef": "",
+      "note": "Twizel 镇中心，Four Square 对面。晚上是分享着吃的菜，配精酿和鸡尾酒。有几天不开晚饭，先看营业时间；店里说常常客满，打电话订。",
+      "resources": [
+        {
+          "id": "r-e88e5dd2c7",
+          "title": "Mint Folk & Co",
+          "type": "restaurant",
+          "url": "https://mintfolks.co.nz/",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "官网 ·"
+        },
+        {
+          "id": "r-fdec6ca074",
+          "title": "Mint Folk & Co, 4 Market Place",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mint+Folk+%26+Co%2C+4+Market+Place%2C+Twizel%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
         }
       ]
     },
