@@ -1,5 +1,5 @@
 {
-  "version": "70b7eeb7ace1",
+  "version": "4c9c4a4d6aa4",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -1192,7 +1192,7 @@
         },
         {
           "label": "保险",
-          "text": "基本险：碰撞起赔额 NZ$5,900，不含玻璃、轮胎、底盘，也不含道路救援。取车时在门店加买 MDW（Maximum Damage Waiver）：每天 NZ$48 另加手续费，9 天约 NZ$432，起赔额降到 0。另一档 LDW 每天 NZ$37，起赔额 NZ$1,500，只便宜约 NZ$99，所以选 MDW。MDW 含不含玻璃、轮胎和道路救援，取车时问清楚，请店员写进合同。费用刷卡另付。注意租车条款：在碎石路上开（施工路段和通往营地、住宿的路除外）、或开车弄坏底盘，都算禁止用途，买了 MDW 也不赔，最高要赔整车。Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road 和 Deer Park Heights 我们问过 ACE，都可以开；ACE 回信写明 Clay Cliffs 进场路、Moke Lake Road 和 Deer Park Heights 不算禁止用途，遵守其他条款时 MDW 照常有效。底盘、车顶和挡风玻璃以上、涉水、疏忽造成的损坏照样不赔；Deer Park Heights 只走园区指定的碎石路，被动物弄坏的不赔，别在车里喂、别让它们靠近车。其他碎石路别开；租车前自己也发邮件问清，请车行在租车单上加备注，回信存在手机里随身带。"
+          "text": "基本险：碰撞起赔额 NZ$5,900，不含玻璃、轮胎、底盘，也不含道路救援。取车时在门店加买 MDW（Maximum Damage Waiver）：每天 NZ$48 另加手续费，9 天约 NZ$432，起赔额降到 0。另一档 LDW 每天 NZ$37，起赔额 NZ$1,500，只便宜约 NZ$99，所以选 MDW。MDW 含不含玻璃、轮胎和道路救援，取车时问清楚，请店员写进合同。费用刷卡另付。注意租车条款：在碎石路上开（施工路段和通往营地、住宿的路除外）、或开车弄坏底盘，都算禁止用途，买了 MDW 也不赔，最高要赔整车。Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road 和 Deer Park Heights 我们问过 ACE，都可以开；ACE 回信写明 Clay Cliffs 进场路、Moke Lake Road 和 Deer Park Heights 不算禁止用途，遵守其他条款时 MDW 照常有效。底盘、车顶和挡风玻璃以上、涉水、疏忽造成的损坏照样不赔；Deer Park Heights 只走园区指定的碎石路，被动物弄坏的算驾驶人的错，不赔；别在车里喂、别让它们靠近车，能下车走的地方就下车走。ACE 还说地图上有、没标禁止用途的路都能开，碎石停车场可以开进去；Skippers Canyon、海滩和 Glenorchy 往 Paradise 方向不能开。各家车行规定不一样，租车前自己也发邮件问清，请车行在租车单上加备注，回信存在手机里随身带。"
         },
         {
           "label": "住宿",
@@ -1372,7 +1372,7 @@
           "place": "Rakaia Gorge → Methven → Geraldine",
           "activity": "走内陆风景线：机场经 Darfield 开约 1 小时到 Rakaia 峡谷，过桥后几公里的观景台停 15–20 分钟，看冰川融水冲出的蓝绿色河谷；再经 Methven、Mayfield 走 SH72 约 1 小时到 Geraldine，在 Geraldine 超市买补给。",
           "highlight": "峡谷河谷",
-          "tip": "比 SH1 多开 30–60 分钟；观景台的路边停车带可能是碎石，以现场为准，没问过 ACE 就停在铺装路边；不用走 10km 的 Rakaia Gorge Walkway。",
+          "tip": "比 SH1 多开 30–60 分钟；观景台的路边停车带可能是碎石，ACE 说可以停，慢开；不用走 10km 的 Rakaia Gorge Walkway。",
           "choice": "路线 B · 经 Rakaia 峡谷",
           "miss": "Ashburton 的大超市（补给改在 Geraldine）；到 Twizel 晚约半小时到一小时。",
           "resources": [
@@ -2231,7 +2231,7 @@
         },
         {
           "label": "傍晚",
-          "text": "Diamond Lake 停车场在 Mt Aspiring Road。DOC 说到停车场是铺装路，但地图上从主路拐进去约 100 米和停车场本身可能是碎石，以现场为准，算不算租车合同里的碎石路先问 ACE；步道上没有厕所，停车场有。"
+          "text": "Diamond Lake 停车场在 Mt Aspiring Road。DOC 说到停车场是铺装路，但地图上从主路拐进去约 100 米和停车场本身可能是碎石，ACE 回信说地图上有、没标禁止用途的路都能开，可以开进停车场，慢开；步道上没有厕所，停车场有。"
         }
       ],
       "lodgingResource": {
@@ -2649,7 +2649,7 @@
           "place": "Mount Iron",
           "activity": "爬 Mount Iron，按 1.5–2 小时准备，有上下坡，山顶看 Wānaka 镇和湖。第 8 天没去 Diamond Lake 就选这个。",
           "highlight": "山顶看湖",
-          "tip": "停车场可能是碎石，没问过 ACE 就不开进去；夏天可能因山火风险关闭，去之前看 DOC 提醒。",
+          "tip": "停车场可能是碎石，ACE 说可以开进去，慢开；夏天可能因山火风险关闭，去之前看 DOC 提醒。",
           "choice": "上午 A · Mount Iron",
           "miss": "上午沿湖慢走的时间。",
           "resources": [
@@ -2759,7 +2759,7 @@
           "place": "Albert Town → Outlet 河边",
           "activity": "开车到 Albert Town 的 Gunn Road 停车场，沿 Clutha 河往 Wānaka 湖的出水口（Outlet）走一段就回；全程到 Outlet 单程约 3km、1 小时。",
           "highlight": "碧蓝河水",
-          "tip": "Gunn Road 停车场可能是碎石，没问过 ACE 就不开进去。",
+          "tip": "Gunn Road 停车场可能是碎石，ACE 说可以开进去，慢开。",
           "choice": "可加 · Outlet 河边步道",
           "miss": "别的安排的时间。",
           "resources": [
@@ -3395,7 +3395,7 @@
           "place": "Tunnel Beach",
           "activity": "从城里开约 15 分钟到 Tunnel Beach，来回 2.6km、约 1 小时，走到崖边看拱门和凿穿的隧道。",
           "highlight": "崖边和隧道",
-          "tip": "停车场晚上锁门，高潮或浪大时只到第一个观景点；停车场可能是碎石，没问过 ACE 就不开进去。",
+          "tip": "停车场晚上锁门，高潮或浪大时只到第一个观景点；停车场可能是碎石，ACE 说可以开进去，慢开。",
           "choice": "可加 · Tunnel Beach",
           "miss": "在城里和海边慢慢走的时间；回程是上坡。",
           "resources": [
@@ -3545,7 +3545,7 @@
         },
         {
           "label": "碎石路",
-          "text": "只走铺装的 Highcliff Road、Portobello Road、Harington Point Road 和 Seal Point Road；Allans Beach、Cape Saunders、Sandymount、Hoopers Inlet、Papanui Inlet 这些碎石路 ACE 没说可以开，导航带过去就掉头。"
+          "text": "只走铺装的 Highcliff Road、Portobello Road、Harington Point Road 和 Seal Point Road；Allans Beach、Cape Saunders、Sandymount、Hoopers Inlet、Papanui Inlet 这些碎石路这次不去，导航带过去就掉头。"
         },
         {
           "label": "动物",
@@ -3763,7 +3763,7 @@
           "place": "Sandfly Bay",
           "activity": "走 Highcliff Road 高处过去，停 Seal Point Road 尽头，走到观景台看海湾；想看海狮就顺沙丘下到海滩。",
           "highlight": "海湾和海狮",
-          "tip": "夏天部分沙滩不让进，按指示牌从观景台下去；沙丘陡，回来费力。停车场可能是碎石，没问过 ACE 就停铺装路边。离海狮 20 米以上。",
+          "tip": "夏天部分沙滩不让进，按指示牌从观景台下去；沙丘陡，回来费力。停车场可能是碎石，ACE 说可以开进去，慢开。离海狮 20 米以上。",
           "choice": "上午 B · Sandfly Bay",
           "miss": "城里的早餐、George Street 和大学的青石钟楼；沙丘费腿，开车多约 20 分钟。",
           "resources": [
@@ -4524,7 +4524,7 @@
         "title": "导航09 · Glenorchy 和 Shotover Jet",
         "duration": "08:30左右出发；到 Glenorchy 约60–75分钟；13:15 离开，经 Bob's Cove，15:30 前到 Shotover Jet；约 16:40 开回镇上。开车合计约2.5–3小时，饭后可加 Moke Lake（问过 ACE，可以开），多约1小时。",
         "sequence": "住处 → 市区 → Queenstown–Glenorchy Road → Bennetts Bluff Viewpoint → Glenorchy Mull Street 停车位 → 码头 → Lagoon步道 → Bob's Cove → 市区 / Gorge Road → Edith Cavell 桥 → Shotover Jet（3 Arthurs Point Road） → Boundary Street 停车场 → 傍晚 Moke Lake Road → Moke Lake → 住处",
-        "notes": "Bennetts Bluff是途中观景站；Glenorchy 停 Mull Street 北端的铺装车位，走约 300 米到码头；码头停车区的进出路可能是碎石，不开进去。不往Paradise方向开（租车合同禁止）。Shotover Jet 过单车道桥后左转进。Moke Lake Road后段是碎石路，问过 ACE，可以开，慢开。",
+        "notes": "Bennetts Bluff是途中观景站；Glenorchy 停 Mull Street 北端的铺装车位，走约 300 米到码头；码头停车区的进出路可能是碎石，ACE 说也可以开进去，Mull Street 停满了再去。不往Paradise方向开（租车合同禁止）。Shotover Jet 过单车道桥后左转进。Moke Lake Road后段是碎石路，问过 ACE，可以开，慢开。",
         "legs": [
           {
             "sortOrder": 10,
@@ -5956,7 +5956,7 @@
       "dueDate": "",
       "dueLabel": "出发前",
       "title": "租车前问清碎石路能不能开",
-      "detail": "租车前发邮件问清这些碎石路能不能开，回信存进手机，取车时带着：Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road、Deer Park Heights。我们问过 ACE，都可以开；ACE 回信写明 Clay Cliffs 进场路、Moke Lake Road、Deer Park Heights 不算禁止用途，遵守其他条款时 MDW 照常有效。底盘、车顶和挡风玻璃以上、涉水、疏忽造成的损坏照样不赔；Deer Park Heights 只走园区指定的碎石路，被动物弄坏的不赔，别在车里喂、别让它们靠近车。Skippers Canyon 和海滩不能开，Glenorchy 也不往 Paradise 方向开。"
+      "detail": "租车前发邮件问清这些碎石路能不能开，回信存进手机，取车时带着：Henburn Road、Clay Cliffs 大门后的农场私路、Moke Lake Road、Deer Park Heights。我们问过 ACE，都可以开；ACE 回信写明 Clay Cliffs 进场路、Moke Lake Road、Deer Park Heights 不算禁止用途，遵守其他条款时 MDW 照常有效。底盘、车顶和挡风玻璃以上、涉水、疏忽造成的损坏照样不赔；Deer Park Heights 只走园区指定的碎石路，被动物弄坏的算驾驶人的错，不赔；别在车里喂、别让它们靠近车，能下车走的地方就下车走。ACE 还说地图上有、没标禁止用途的路都能开，碎石停车场可以开进去。Skippers Canyon 和海滩不能开，Glenorchy 也不往 Paradise 方向开。"
     },
     {
       "id": "r-2c89580bb4",
