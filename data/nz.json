@@ -1,5 +1,5 @@
 {
-  "version": "4c9c4a4d6aa4",
+  "version": "9768d9e55a29",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -154,13 +154,22 @@
           "dayId": "d1",
           "sortOrder": 15,
           "period": "上午",
-          "place": "Haymarket",
-          "activity": "附近吃早餐，找家咖啡馆坐坐，别安排硬行程；困了就回酒店大堂休息。",
-          "highlight": "慢慢醒过来",
-          "tip": "能否提前入住以酒店当天答复为准。",
+          "place": "A.P House · Surry Hills",
+          "activity": "从酒店走约 15 分钟到 Surry Hills 的 A.P House（Level 2, 80 Commonwealth Street），屋顶上的面包房，7:30 开门：可颂、咸派、Focaccia 配一杯 Flat White，坐着慢慢醒过来。别安排硬行程，困了就回酒店大堂休息。",
+          "highlight": "屋顶面包房早餐",
+          "tip": "太累就在 Haymarket 附近随便吃；想吃饮茶就 10:00 后去 Market City 三楼的 The Eight。能否提前入住以酒店当天答复为准。",
           "choice": "",
           "miss": "",
           "resources": [
+            {
+              "id": "r-084bf871e8",
+              "title": "A.P House, 80 Commonwealth Street",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=A.P+House%2C+80+Commonwealth+Street%2C+Surry+Hills+NSW%2C+Australia",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
             {
               "id": "r-35152ae1cb",
               "title": "Haymarket / Chinatown",
@@ -201,12 +210,22 @@
           "sortOrder": 30,
           "period": "傍晚",
           "place": "Haymarket",
-          "activity": "附近早点吃晚饭。",
-          "highlight": "第一晚以方便为主",
-          "tip": "",
+          "activity": "走几分钟到 Haymarket 的 Caysorn Thai（Prince Centre 一楼，8 Quay Street），吃泰南菜：咖喱、鱼咖喱米线 Kanom Jeen，口味偏辣。",
+          "highlight": "泰南菜",
+          "tip": "晚上前进门；点菜时说清能吃多辣。",
           "choice": "",
           "miss": "",
-          "resources": [],
+          "resources": [
+            {
+              "id": "r-a3826eed92",
+              "title": "Caysorn Thai",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Caysorn+Thai%2C+8+Quay+Street%2C+Haymarket+NSW%2C+Australia",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
           "id": "d1-30"
         },
         {
@@ -236,8 +255,8 @@
           "dayId": "d1",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Haymarket / Chinatown",
-          "activity": "早餐：Haymarket咖啡馆；午餐：酒店附近简餐；晚餐：Haymarket或Chinatown",
+          "place": "A.P House / Caysorn Thai",
+          "activity": "早餐：A.P House 面包房；午餐：酒店附近简餐；晚餐：Caysorn Thai（泰南菜）",
           "highlight": "第一晚以方便为主",
           "tip": "",
           "choice": "",
@@ -399,12 +418,21 @@
           "sortOrder": 30,
           "period": "12:30–14:00",
           "place": "Bondi Beach",
-          "activity": "在Bondi吃午饭，Icebergs一带或Campbell Parade。",
-          "highlight": "海边午餐",
-          "tip": "",
+          "activity": "走到 Bondi 南头的 Icebergs 大楼，在 The Bergs Bistro 吃午饭：和楼里的高档 Dining Room 不是一家，价钱亲民得多，窗外就是海水泳池和 Bondi 海滩，招牌是炸鱼。",
+          "highlight": "看着海水泳池吃午饭",
+          "tip": "不是会员也能进，但要出示带照片的证件，护照或驾照带上；可以在官网订位。想吃澳式早午餐就去 Hall Street 的 bills，白天不订位，12:00 以后是午餐菜单。",
           "choice": "",
           "miss": "",
           "resources": [
+            {
+              "id": "r-ca9611a720",
+              "title": "The Bergs Bistro · Bondi Icebergs",
+              "type": "restaurant",
+              "url": "https://icebergs.com.au/bistro/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网 · 可订"
+            },
             {
               "id": "r-965669253c",
               "title": "Bondi Beach",
@@ -503,21 +531,31 @@
           "dayId": "d2",
           "sortOrder": 70,
           "period": "晚上",
-          "place": "Circular Quay / The Rocks",
-          "activity": "沿海边走到Circular Quay或The Rocks吃晚饭，坐火车回Central。",
-          "highlight": "",
-          "tip": "",
+          "place": "Circular Quay / The Rocks → Central",
+          "activity": "沿海边走到 Circular Quay，穿过 The Rocks 的老街，坐火车回 Central，在车站下面 Eddy Avenue 的 City Oltra 吃披萨，可以按片买，也可以整个点；想在海边吃就在 Circular Quay 或 The Rocks 吃完再回。",
+          "highlight": "车站下的披萨",
+          "tip": "16:00 开门，开到深夜；吧台可以直接坐。",
           "choice": "",
           "miss": "",
-          "resources": [],
+          "resources": [
+            {
+              "id": "r-fd2da34e4a",
+              "title": "City Oltra",
+              "type": "restaurant",
+              "url": "https://oltra.pizza/location/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网"
+            }
+          ],
           "id": "d2-70"
         },
         {
           "dayId": "d2",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Bondi / Circular Quay",
-          "activity": "早餐：住宿附近咖啡店；午餐：Bondi海边；晚餐：Circular Quay或The Rocks",
+          "place": "Bondi / Central",
+          "activity": "早餐：住宿附近咖啡店；午餐：The Bergs Bistro（Icebergs）；晚餐：City Oltra 披萨（Central）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -653,7 +691,7 @@
           "place": "Newtown · King Street / Enmore Road",
           "activity": "沿King Street走走停停，看独立书店、古着、小店和街头艺术，再拐进Enmore Road喝咖啡；有购物需求就在今天完成。",
           "highlight": "书店、古着、街头艺术",
-          "tip": "",
+          "tip": "想买 A.P 的面包就先去 Bucknell Street 的 A.P Town，14:30 关门。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -1062,9 +1100,9 @@
           "sortOrder": 80,
           "period": "傍晚",
           "place": "Riverside Market",
-          "activity": "在 Riverside Market 吃晚饭。各家店关门时间不一样，别拖太晚。",
+          "activity": "在 Riverside Market 吃晚饭，几家摊位各买一样分着吃。可以找找 Dosa Kitchen 的南印度薄饼，没开就去 Kathmandu Momo House、Hanoi Alley 或 Roti Joes。",
           "highlight": "晚饭",
-          "tip": "",
+          "tip": "市场今天开到深夜，各家摊位关门时间不一样，别拖太晚。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -1200,7 +1238,7 @@
         },
         {
           "label": "驾驶安排",
-          "text": "纯驾驶约4–4.5小时，连停靠按6–7小时，傍晚到Twizel。"
+          "text": "纯驾驶约4–4.5小时，17:00 在 Tekapo 湖边吃 TLV，吃完经 Pukaki 南岸开到 Twizel，晚上入住。"
         },
         {
           "label": "路线",
@@ -1439,7 +1477,7 @@
           "sortOrder": 40,
           "period": "下午",
           "place": "Lake Tekapo / Lake Pukaki",
-          "activity": "Tekapo湖畔、好牧羊人教堂外观；随后经Pukaki南岸观景停靠。",
+          "activity": "Tekapo湖畔、好牧羊人教堂外观；吃完晚饭经Pukaki南岸观景停靠。",
           "highlight": "两座湖",
           "tip": "",
           "choice": "",
@@ -1468,12 +1506,35 @@
         },
         {
           "dayId": "d5",
+          "sortOrder": 45,
+          "period": "傍晚",
+          "place": "TLV Restaurant & Bar · Tekapo",
+          "activity": "在 Tekapo 湖边的 TLV（7 Motuariki Lane）早点吃晚饭：现代欧洲菜带点希腊风味，羊肉、牛排、海鲜，天好就坐户外看湖。傍晚出发，经 Pukaki 南岸去 Twizel。",
+          "highlight": "湖景晚饭",
+          "tip": "只能打电话或发邮件订，想坐窗边或户外订位时说。中午在 Fairlie 吃派别吃太多。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-26baa1aa3c",
+              "title": "TLV Restaurant & Bar, 7 Motuariki Lane",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=TLV+Restaurant+%26+Bar%2C+7+Motuariki+Lane%2C+Lake+Tekapo%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps ·"
+            }
+          ],
+          "id": "d5-45"
+        },
+        {
+          "dayId": "d5",
           "sortOrder": 50,
           "period": "傍晚",
           "place": "Twizel",
-          "activity": "抵Twizel，办理入住，放下行李。",
+          "activity": "经 Pukaki 南岸开到 Twizel，晚上办理入住，放下行李。",
           "highlight": "连住三晚",
-          "tip": "",
+          "tip": "入住比平常晚，订单上写的前台时间赶不上就提前打电话说一声。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -1488,38 +1549,6 @@
             }
           ],
           "id": "d5-50"
-        },
-        {
-          "dayId": "d5",
-          "sortOrder": 55,
-          "period": "傍晚",
-          "place": "Mint Folk & Co",
-          "activity": "从营地开车几分钟到镇中心 Market Place，Four Square 超市对面的 Mint Folk & Co 吃晚饭：白天是咖啡馆，晚上有分享着吃的菜，还有精酿和鸡尾酒，菜单常换。",
-          "highlight": "镇中心晚饭",
-          "tip": "有几天不开晚饭，先看营业时间；店里说常常客满，先打电话订。订不到就早点去碰运气，或在镇上别家吃。",
-          "choice": "",
-          "miss": "",
-          "resources": [
-            {
-              "id": "r-e88e5dd2c7",
-              "title": "Mint Folk & Co",
-              "type": "restaurant",
-              "url": "https://mintfolks.co.nz/",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "官网 ·"
-            },
-            {
-              "id": "r-fdec6ca074",
-              "title": "Mint Folk & Co, 4 Market Place",
-              "type": "restaurant",
-              "url": "https://www.google.com/maps/search/?api=1&query=Mint+Folk+%26+Co%2C+4+Market+Place%2C+Twizel%2C+New+Zealand",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": "Google Maps"
-            }
-          ],
-          "id": "d5-55"
         },
         {
           "dayId": "d5",
@@ -1548,8 +1577,8 @@
           "dayId": "d5",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Fairlie / Twizel",
-          "activity": "早餐：酒店附近；午餐：Fairlie Bakehouse；晚餐：Mint Folk & Co（Twizel 镇中心）",
+          "place": "Fairlie / Tekapo",
+          "activity": "早餐：酒店附近；午餐：Fairlie Bakehouse；晚餐：TLV（Tekapo 湖边，17:00）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -1860,7 +1889,7 @@
           "sortOrder": 47,
           "period": "下午到傍晚",
           "place": "Twizel",
-          "activity": "回Twizel吃晚餐，晚上早点休息。",
+          "activity": "回Twizel歇一会儿，冲个澡。",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -1902,6 +1931,38 @@
         },
         {
           "dayId": "d6",
+          "sortOrder": 49,
+          "period": "傍晚",
+          "place": "Mint Folk & Co",
+          "activity": "从营地开车几分钟到镇中心 Market Place，Four Square 超市对面的 Mint Folk & Co 吃晚饭：白天是咖啡馆，晚上有分享着吃的菜，还有精酿和鸡尾酒，菜单常换。吃完早点休息。",
+          "highlight": "镇中心晚饭",
+          "tip": "打电话订位时问清当天开不开、几点关；店里说常常客满。订不到就在住处自己做饭。",
+          "choice": "",
+          "miss": "",
+          "resources": [
+            {
+              "id": "r-e88e5dd2c7",
+              "title": "Mint Folk & Co",
+              "type": "restaurant",
+              "url": "https://mintfolks.co.nz/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网 ·"
+            },
+            {
+              "id": "r-fdec6ca074",
+              "title": "Mint Folk & Co, 4 Market Place",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Mint+Folk+%26+Co%2C+4+Market+Place%2C+Twizel%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
+          "id": "d6-49"
+        },
+        {
+          "dayId": "d6",
           "sortOrder": 50,
           "period": "深夜",
           "place": "住处门口",
@@ -1917,8 +1978,8 @@
           "dayId": "d6",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "随身路餐 / Twizel",
-          "activity": "早餐：出发前吃足；午餐：Mount Cook Village；晚餐：Twizel",
+          "place": "随身路餐 / Mint Folk & Co",
+          "activity": "早餐：出发前吃足；午餐：Mount Cook Village；晚餐：Mint Folk & Co（Twizel 镇中心）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -2420,9 +2481,9 @@
           "sortOrder": 40,
           "period": "下午",
           "place": "镇外住处",
-          "activity": "入住 Wānaka 镇外的住处，放下行李歇一会儿。",
+          "activity": "入住 Wānaka 镇外的住处，放下行李歇一会儿。和朋友商量好明晚做什么，去镇上超市把食材买齐：羊排、牛排、沙拉和饮料。",
           "highlight": "入住两晚",
-          "tip": "",
+          "tip": "超市傍晚人多。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -2524,16 +2585,16 @@
       "city": "Wānaka",
       "base": "Wānaka",
       "title": "Wānaka慢慢过一天",
-      "focus": "上午轻徒步，晚上认真吃一顿。",
+      "focus": "上午轻徒步，晚上和朋友在住处做一顿。",
       "lodging": "Wānaka 镇外的住处",
       "lodgingStatus": "",
       "climateNote": "Wānaka约10–25°C，晴天日照强，傍晚湖边转凉。",
-      "clothingNote": "徒步鞋、防晒；晚餐带一件外套。",
+      "clothingNote": "徒步鞋、防晒；看日落带一件外套。",
       "coverImageUrl": "/nz/d09.jpg",
       "coverImageAlt": "D09 Wānaka慢慢过一天",
       "cityImageUrl": "/nz/city-wanaka.jpg",
       "transport": "市内短途自驾 · 合计30–60分钟",
-      "leaveBy": "09:00出门（去 Blue Pools 08:00）；Kika 傍晚",
+      "leaveBy": "09:00出门（去 Blue Pools 08:00）；傍晚住处开饭",
       "notes": [
         {
           "label": "住宿",
@@ -2545,7 +2606,7 @@
         },
         {
           "label": "晚饭",
-          "text": "默认开车去 Kika，开车的人不喝酒，饭后看完日落走回车上开回住处。两人都想喝就往返打车，小镇晚上叫车可能要等，提前约好回程。"
+          "text": "和朋友在住处做饭：羊排、牛排、沙拉，房子有烧烤炉就烤。食材昨天买好。饭后开车去湖边看日落，开车的人不喝酒。"
         }
       ],
       "lodgingResource": {
@@ -2567,21 +2628,21 @@
         "sourceNote": "导航06"
       },
       "ticketResource": {
-        "id": "r-b63c287805",
-        "title": "Kika晚餐",
+        "id": "r-7782abda5a",
+        "title": "当天无固定票券",
         "type": "note",
         "url": "",
         "imageUrl": "",
         "imageAlt": "",
-        "sourceNote": "傍晚"
+        "sourceNote": "每日明确票券状态"
       },
       "drive": {
         "id": "r-84221c4100",
         "dayId": "d9",
         "title": "导航06 · Wānaka市内",
         "duration": "上午09:00左右出发；全天按短距离开车衔接，合计约30–60分钟，视所选步道而定。",
-        "sequence": "镇外住处 → Mount Iron停车场 → Wānaka湖滨 → 住宿休息 → Kika → 住宿",
-        "notes": "轻松版：上午改Waterfall Creek方向湖畔散步，其余保持。晚餐默认开车、开车的人不喝；两人都饮酒就住宿往返餐厅都打车，提前约回程车。",
+        "sequence": "镇外住处 → Mount Iron停车场 → Wānaka湖滨 → 住宿做饭 → Roys Bay → 住宿",
+        "notes": "轻松版：上午改Waterfall Creek方向湖畔散步，其余保持。晚上在住处吃，饭后开车去湖边看日落，开车的人不喝。",
         "legs": [
           {
             "sortOrder": 10,
@@ -2597,9 +2658,9 @@
           },
           {
             "sortOrder": 30,
-            "segment": "湖滨 → 住宿 → Kika",
-            "driveTime": "各约10–15分钟",
-            "stopNote": "回房休息后晚餐；2 Dunmore Street，停车后步行到店。"
+            "segment": "湖滨 → 住宿 → Roys Bay",
+            "driveTime": "各约5–15分钟",
+            "stopNote": "回住处做饭；饭后开到镇上湖边看日落。"
           }
         ],
         "resources": [
@@ -2617,15 +2678,6 @@
             "title": "去湖滨",
             "type": "map",
             "url": "https://www.google.com/maps/dir/?api=1&destination=Wanaka+Lakefront%2C+Ardmore+Street%2C+Wanaka%2C+New+Zealand&travelmode=driving",
-            "imageUrl": "",
-            "imageAlt": "",
-            "sourceNote": "导航06"
-          },
-          {
-            "id": "r-85b9ad0d90",
-            "title": "去Kika晚餐",
-            "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Kika%2C+2+Dunmore+Street%2C+Wanaka%2C+New+Zealand&travelmode=driving",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "导航06"
@@ -2805,7 +2857,7 @@
           "place": "Hook · 自己钓三文鱼",
           "activity": "开约 10 分钟到 Albert Town 的 Hook（49 Monteith Road），租竿在池子里自己钓帝王鲑，钓上来的鱼店里做成刺身、烟熏或热菜，当午饭吃，留约 1 小时钓鱼。",
           "highlight": "钓了就吃",
-          "tip": "11:00 开门，出发前看一眼开放日，最后租竿 16:30；按鱼的重量收费，以现场为准。晚上还有 Kika，别吃太饱。上午选了 C 的话，回程正好经过 Albert Town，可以直接过来。",
+          "tip": "11:00 开门，出发前看一眼开放日，最后租竿 16:30；按鱼的重量收费，以现场为准。晚上傍晚还要回住处做饭，别吃太饱。上午选了 C 的话，回程正好经过 Albert Town，可以直接过来。",
           "choice": "可加 · Hook 钓三文鱼",
           "miss": "湖边的午饭；和第 7 天的三文鱼农场有点像。",
           "resources": [
@@ -2934,31 +2986,22 @@
         {
           "dayId": "d9",
           "sortOrder": 40,
-          "period": "晚上",
-          "place": "Kika",
-          "activity": "Kika 分享式晚餐，两人，2 Dunmore Street。",
-          "highlight": "认真吃一顿",
-          "tip": "订位时要付 NZ$50 保证金（每人 NZ$25），之后会退回；桌子保留 15 分钟，晚到先打电话 03 443 6536。",
+          "period": "傍晚",
+          "place": "住处 · 和朋友做饭",
+          "activity": "回住处和朋友一起做晚饭：煎羊排、牛排，配沙拉和面包，房子有烧烤炉就烤。17:00 前后开始准备，傍晚开饭。",
+          "highlight": "一起做一顿",
+          "tip": "厨房用具和烧烤炉入住时先看一眼；吃完收拾好再出门看日落。",
           "choice": "",
           "miss": "",
           "resources": [
             {
-              "id": "r-d6da36c36a",
-              "title": "Kika",
-              "type": "restaurant",
-              "url": "https://kika.nz/",
-              "imageUrl": "",
-              "imageAlt": "",
-              "sourceNote": ""
-            },
-            {
-              "id": "r-85b9ad0d90",
-              "title": "去Kika晚餐",
+              "id": "r-cb9caad0a5",
+              "title": "Wānaka 镇外的住处",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Kika%2C+2+Dunmore+Street%2C+Wanaka%2C+New+Zealand&travelmode=driving",
+              "url": "https://www.google.com/maps/search/?api=1&query=Wanaka%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
-              "sourceNote": "导航06"
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d9-40"
@@ -2968,9 +3011,9 @@
           "sortOrder": 50,
           "period": "饭后",
           "place": "Roys Bay · That Wānaka Tree",
-          "activity": "饭后走约10分钟到Roys Bay湖岸，看That Wānaka Tree后面的日落；之后走回停车处开车回住宿（两人都喝了就打车）。",
+          "activity": "饭后开车约 5 分钟到镇上湖边，走到Roys Bay湖岸，看That Wānaka Tree后面的日落；之后开车回住处。",
           "highlight": "湖里那棵树的日落",
-          "tip": "只在岸边看，不攀爬、不下水靠近；拍照的人多。",
+          "tip": "只在岸边看，不攀爬、不下水靠近；拍照的人多。开车的人不喝酒。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -2990,8 +3033,8 @@
           "dayId": "d9",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "湖畔 / Kika",
-          "activity": "早餐：出发前；午餐：湖畔简餐；晚餐：Kika",
+          "place": "Albert Town / 湖畔 / 住处",
+          "activity": "早餐：Albert Town 的 Pembroke Pâtisserie（7:30 开，开车约 5 分钟）或住处；午餐：湖畔简餐；晚餐：和朋友在住处做饭",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -3242,7 +3285,7 @@
           "sortOrder": 20,
           "period": "12:10–12:55",
           "place": "路上的小镇",
-          "activity": "走高原在 Ranfurly 吃午饭，顺便看看 Art Deco 老房子；走河谷就在 Roxburgh 或 Lawrence 找家咖啡馆。",
+          "activity": "走高原在 Ranfurly 吃午饭：i-SITE 对面的 Frida Taco（原来的 Maniototo Café，1 Pery Street），墨西哥卷饼、包子、披萨和咖啡；顺便看看 Art Deco 老房子。走河谷就在 Roxburgh 或 Lawrence 找家咖啡馆。",
           "highlight": "中途午饭",
           "tip": "小镇的咖啡馆关门早，13:00 前进门。",
           "choice": "",
@@ -3320,7 +3363,7 @@
           "sortOrder": 40,
           "period": "15:00–15:40",
           "place": "但尼丁北边",
-          "activity": "自助入住，车停门口，歇一会儿。",
+          "activity": "自助入住，车停门口，歇一会儿。进城时顺路在超市买点明天的早餐和明晚备用的晚饭（意面、熟食），明晚回来晚了就在住处吃。",
           "highlight": "入住但尼丁",
           "tip": "",
           "choice": "",
@@ -3588,7 +3631,7 @@
         "dayId": "d11",
         "title": "导航11 · 奥塔哥半岛",
         "duration": "选 A 08:45 出门，选 B 09:15；全天 70–80km，开车合计约2小时（选 B 约2小时20分），傍晚 19:20 前后回城。",
-        "sequence": "但尼丁北边 → George Street / 奥塔哥大学 → Portobello Road → Portobello → 信天翁中心（1259 Harington Point Road） → Wellers Rock Wharf（813 Harington Point Road） → The OPERA（45 Pakihau Road） → Portobello Road → 城里 Etrusco → 住处",
+        "sequence": "但尼丁北边 → George Street / 奥塔哥大学 → Portobello Road → Portobello → 信天翁中心（1259 Harington Point Road） → Wellers Rock Wharf（813 Harington Point Road） → The OPERA（45 Pakihau Road） → Portobello Road → 城里或直接回住处",
         "notes": "选 B 改走 Highcliff Road 到 Sandfly Bay（Seal Point Road），再下到 Portobello。三处都在半岛尽头，之间开 5–10 分钟。只走铺装路；Allans Beach、Cape Saunders、Sandymount、Hoopers Inlet、Papanui Inlet 这些碎石路不开。别走 SH88 到 Port Chalmers，那边过不来。",
         "legs": [
           {
@@ -3720,7 +3763,7 @@
           "sortOrder": 15,
           "period": "09:00–10:40",
           "place": "George Street → 奥塔哥大学",
-          "activity": "开进城约 10 分钟，停有标识的车位。先在 George Street 一带的咖啡馆慢慢吃早餐，再沿街走二十来分钟，看看沿街的老房子和小店；然后走约 10 分钟到奥塔哥大学，看 Leith 河边的青石钟楼。10:40 开车出城，沿港湾的 Portobello Road 去半岛。",
+          "activity": "开进城约 10 分钟，停有标识的车位。先在 Octagon 边上的 Commons Eatery（29 The Octagon）慢慢吃早餐，再沿 George Street 走二十来分钟，看看沿街的老房子和小店；然后走约 10 分钟到奥塔哥大学，看 Leith 河边的青石钟楼。10:40 开车出城，沿港湾的 Portobello Road 去半岛。",
           "highlight": "老街和青石钟楼",
           "tip": "车位分时收费，看清限时牌；咖啡馆和小店几点开以当天为准。校园里走走就好，楼里不一定能进。",
           "choice": "上午 A · 城里走走",
@@ -4012,10 +4055,10 @@
           "dayId": "d11",
           "sortOrder": 50,
           "period": "19:30–21:00",
-          "place": "Etrusco at the Savoy",
-          "activity": "在城里的老意大利餐厅 Etrusco 吃晚饭，吃完早点回去。",
-          "highlight": "城里晚饭",
-          "tip": "每天 17:30 起营业，先订位，问清最晚点单；明早 08:00 出发，22:00 前睡。",
+          "place": "城里或住处",
+          "activity": "回城后看情况：还有精神想坐下来吃，就去城里的老意大利餐厅 Etrusco at the Savoy；累了就直接回住处，吃昨天买好的东西。吃完早点睡。",
+          "highlight": "晚饭看情况",
+          "tip": "Etrusco 不订位，每天 17:30 起营业，进门前问一句最晚点单；明早 08:00 出发，22:00 前睡。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -4044,8 +4087,8 @@
           "dayId": "d11",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "城里 / Toroa Café / Etrusco",
-          "activity": "早餐：城里咖啡馆（去 Sandfly Bay 就在住处吃）；午餐：信天翁中心的 Toroa Café；企鹅团前备点零食；晚餐：Etrusco（要订）",
+          "place": "Commons Eatery / Toroa Café / 城里或住处",
+          "activity": "早餐：Commons Eatery（Octagon，去 Sandfly Bay 就在住处吃）；午餐：信天翁中心的 Toroa Café；企鹅团前备点零食；晚餐：看情况，Etrusco 或回住处吃",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -4227,13 +4270,22 @@
           "dayId": "d12",
           "sortOrder": 20,
           "period": "11:20–12:05",
-          "place": "Clyde",
-          "activity": "在石头老街的咖啡馆吃午饭。",
-          "highlight": "午餐",
-          "tip": "",
+          "place": "The Merchant of Clyde",
+          "activity": "在 Clyde 石头老街上的 The Merchant of Clyde 吃午饭：老石屋里的咖啡馆、面包房和熟食店，早午餐菜单到 14:00。可以试试南岛的 Cheese Roll，卷起来烤的奶酪面包。",
+          "highlight": "石屋午餐",
+          "tip": "可以在 Olivers 官网订位，不订也行。",
           "choice": "",
           "miss": "",
           "resources": [
+            {
+              "id": "r-8c32bbe4d2",
+              "title": "The Merchant of Clyde",
+              "type": "restaurant",
+              "url": "https://www.olivers.co.nz/the-merchant-of-clyde-cafe-bakery-deli",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网"
+            },
             {
               "id": "r-8e4dd9e616",
               "title": "Clyde",
@@ -4429,8 +4481,8 @@
           "dayId": "d12",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Clyde / Blue Kanu",
-          "activity": "早餐：住处，路上补咖啡；午餐：Clyde；晚餐：Blue Kanu",
+          "place": "The Merchant of Clyde / Blue Kanu",
+          "activity": "早餐：住处，路上补咖啡；午餐：The Merchant of Clyde；晚餐：Blue Kanu",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -4727,13 +4779,23 @@
           "dayId": "d13",
           "sortOrder": 35,
           "period": "12:15–13:15",
-          "place": "Glenorchy 镇上午饭",
-          "activity": "走完回镇上吃午饭、喝杯咖啡，13:15 离开。下午要坐快艇，别吃太撑。",
-          "highlight": "",
-          "tip": "",
+          "place": "Casa Jaguar · Glenorchy",
+          "activity": "走完回镇上，在 Mull Street 的 Casa Jaguar（25 Mull Street，Glenorchy Hall 旁）吃墨西哥家常菜：手工玉米饼、Taco、慢炖 Birria 牛肉，13:15 离开。下午要坐快艇，别吃太撑。",
+          "highlight": "墨西哥 Taco",
+          "tip": "11:00 开门，夏天的营业时间出发前再看一眼；没开就去 Oban Street 的 Mrs Woolly's General Store 买派、三明治和咖啡。",
           "choice": "",
           "miss": "",
-          "resources": [],
+          "resources": [
+            {
+              "id": "r-7f1139c8b6",
+              "title": "Casa Jaguar, 25 Mull Street",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Casa+Jaguar%2C+25+Mull+Street%2C+Glenorchy%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
           "id": "d13-35"
         },
         {
@@ -5010,8 +5072,8 @@
           "dayId": "d13",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "Glenorchy / Fergburger",
-          "activity": "早餐：Queenstown/住宿；午餐：Glenorchy镇上；晚餐：Fergburger（去 Moke Lake 就打包带去）",
+          "place": "Casa Jaguar / Fergburger",
+          "activity": "早餐：Queenstown/住宿；午餐：Glenorchy 的 Casa Jaguar（没开就去 Mrs Woolly's）；晚餐：Fergburger（去 Moke Lake 就打包带去）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -5448,21 +5510,31 @@
           "dayId": "d15",
           "sortOrder": 50,
           "period": "18:30",
-          "place": "Auckland市中心",
-          "activity": "酒店附近吃晚饭，之后回酒店休息，不再出门。",
+          "place": "Harbour Eats · Commercial Bay",
+          "activity": "走几分钟到 Commercial Bay 三楼的 Harbour Eats，二十来家摊位挑着吃，拉面、希腊菜、汉堡都有；吃完回酒店休息，不再出门。",
           "highlight": "休息",
-          "tip": "",
+          "tip": "今天开到 21:00 左右，各家摊位时间不一样。",
           "choice": "",
           "miss": "",
-          "resources": [],
+          "resources": [
+            {
+              "id": "r-cc5c876374",
+              "title": "Harbour Eats · Commercial Bay",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Harbour+Eats%2C+Commercial+Bay%2C+Auckland%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            }
+          ],
           "id": "d15-50"
         },
         {
           "dayId": "d15",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "车上 / 途中 / Auckland",
-          "activity": "早餐：带上车；午餐：途中司导推荐的餐厅（团费不含，自付）；晚餐：Auckland市中心",
+          "place": "车上 / 途中 / Harbour Eats",
+          "activity": "早餐：带上车；午餐：途中司导推荐的餐厅（团费不含，自付）；晚餐：Harbour Eats（Commercial Bay 三楼）",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -5531,14 +5603,24 @@
         {
           "dayId": "d16",
           "sortOrder": 10,
-          "period": "早餐后",
-          "place": "酒店",
-          "activity": "上午退房，行李寄存在前台。",
-          "highlight": "",
-          "tip": "",
+          "period": "08:30–09:30",
+          "place": "The Fed · Federal Delicatessen",
+          "activity": "吃早餐：走约 5 分钟到 Federal Street 的 The Fed，纽约老派熟食店的样子，烟熏肉三明治、派和咖啡。吃完回酒店，上午退房，行李寄存在前台。",
+          "highlight": "老派熟食店早餐",
+          "tip": "早餐 8:00–11:30，不订位。",
           "choice": "",
           "miss": "",
-          "resources": [],
+          "resources": [
+            {
+              "id": "r-dd51a2cf22",
+              "title": "The Fed · Federal Delicatessen",
+              "type": "restaurant",
+              "url": "https://thefed.co.nz/",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "官网"
+            }
+          ],
           "id": "d16-10"
         },
         {
@@ -5700,8 +5782,8 @@
           "dayId": "d16",
           "sortOrder": 90,
           "period": "饮食",
-          "place": "市区 / Amano",
-          "activity": "早餐：市区；午餐：Amano；晚餐：在市区或机场吃",
+          "place": "The Fed / Amano",
+          "activity": "早餐：The Fed；午餐：Amano；晚餐：在市区或机场吃",
           "highlight": "",
           "tip": "",
           "choice": "",
@@ -6031,22 +6113,22 @@
       "detail": "傍晚，两人，单点。到店时问能不能坐靠窗看海港大桥的位子；改期或取消打 09 378 9890。"
     },
     {
+      "id": "r-22b3a7d0f9",
+      "sortOrder": 107,
+      "kind": "book",
+      "dueDate": "",
+      "dueLabel": "提前预约",
+      "title": "订 TLV（第 5 天晚餐，Tekapo）",
+      "detail": "两人 17:00。店里不在网上订位，打电话 +64 3 680 6308 或发邮件订，想坐窗边或户外就说。"
+    },
+    {
       "id": "r-b01741c3b2",
       "sortOrder": 108,
       "kind": "book",
       "dueDate": "",
       "dueLabel": "提前预约",
-      "title": "订 Mint Folk & Co（第 5 天晚餐，Twizel）",
-      "detail": "两人傍晚。店里不在网上订位，打电话 +64 3 435 3155 订。"
-    },
-    {
-      "id": "r-7f4bbbd729",
-      "sortOrder": 110,
-      "kind": "book",
-      "dueDate": "",
-      "dueLabel": "提前预约",
-      "title": "订 Kika（第 9 天晚餐，Wānaka）",
-      "detail": "两人，订位时要付 NZ$50 保证金，之后会退回。"
+      "title": "订 Mint Folk & Co（第 6 天晚餐，Twizel）",
+      "detail": "两人傍晚。店里不在网上订位，打电话 +64 3 435 3155 订；顺便问清当天开不开、几点关。"
     },
     {
       "id": "r-ebbe73d407",
@@ -6054,8 +6136,8 @@
       "kind": "book",
       "dueDate": "",
       "dueLabel": "提前预约",
-      "title": "订但尼丁的两顿晚饭（The Esplanade 和 Etrusco）",
-      "detail": "第 10 天晚上 The Esplanade（St Clair 海边），第 11 天晚上 Etrusco（城里，问清最晚点单），都是两人。"
+      "title": "订 The Esplanade（第 10 天晚餐，但尼丁）",
+      "detail": "第 10 天晚上，两人，St Clair 海边。第 11 天晚上当天看情况，Etrusco 不订。"
     },
     {
       "id": "r-e12e7866c4",
@@ -6188,13 +6270,73 @@
       ]
     },
     {
+      "dayId": "d1",
+      "meal": "dinner",
+      "place": "Caysorn Thai",
+      "time": "傍晚",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Haymarket 的泰南菜，Prince Centre 一楼；口味偏辣，晚上前进门。",
+      "resources": [
+        {
+          "id": "r-a3826eed92",
+          "title": "Caysorn Thai",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Caysorn+Thai%2C+8+Quay+Street%2C+Haymarket+NSW%2C+Australia",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
+    },
+    {
+      "dayId": "d2",
+      "meal": "lunch",
+      "place": "The Bergs Bistro · Bondi Icebergs",
+      "time": "12:30–14:00",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Icebergs 楼里的平价餐厅，看海水泳池；要出示带照片的证件，护照带上。想稳一点可以在官网订。",
+      "resources": [
+        {
+          "id": "r-ca9611a720",
+          "title": "The Bergs Bistro · Bondi Icebergs",
+          "type": "restaurant",
+          "url": "https://icebergs.com.au/bistro/",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "官网 · 可订"
+        }
+      ]
+    },
+    {
+      "dayId": "d2",
+      "meal": "dinner",
+      "place": "City Oltra",
+      "time": "晚上",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Central 车站下面的披萨，可以按片买；开到深夜。",
+      "resources": [
+        {
+          "id": "r-fd2da34e4a",
+          "title": "City Oltra",
+          "type": "restaurant",
+          "url": "https://oltra.pizza/location/",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "官网"
+        }
+      ]
+    },
+    {
       "dayId": "d4",
       "meal": "dinner",
       "place": "Riverside Market",
       "time": "傍晚",
       "status": "不用订",
       "bookingRef": "",
-      "note": "各家店关门时间不一样。",
+      "note": "各家店关门时间不一样，市场开到深夜；找找 Dosa Kitchen，没开就换别家。",
       "resources": [
         {
           "id": "r-9af78db953",
@@ -6230,11 +6372,31 @@
     {
       "dayId": "d5",
       "meal": "dinner",
+      "place": "TLV Restaurant & Bar",
+      "time": "17:00",
+      "status": "要提前订",
+      "bookingRef": "",
+      "note": "Tekapo 湖边，羊肉、牛排、海鲜；只能打电话 +64 3 680 6308 或发邮件订。吃完经 Pukaki 去 Twizel。",
+      "resources": [
+        {
+          "id": "r-26baa1aa3c",
+          "title": "TLV Restaurant & Bar, 7 Motuariki Lane",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=TLV+Restaurant+%26+Bar%2C+7+Motuariki+Lane%2C+Lake+Tekapo%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps ·"
+        }
+      ]
+    },
+    {
+      "dayId": "d6",
+      "meal": "dinner",
       "place": "Mint Folk & Co",
       "time": "傍晚",
       "status": "要提前订",
       "bookingRef": "",
-      "note": "Twizel 镇中心，Four Square 对面。晚上是分享着吃的菜，配精酿和鸡尾酒。有几天不开晚饭，先看营业时间；店里说常常客满，打电话订。",
+      "note": "Twizel 镇中心，Four Square 对面。晚上是分享着吃的菜，配精酿和鸡尾酒。打电话订时问清当天开不开；店里说常常客满。",
       "resources": [
         {
           "id": "r-e88e5dd2c7",
@@ -6308,29 +6470,20 @@
     {
       "dayId": "d9",
       "meal": "dinner",
-      "place": "Kika",
+      "place": "住处 · 和朋友做饭",
       "time": "傍晚",
-      "status": "要提前订",
+      "status": "不用订",
       "bookingRef": "",
-      "note": "订位时要付 NZ$50 保证金，之后会退回；桌子保留 15 分钟。",
+      "note": "前一天在 Wānaka 超市买好羊排、牛排和沙拉，和朋友在住处做。",
       "resources": [
         {
-          "id": "r-d6da36c36a",
-          "title": "Kika",
-          "type": "restaurant",
-          "url": "https://kika.nz/",
-          "imageUrl": "",
-          "imageAlt": "",
-          "sourceNote": ""
-        },
-        {
-          "id": "r-85b9ad0d90",
-          "title": "去Kika晚餐",
+          "id": "r-cb9caad0a5",
+          "title": "Wānaka 镇外的住处",
           "type": "map",
-          "url": "https://www.google.com/maps/dir/?api=1&origin=Wanaka%2C+New+Zealand&destination=Kika%2C+2+Dunmore+Street%2C+Wanaka%2C+New+Zealand&travelmode=driving",
+          "url": "https://www.google.com/maps/search/?api=1&query=Wanaka%2C+New+Zealand",
           "imageUrl": "",
           "imageAlt": "",
-          "sourceNote": "导航06"
+          "sourceNote": "Google Maps"
         }
       ]
     },
@@ -6386,11 +6539,11 @@
     {
       "dayId": "d11",
       "meal": "dinner",
-      "place": "Etrusco at the Savoy",
+      "place": "Etrusco 或回住处吃",
       "time": "19:30",
-      "status": "要提前订",
+      "status": "不用订",
       "bookingRef": "",
-      "note": "每天 17:30 起；企鹅团 18:30 结束，19:20 前后回城，订位时问清最晚点单。",
+      "note": "企鹅团 18:30 结束，19:20 前后回城再看：想坐下来吃就去 Etrusco（17:30 起营业，不订）；累了就回住处吃前一天买好的东西。",
       "resources": [
         {
           "id": "r-690bb32468",
@@ -6414,6 +6567,26 @@
     },
     {
       "dayId": "d12",
+      "meal": "lunch",
+      "place": "The Merchant of Clyde",
+      "time": "11:20–12:05",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Clyde 老石屋里的咖啡馆和面包房，早午餐到 14:00；可以在 Olivers 官网订。",
+      "resources": [
+        {
+          "id": "r-8c32bbe4d2",
+          "title": "The Merchant of Clyde",
+          "type": "restaurant",
+          "url": "https://www.olivers.co.nz/the-merchant-of-clyde-cafe-bakery-deli",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "官网"
+        }
+      ]
+    },
+    {
+      "dayId": "d12",
       "meal": "dinner",
       "place": "Blue Kanu",
       "time": "晚上",
@@ -6429,6 +6602,26 @@
           "imageUrl": "",
           "imageAlt": "",
           "sourceNote": ""
+        }
+      ]
+    },
+    {
+      "dayId": "d13",
+      "meal": "lunch",
+      "place": "Casa Jaguar",
+      "time": "12:15–13:15",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Glenorchy Mull Street 上的墨西哥家常菜；夏天的营业时间出发前再看一眼，没开就去 Mrs Woolly's General Store。",
+      "resources": [
+        {
+          "id": "r-7f1139c8b6",
+          "title": "Casa Jaguar, 25 Mull Street",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Casa+Jaguar%2C+25+Mull+Street%2C+Glenorchy%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
         }
       ]
     },

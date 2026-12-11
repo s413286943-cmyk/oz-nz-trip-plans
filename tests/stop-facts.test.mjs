@@ -19,7 +19,7 @@ describe("what is worth knowing at a step", () => {
 
   it("tells places the route names twice apart", () => {
     const haymarket = blocks.filter((block) => block.place === "Haymarket");
-    assert.deepEqual(haymarket.map((block) => factsFor(block).length > 0), [false, true]);
+    assert.deepEqual(haymarket.map((block) => factsFor(block).length > 0), [true]);
     const twice = blocks.filter((block) => block.place === "Bondi Beach");
     assert.equal(twice.length, 2);
     assert.notDeepEqual(factsFor(twice[0]), factsFor(twice[1]));

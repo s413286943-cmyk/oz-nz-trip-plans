@@ -221,7 +221,7 @@ describe("bookings, getting ready and the text export", () => {
   it("lists every meal the reference route booked ahead", () => {
     const data = composePlan(library, sources, settings(presetStops(library, "nz")));
     const titles = ownTimeline(library, data).map((item) => item.title).join("|");
-    for (const place of ["Kika", "但尼丁", "Blue Kanu", "Amano", "Gidley"]) assert.match(titles, new RegExp(place));
+    for (const place of ["但尼丁", "Blue Kanu", "Amano", "Gidley"]) assert.match(titles, new RegExp(place));
   });
 
   it("skips car items when the visitor never drives", () => {

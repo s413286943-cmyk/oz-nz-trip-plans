@@ -22,7 +22,6 @@
     },
     {
       "place": "Haymarket",
-      "activity": "附近早点吃晚饭。",
       "facts": [
         {
           "kind": "名字",
@@ -118,7 +117,7 @@
     },
     {
       "place": "Bondi Beach",
-      "activity": "在Bondi吃午饭，Icebergs一带或Campbell Parade。",
+      "activity": "走到 Bondi 南头的 Icebergs 大楼，在 The Bergs Bistro 吃午饭：和楼里的高档 Dining Room 不是一家，价钱亲民得多，窗外就是海水泳池和 Bondi 海滩，招牌是炸鱼。",
       "facts": [
         {
           "kind": "名字",
@@ -189,7 +188,7 @@
       ]
     },
     {
-      "place": "Circular Quay / The Rocks",
+      "place": "Circular Quay / The Rocks → Central",
       "facts": [
         {
           "kind": "人物",
@@ -525,7 +524,7 @@
     },
     {
       "place": "Twizel",
-      "activity": "抵Twizel，办理入住，放下行李。",
+      "activity": "经 Pukaki 南岸开到 Twizel，晚上办理入住，放下行李。",
       "facts": [
         {
           "kind": "历史",
@@ -671,7 +670,7 @@
     },
     {
       "place": "Twizel",
-      "activity": "回Twizel吃晚餐，晚上早点休息。",
+      "activity": "回Twizel歇一会儿，冲个澡。",
       "facts": [
         {
           "kind": "文化",
@@ -1128,21 +1127,6 @@
       ]
     },
     {
-      "place": "Kika",
-      "facts": [
-        {
-          "kind": "人物",
-          "title": "从六道菜到小盘分享",
-          "text": "主厨 James Stapley 16 岁在伦敦 Park Lane Hilton 当学徒，后来在 Whare Kea 度假庄园掌勺约八年，每晚一套六道菜；到了自己的 Kika，改成大家分着吃的小盘。"
-        },
-        {
-          "kind": "吃喝",
-          "title": "跟着时令变的菜单",
-          "text": "Kika 2016 年开张，菜单跟着当季食材走，口味借自海外，带着意大利和亚洲的影子。生牛肉塔塔配味噌蛋黄酱、酱油冻和酥脆红葱，常被美食评论点名。"
-        }
-      ]
-    },
-    {
       "place": "Roys Bay · That Wānaka Tree",
       "facts": [
         {
@@ -1555,7 +1539,7 @@
       ]
     },
     {
-      "place": "Etrusco at the Savoy",
+      "place": "城里或住处",
       "facts": [
         {
           "kind": "历史",
@@ -1615,7 +1599,7 @@
       ]
     },
     {
-      "place": "Clyde",
+      "place": "The Merchant of Clyde",
       "facts": [
         {
           "kind": "历史",
