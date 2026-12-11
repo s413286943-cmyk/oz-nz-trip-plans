@@ -1,5 +1,5 @@
 {
-  "version": "9768d9e55a29",
+  "version": "45b808e488f6",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -6271,6 +6271,26 @@
     },
     {
       "dayId": "d1",
+      "meal": "breakfast",
+      "place": "A.P House",
+      "time": "上午",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Surry Hills 屋顶面包房，7:30 开门；可颂、咸派、Focaccia 配 Flat White。",
+      "resources": [
+        {
+          "id": "r-084bf871e8",
+          "title": "A.P House, 80 Commonwealth Street",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=A.P+House%2C+80+Commonwealth+Street%2C+Surry+Hills+NSW%2C+Australia",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
+    },
+    {
+      "dayId": "d1",
       "meal": "dinner",
       "place": "Caysorn Thai",
       "time": "傍晚",
@@ -6439,6 +6459,26 @@
       ]
     },
     {
+      "dayId": "d8",
+      "meal": "dinner",
+      "place": "Kai Kikokiko 餐车",
+      "time": "17:30",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "慢烤牛肉、羊腿、猪肉配薯条和沙拉；先在地图里看营业时间，不开就去 Big Fig。",
+      "resources": []
+    },
+    {
+      "dayId": "d9",
+      "meal": "breakfast",
+      "place": "Pembroke Pâtisserie",
+      "time": "上午",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Albert Town 的法式面包房，开车约 5 分钟；可颂、挞和咖啡。",
+      "resources": []
+    },
+    {
       "dayId": "d9",
       "meal": "lunch",
       "place": "Hook · 自己钓三文鱼（可选）",
@@ -6489,6 +6529,16 @@
     },
     {
       "dayId": "d10",
+      "meal": "lunch",
+      "place": "Frida Taco · Ranfurly",
+      "time": "12:10–12:55",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "走高原时在 Ranfurly 吃；原来的 Maniototo Café，墨西哥卷饼、包子、披萨和咖啡。",
+      "resources": []
+    },
+    {
+      "dayId": "d10",
       "meal": "dinner",
       "place": "The Esplanade",
       "time": "晚上",
@@ -6515,6 +6565,16 @@
           "sourceNote": "Google Maps"
         }
       ]
+    },
+    {
+      "dayId": "d11",
+      "meal": "breakfast",
+      "place": "Commons Eatery",
+      "time": "09:00",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Octagon 边上的咖啡馆，上午选城里走走时来；去 Sandfly Bay 就在住处吃。",
+      "resources": []
     },
     {
       "dayId": "d11",
@@ -6680,6 +6740,46 @@
           "imageUrl": "",
           "imageAlt": "",
           "sourceNote": "Google Maps"
+        }
+      ]
+    },
+    {
+      "dayId": "d15",
+      "meal": "dinner",
+      "place": "Harbour Eats",
+      "time": "18:30",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Commercial Bay 三楼的美食广场，二十来家摊位，离酒店走几分钟。",
+      "resources": [
+        {
+          "id": "r-cc5c876374",
+          "title": "Harbour Eats · Commercial Bay",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Harbour+Eats%2C+Commercial+Bay%2C+Auckland%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
+    },
+    {
+      "dayId": "d16",
+      "meal": "breakfast",
+      "place": "The Fed",
+      "time": "08:30",
+      "status": "不用订",
+      "bookingRef": "",
+      "note": "Federal Street 上的纽约老派熟食店，早餐 8:00–11:30，不订位。",
+      "resources": [
+        {
+          "id": "r-dd51a2cf22",
+          "title": "The Fed · Federal Delicatessen",
+          "type": "restaurant",
+          "url": "https://thefed.co.nz/",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "官网"
         }
       ]
     },
