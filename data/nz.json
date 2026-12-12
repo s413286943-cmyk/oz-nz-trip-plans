@@ -1,12 +1,12 @@
 {
-  "version": "45b808e488f6",
+  "version": "a8572a9e6331",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
     "dates": "南半球夏天 · 17 天",
     "travelers": "2位成人",
     "route": "悉尼3晚 → 基督城1晚 → Twizel3晚 → Wānaka2晚 → Dunedin2晚 → Queenstown2晚 → Auckland2晚 → 夜航回国",
-    "summary": "每天保留一个主要体验：悉尼Bondi海岸与城市漫步、湖区公路与星空、Mt Cook徒步、Wānaka的一顿晚餐、但尼丁的老城和海边动物、Glenorchy公路、Waitomo萤火虫洞和Hobbiton。",
+    "summary": "每天保留一个主要体验：悉尼Bondi海岸与城市漫步、湖区公路与星空、Mt Cook徒步、Wānaka湖边的两天、但尼丁的老城和海边动物、Glenorchy公路、Waitomo萤火虫洞和Hobbiton。",
     "statusNote": "时间都是当地时间。",
     "coverImageUrl": "/nz/cover.jpg",
     "coverImageAlt": "澳新 17 天：悉尼 + 新西兰南北岛"
@@ -546,6 +546,15 @@
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "官网"
+            },
+            {
+              "id": "r-ac162afe23",
+              "title": "City Oltra · Central 车站",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=City+Oltra%2C+Eddy+Avenue%2C+Haymarket+NSW%2C+Australia",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d2-70"
@@ -1276,7 +1285,7 @@
         "id": "r-bdad968a42",
         "dayId": "d5",
         "title": "导航02 · ACE 门店 → Twizel",
-        "duration": "10:00 在 ACE 门店（机场外，Harewood）取车，约 10:45 出发；纯驾驶约4–4.5小时，连午餐及湖边停靠留6–7小时，傍晚到Twizel。",
+        "duration": "10:00 在 ACE 门店（机场外，Harewood）取车，约 10:45 出发；纯驾驶约4–4.5小时，午饭和湖边停靠后 17:00 在 Tekapo 吃晚饭，傍晚再出发，晚上到 Twizel。",
         "sequence": "ACE 门店（Harewood） → SH1南行 / Ashburton → SH79 / Geraldine → Fairlie → SH8 / Tekapo → Pukaki南岸 → Twizel",
         "notes": "Geraldine和Fairlie各短停即可，优先保留Tekapo、Pukaki的湖边时间。Tekapo、Fairlie和Twizel公共车位有P10/P30/P60/P120等限制，免费不代表不限时；现场牌为准。",
         "legs": [
@@ -1302,7 +1311,7 @@
             "sortOrder": 30,
             "segment": "Fairlie → Tekapo / Pioneer Drive",
             "driveTime": "约35–45分钟",
-            "stopNote": "教堂外观与湖边留60–90分钟，停正规公共车位后步行。"
+            "stopNote": "教堂外观与湖边留60–90分钟，停正规公共车位后步行；17:00 到 TLV 吃晚饭。"
           },
           {
             "sortOrder": 40,
@@ -1314,7 +1323,7 @@
             "sortOrder": 50,
             "segment": "Pukaki → Twizel 的住处",
             "driveTime": "约15–20分钟",
-            "stopNote": "终点 Twizel 镇上，预计下午抵达。"
+            "stopNote": "终点Twizel 镇上；晚上到，晚到怎么拿钥匙提前问好。"
           }
         ],
         "resources": [
@@ -1412,7 +1421,7 @@
           "highlight": "峡谷河谷",
           "tip": "比 SH1 多开 30–60 分钟；观景台的路边停车带可能是碎石，ACE 说可以停，慢开；不用走 10km 的 Rakaia Gorge Walkway。",
           "choice": "路线 B · 经 Rakaia 峡谷",
-          "miss": "Ashburton 的大超市（补给改在 Geraldine）；到 Twizel 晚约半小时到一小时。",
+          "miss": "Ashburton 的大超市（补给改在 Geraldine）；Tekapo 湖边的时间少半小时到一小时（17:00 要到 TLV 吃晚饭）。",
           "resources": [
             {
               "id": "r-03a5b10f07",
@@ -1458,7 +1467,7 @@
           "highlight": "山顶看湖",
           "tip": "每辆车 NZ$14 道路费，门口付；上山路和咖啡馆都到 16:00，15:45 最后点单，以当天为准。到 Tekapo 已过 15:20 就跳过；走路线 B 多半赶不上。",
           "choice": "可加 · Mount John",
-          "miss": "Tekapo 湖边慢走的时间，到 Twizel 晚约 1 小时。",
+          "miss": "Tekapo 湖边慢走的时间少约 1 小时（17:00 要到 TLV 吃晚饭）。",
           "resources": [
             {
               "id": "r-a0f8b58846",
@@ -1555,11 +1564,11 @@
           "sortOrder": 60,
           "period": "傍晚",
           "place": "Lake Ruataniwha",
-          "activity": "晚饭后开 5–10 分钟到湖边散步，看 Ben Ohau 山脉后面的日落。",
+          "activity": "入住后还有精神，就开 5–10 分钟到湖边散步，看 Ben Ohau 山脉后面的日落。",
           "highlight": "湖边日落",
-          "tip": "累了就跳过，第 7 天上午还会来。",
-          "choice": "",
-          "miss": "",
+          "tip": "第 7 天上午还会来。",
+          "choice": "可加 · Ruataniwha 日落",
+          "miss": "早点休息的时间：昨天起得很早，今天又开了一天车，明早 07:15 还要出发。",
           "resources": [
             {
               "id": "r-6970e9f89a",
@@ -2593,7 +2602,7 @@
       "coverImageUrl": "/nz/d09.jpg",
       "coverImageAlt": "D09 Wānaka慢慢过一天",
       "cityImageUrl": "/nz/city-wanaka.jpg",
-      "transport": "市内短途自驾 · 合计30–60分钟",
+      "transport": "市内短途自驾 · 合计30–60分钟（去 Blue Pools 另加往返约 2 小时）",
       "leaveBy": "09:00出门（去 Blue Pools 08:00）；傍晚住处开饭",
       "notes": [
         {
@@ -2640,7 +2649,7 @@
         "id": "r-84221c4100",
         "dayId": "d9",
         "title": "导航06 · Wānaka市内",
-        "duration": "上午09:00左右出发；全天按短距离开车衔接，合计约30–60分钟，视所选步道而定。",
+        "duration": "上午09:00左右出发；全天按短距离开车衔接，合计约30–60分钟，视所选步道而定。去 Blue Pools 08:00 出发，往返另加约 2 小时。",
         "sequence": "镇外住处 → Mount Iron停车场 → Wānaka湖滨 → 住宿做饭 → Roys Bay → 住宿",
         "notes": "轻松版：上午改Waterfall Creek方向湖畔散步，其余保持。晚上在住处吃，饭后开车去湖边看日落，开车的人不喝。",
         "legs": [
@@ -2857,7 +2866,7 @@
           "place": "Hook · 自己钓三文鱼",
           "activity": "开约 10 分钟到 Albert Town 的 Hook（49 Monteith Road），租竿在池子里自己钓帝王鲑，钓上来的鱼店里做成刺身、烟熏或热菜，当午饭吃，留约 1 小时钓鱼。",
           "highlight": "钓了就吃",
-          "tip": "11:00 开门，出发前看一眼开放日，最后租竿 16:30；按鱼的重量收费，以现场为准。晚上傍晚还要回住处做饭，别吃太饱。上午选了 C 的话，回程正好经过 Albert Town，可以直接过来。",
+          "tip": "11:00 开门，出发前看一眼开放日，最后租竿 16:30；按鱼的重量收费，以现场为准。晚上傍晚还要回住处做饭，别吃太饱。上午选了 C 的话，12:30 回程正好经过 Albert Town，直接过来，吃到 14:00 前后。",
           "choice": "可加 · Hook 钓三文鱼",
           "miss": "湖边的午饭；和第 7 天的三文鱼农场有点像。",
           "resources": [
@@ -3292,6 +3301,15 @@
           "miss": "",
           "resources": [
             {
+              "id": "r-a5a808137b",
+              "title": "Frida Taco · Ranfurly",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Frida+Taco%2C+1+Pery+Street%2C+Ranfurly%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
               "id": "r-29ff998d13",
               "title": "Ranfurly",
               "type": "map",
@@ -3321,7 +3339,7 @@
           "highlight": "海滩上的圆石",
           "tip": "低潮时看得最全，看潮汐表。",
           "choice": "可加 · Moeraki 圆石",
-          "miss": "老城慢走的时间；到但尼丁晚约 1 小时 20 分。",
+          "miss": "老城慢走的时间；约 16:20 才到但尼丁，Toitū 17:00 关门，多半赶不上。",
           "resources": [
             {
               "id": "r-00f5d5e4a1",
@@ -4033,7 +4051,7 @@
           "sortOrder": 45,
           "period": "18:30–19:20",
           "place": "Portobello Road → 城里",
-          "activity": "沿港湾的 Portobello Road 慢慢开回城，约 45 分钟，直接停到餐厅附近。",
+          "activity": "沿港湾的 Portobello Road 慢慢开回城，约 45 分钟。想去 Etrusco 就停到 Moray Place 附近；累了就直接开回住处。",
           "highlight": "港湾公路",
           "tip": "",
           "choice": "",
@@ -4044,6 +4062,15 @@
               "title": "Etrusco at the Savoy",
               "type": "map",
               "url": "https://www.google.com/maps/search/?api=1&query=Etrusco+at+the+Savoy%2C+Moray+Place%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-e81c74ebdb",
+              "title": "但尼丁的住处",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "Google Maps"
@@ -4076,6 +4103,15 @@
               "title": "Etrusco at the Savoy",
               "type": "map",
               "url": "https://www.google.com/maps/search/?api=1&query=Etrusco+at+the+Savoy%2C+Moray+Place%2C+Dunedin%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
+            },
+            {
+              "id": "r-e81c74ebdb",
+              "title": "但尼丁的住处",
+              "type": "map",
+              "url": "https://www.google.com/maps/search/?api=1&query=Dunedin%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "Google Maps"
@@ -4328,7 +4364,7 @@
           "place": "Frankton",
           "activity": "经 Kawarau 峡谷到 Frankton，买点补给、歇一会儿；朋友已在公寓的话，先去放行李。",
           "highlight": "到皇后镇",
-          "tip": "",
+          "tip": "14:45 以后才到 Frankton，就先不入住，直接开进城停车；缆车和晚饭后再回来入住，贵重的东西随身带。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -4374,7 +4410,7 @@
           "place": "住处 → Boundary Street 停车场",
           "activity": "开车进城，停 Boundary Street 停车场，再走约 8 分钟到 Brecon Street 缆车站。",
           "highlight": "",
-          "tip": "",
+          "tip": "下午进城这段可能堵，收拾好了就早点走。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -4528,7 +4564,7 @@
         },
         {
           "label": "赶时间",
-          "text": "从早上到傍晚不回住处。14:50 一定从 Bob’s Cove 上车；上午晚了就缩短 Lagoon，再晚就不停 Bob’s Cove，直接去 Shotover Jet。"
+          "text": "从早上到傍晚不回住处。14:30 一定从 Bob’s Cove 上车；上午晚了就缩短 Lagoon，再晚就不停 Bob’s Cove，直接去 Shotover Jet。"
         },
         {
           "label": "过桥",
@@ -4574,7 +4610,7 @@
         "id": "r-2f15299adf",
         "dayId": "d13",
         "title": "导航09 · Glenorchy 和 Shotover Jet",
-        "duration": "08:30左右出发；到 Glenorchy 约60–75分钟；13:15 离开，经 Bob's Cove，15:30 前到 Shotover Jet；约 16:40 开回镇上。开车合计约2.5–3小时，饭后可加 Moke Lake（问过 ACE，可以开），多约1小时。",
+        "duration": "08:30左右出发；到 Glenorchy 约60–75分钟；13:00 离开，经 Bob's Cove（14:30 上车），15:30 前到 Shotover Jet；约 16:40 开回镇上。开车合计约2.5–3小时，饭后可加 Moke Lake（问过 ACE，可以开），多约1小时。",
         "sequence": "住处 → 市区 → Queenstown–Glenorchy Road → Bennetts Bluff Viewpoint → Glenorchy Mull Street 停车位 → 码头 → Lagoon步道 → Bob's Cove → 市区 / Gorge Road → Edith Cavell 桥 → Shotover Jet（3 Arthurs Point Road） → Boundary Street 停车场 → 傍晚 Moke Lake Road → Moke Lake → 住处",
         "notes": "Bennetts Bluff是途中观景站；Glenorchy 停 Mull Street 北端的铺装车位，走约 300 米到码头；码头停车区的进出路可能是碎石，ACE 说也可以开进去，Mull Street 停满了再去。不往Paradise方向开（租车合同禁止）。Shotover Jet 过单车道桥后左转进。Moke Lake Road后段是碎石路，问过 ACE，可以开，慢开。",
         "legs": [
@@ -4600,7 +4636,7 @@
             "sortOrder": 40,
             "segment": "Glenorchy → Bob's Cove",
             "driveTime": "约35–40分钟",
-            "stopNote": "13:15 出发，沿湖边公路回来；Bob's Cove 留 45–50 分钟，14:50 上车。"
+            "stopNote": "13:00 出发，沿湖边公路回来；Bob's Cove 留 45–50 分钟，14:30 上车。"
           },
           {
             "sortOrder": 45,
@@ -4778,9 +4814,9 @@
         {
           "dayId": "d13",
           "sortOrder": 35,
-          "period": "12:15–13:15",
+          "period": "12:15–13:00",
           "place": "Casa Jaguar · Glenorchy",
-          "activity": "走完回镇上，在 Mull Street 的 Casa Jaguar（25 Mull Street，Glenorchy Hall 旁）吃墨西哥家常菜：手工玉米饼、Taco、慢炖 Birria 牛肉，13:15 离开。下午要坐快艇，别吃太撑。",
+          "activity": "走完回镇上，在 Mull Street 的 Casa Jaguar（25 Mull Street，Glenorchy Hall 旁）吃墨西哥家常菜：手工玉米饼、Taco、慢炖 Birria 牛肉，13:00 离开。下午要坐快艇，别吃太撑。",
           "highlight": "墨西哥 Taco",
           "tip": "11:00 开门，夏天的营业时间出发前再看一眼；没开就去 Oban Street 的 Mrs Woolly's General Store 买派、三明治和咖啡。",
           "choice": "",
@@ -4801,7 +4837,7 @@
         {
           "dayId": "d13",
           "sortOrder": 40,
-          "period": "13:15–14:00",
+          "period": "13:00–13:40",
           "place": "Glenorchy → Bob's Cove",
           "activity": "沿湖边公路往皇后镇方向开，约 35–40 分钟，路上最多在一个正规观景点短停。",
           "highlight": "",
@@ -4824,11 +4860,11 @@
         {
           "dayId": "d13",
           "sortOrder": 42,
-          "period": "14:00–14:50",
+          "period": "13:40–14:30",
           "place": "Bob's Cove",
           "activity": "停路边的 Bob's Cove 停车场，林间小路走到碧绿色的湖湾，单程约 20 分钟，看完原路回车上。今天要赶 16:00 的快艇，不走 Picnic Point 环线。",
           "highlight": "碧绿湖湾",
-          "tip": "14:50 一定上车；晚了或停不下就跳过，直接去 Shotover Jet。离皇后镇约 14km；夏天停车场很满，不要停路边或倒车上路。",
+          "tip": "14:30 一定上车：快艇迟到不退款，留足一小时。晚了或停不下就跳过，直接去 Shotover Jet。离皇后镇约 14km；夏天停车场很满，不要停路边或倒车上路。",
           "choice": "",
           "miss": "",
           "resources": [
@@ -4847,7 +4883,7 @@
         {
           "dayId": "d13",
           "sortOrder": 44,
-          "period": "14:50–15:30",
+          "period": "14:30–15:30",
           "place": "Bob's Cove → Shotover Jet 基地",
           "activity": "经皇后镇市区走 Gorge Road 去 Arthurs Point，约 30 分钟；过了单车道的 Edith Cavell 桥，左手边就是 Shotover Jet 入口。15:30 前报到、穿救生衣。",
           "highlight": "",
@@ -5127,7 +5163,7 @@
         "id": "r-d6fba1dea8",
         "title": "机场方向参考路线",
         "type": "map",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=50+Grant+Road%2C+Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=50+Grant+Road%2C+Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Remarkables+Park+Town+Centre%2C+Frankton%2C+Queenstown%2C+New+Zealand",
         "imageUrl": "",
         "imageAlt": "",
         "sourceNote": "导航10"
@@ -5150,9 +5186,15 @@
         "notes": "ACE 在机场外，导航到 50 Grant Road, Frankton，不要开去航站楼停车场；午后航班，还车后坐接驳车去航站楼等托运柜台开。",
         "legs": [
           {
-            "sortOrder": 10,
-            "segment": "住处 → Frankton加油",
+            "sortOrder": 5,
+            "segment": "住处 → Remarkables Park",
             "driveTime": "约10分钟",
+            "stopNote": "先吃早午饭，车停商场停车场，行李留在车上。"
+          },
+          {
+            "sortOrder": 10,
+            "segment": "Remarkables Park → Frankton加油",
+            "driveTime": "约5分钟",
             "stopNote": "按租车油量要求加满油（离门店 15km 内），留着小票给店员看。"
           },
           {
@@ -5173,7 +5215,7 @@
             "id": "r-d6fba1dea8",
             "title": "机场方向参考路线",
             "type": "map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=50+Grant+Road%2C+Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=50+Grant+Road%2C+Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Remarkables+Park+Town+Centre%2C+Frankton%2C+Queenstown%2C+New+Zealand",
             "imageUrl": "",
             "imageAlt": "",
             "sourceNote": "导航10"
@@ -5214,7 +5256,7 @@
               "id": "r-d6fba1dea8",
               "title": "机场方向参考路线",
               "type": "map",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=50+Grant+Road%2C+Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Frankton%2C+Queenstown%2C+New+Zealand&destination=50+Grant+Road%2C+Frankton%2C+Queenstown%2C+New+Zealand&travelmode=driving&waypoints=Remarkables+Park+Town+Centre%2C+Frankton%2C+Queenstown%2C+New+Zealand",
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "导航10"
@@ -5619,6 +5661,15 @@
               "imageUrl": "",
               "imageAlt": "",
               "sourceNote": "官网"
+            },
+            {
+              "id": "r-7312312c38",
+              "title": "The Fed · Federal Street",
+              "type": "restaurant",
+              "url": "https://www.google.com/maps/search/?api=1&query=Federal+Delicatessen%2C+86+Federal+Street%2C+Auckland%2C+New+Zealand",
+              "imageUrl": "",
+              "imageAlt": "",
+              "sourceNote": "Google Maps"
             }
           ],
           "id": "d16-10"
@@ -6346,6 +6397,15 @@
           "imageUrl": "",
           "imageAlt": "",
           "sourceNote": "官网"
+        },
+        {
+          "id": "r-ac162afe23",
+          "title": "City Oltra · Central 车站",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=City+Oltra%2C+Eddy+Avenue%2C+Haymarket+NSW%2C+Australia",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
         }
       ]
     },
@@ -6466,7 +6526,26 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "慢烤牛肉、羊腿、猪肉配薯条和沙拉；先在地图里看营业时间，不开就去 Big Fig。",
-      "resources": []
+      "resources": [
+        {
+          "id": "r-0c1213d595",
+          "title": "Kai Kikokiko, 51 Brownston Street",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Kai+Kikokiko%2C+51+Brownston+Street%2C+Wanaka%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "不用订"
+        },
+        {
+          "id": "r-311be0b57d",
+          "title": "Big Fig, 105 Ardmore Street",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Big+Fig%2C+105+Ardmore+Street%2C+Wanaka%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "不用订"
+        }
+      ]
     },
     {
       "dayId": "d9",
@@ -6476,7 +6555,17 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Albert Town 的法式面包房，开车约 5 分钟；可颂、挞和咖啡。",
-      "resources": []
+      "resources": [
+        {
+          "id": "r-b04597b6da",
+          "title": "Pembroke Pâtisserie · Albert Town",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Pembroke+Patisserie%2C+20+Alison+Avenue%2C+Albert+Town%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
     },
     {
       "dayId": "d9",
@@ -6535,7 +6624,17 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "走高原时在 Ranfurly 吃；原来的 Maniototo Café，墨西哥卷饼、包子、披萨和咖啡。",
-      "resources": []
+      "resources": [
+        {
+          "id": "r-a5a808137b",
+          "title": "Frida Taco · Ranfurly",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Frida+Taco%2C+1+Pery+Street%2C+Ranfurly%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
     },
     {
       "dayId": "d10",
@@ -6574,7 +6673,17 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Octagon 边上的咖啡馆，上午选城里走走时来；去 Sandfly Bay 就在住处吃。",
-      "resources": []
+      "resources": [
+        {
+          "id": "r-4dc01bfcb5",
+          "title": "Commons Eatery · Octagon",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Commons+Eatery%2C+29+The+Octagon%2C+Dunedin%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
+        }
+      ]
     },
     {
       "dayId": "d11",
@@ -6669,7 +6778,7 @@
       "dayId": "d13",
       "meal": "lunch",
       "place": "Casa Jaguar",
-      "time": "12:15–13:15",
+      "time": "12:15–13:00",
       "status": "不用订",
       "bookingRef": "",
       "note": "Glenorchy Mull Street 上的墨西哥家常菜；夏天的营业时间出发前再看一眼，没开就去 Mrs Woolly's General Store。",
@@ -6780,6 +6889,15 @@
           "imageUrl": "",
           "imageAlt": "",
           "sourceNote": "官网"
+        },
+        {
+          "id": "r-7312312c38",
+          "title": "The Fed · Federal Street",
+          "type": "restaurant",
+          "url": "https://www.google.com/maps/search/?api=1&query=Federal+Delicatessen%2C+86+Federal+Street%2C+Auckland%2C+New+Zealand",
+          "imageUrl": "",
+          "imageAlt": "",
+          "sourceNote": "Google Maps"
         }
       ]
     },
