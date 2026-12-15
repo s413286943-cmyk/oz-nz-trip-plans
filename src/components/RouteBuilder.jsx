@@ -7,11 +7,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { composePlan, hop, nextFrom, placeName, placeOf, planSize, presetStops, reviewRoute } from "@/lib/compose";
 import { localToday } from "@/lib/dates";
 import { loadCopy, readCopy, saveCopy, storageKey } from "@/lib/edits";
-import { DRAFT_KEY, carryOver, draftStore, needsConfirm, readDraftFile, snapshot, startRoute } from "@/lib/routeDraft";
+import { DRAFT_KEY, EMPTY_ROUTE, carryOver, draftStore, needsConfirm, readDraftFile, sameRoute, snapshot, startRoute } from "@/lib/routeDraft";
+import { isRouteHash, readRouteHash } from "@/lib/routeLink";
 import { planGeometry, sheetsFor, SHEETS } from "@/lib/routeMap";
 import { AU_ZONES, routeMapStops } from "@/lib/tripDays";
 
 import { SheetTabs } from "./PlanOverview";
+import RouteLinkButton from "./RouteLinkButton";
 import RouteMap from "./RouteMap";
 import Stepper from "./Stepper";
 
@@ -23,7 +25,7 @@ const newKey = () => {
   return `s${Date.now().toString(36)}${counter}`;
 };
 
-const EMPTY = { stops: [], startDate: "", adults: 2, children: 0, rooms: 1, cars: 1, pace: "ours" };
+const EMPTY = EMPTY_ROUTE;
 
 // Smooth scrolling, unless the visitor asked the system for less motion.
 const scrollBehavior = () => (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
@@ -43,6 +45,8 @@ export default function RouteBuilder({ library, sources }) {
   const [offer, setOffer] = useState("");
   // Said once after another tab changed the route, or after a file was opened.
   const [notice, setNotice] = useState(null);
+  // A route that came in a link while another one is already laid out here: the visitor picks.
+  const [linked, setLinked] = useState(null);
   const confirmButton = useRef(null);
   const added = useRef(null);
   const drafts = useRef(null);
@@ -72,14 +76,64 @@ export default function RouteBuilder({ library, sources }) {
     if (preset && !start.stops.length) {
       start = { ...start, ...presetParty(asked), stops: freshKeys(presetStops(library, asked)) };
     }
-    const offered = preset && start.stops.length && !sameStops(start.stops, presetStops(library, asked)) ? asked : "";
+    let offered = preset && start.stops.length && !sameStops(start.stops, presetStops(library, asked)) ? asked : "";
+    // Opened from a link someone sent: the route after the # (it never left the browser). With nothing
+    // laid out here it becomes the route; otherwise the visitor is asked which one to keep.
+    let arrived = null;
+    let said = null;
+    if (isRouteHash(window.location.hash)) {
+      try {
+        const sent = readRouteHash(window.location.hash, EMPTY, (placeId) => placeOf(library, placeId));
+        if (!start.stops.length) {
+          start = { ...sent, basis: start.basis ?? null };
+          said = { text: "已经按链接排好路线。看一下，改好了点“按这条路线排出每一天”。", warn: false };
+        } else if (!sameRoute(start, sent)) {
+          arrived = sent;
+        }
+        offered = "";
+      } catch (error) {
+        said = { text: error.message, warn: true };
+      }
+      window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+    }
     Promise.resolve().then(() => {
       setOffer(offered);
+      setLinked(arrived);
+      if (said) setNotice(said);
       setRoute(start);
       setHasPlan(Boolean(plan?.stops));
       setToday(localToday());
       setReady(true);
     });
+  }, [library]);
+
+  // A link opened while this page is already showing: only the part after the # changes, so the page
+  // does not load again. Read it against the route on screen.
+  const shown = useRef(route);
+  useEffect(() => {
+    shown.current = route;
+  }, [route]);
+  useEffect(() => {
+    const onHash = () => {
+      if (!isRouteHash(window.location.hash)) return;
+      // The last link opened is the one on offer: an earlier one still waiting for an answer goes.
+      setLinked(null);
+      try {
+        const sent = readRouteHash(window.location.hash, EMPTY, (placeId) => placeOf(library, placeId));
+        const now = shown.current;
+        if (!now.stops.length) {
+          setRoute({ ...sent, basis: now.basis ?? null });
+          setNotice({ text: "已经按链接排好路线。看一下，改好了点“按这条路线排出每一天”。", warn: false });
+        } else if (!sameRoute(now, sent)) {
+          setLinked(sent);
+        }
+      } catch (error) {
+        setNotice({ text: error.message, warn: true });
+      }
+      window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+    };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
   }, [library]);
 
   // The form as storage holds it now, matched to the plan as storage holds it now.
@@ -149,6 +203,15 @@ export default function RouteBuilder({ library, sources }) {
     added.current = route.stops.length;
   }, [route.stops.length, ready]);
 
+  const useLinked = () => {
+    setUndo(null);
+    setOffer("");
+    setConfirming("");
+    setRoute({ ...linked, basis: route.basis ?? null });
+    setLinked(null);
+    setNotice({ text: "已经换成链接里的路线。", warn: false });
+  };
+
   const change = (patch) => {
     setNotice(null);
     setRoute((current) => ({ ...current, ...patch }));
@@ -175,6 +238,7 @@ export default function RouteBuilder({ library, sources }) {
   const loadPreset = (trip) => {
     const before = route.stops;
     setOffer("");
+    setLinked(null);
     setNotice(null);
     setRoute((current) => ({ ...current, ...presetParty(trip), stops: freshKeys(presetStops(library, trip)) }));
     setUndo(before.length ? { text: "换成了参考路线。", stops: before } : null);
@@ -235,6 +299,7 @@ export default function RouteBuilder({ library, sources }) {
     if (route.stops.length && !window.confirm("打开草稿会换掉现在排的路线、出发日和人数。确定打开吗？")) return;
     setUndo(null);
     setOffer("");
+    setLinked(null);
     setConfirming("");
     setRoute({ ...opened, basis: route.basis ?? null });
     setNotice({ text: "已经打开存的草稿。", warn: false });
@@ -259,6 +324,13 @@ export default function RouteBuilder({ library, sources }) {
           <p className={notice.warn ? "share-warn" : "share-message"} role={notice.warn ? "alert" : "status"}>
             {notice.text}
             {notice.page && <> <Link href={notice.page.href}>{notice.page.label}</Link></>}
+          </p>
+        )}
+        {linked && (
+          <p className="share-message route-offer" role="status">
+            链接里带着另一条路线（{linked.stops.length} 处，住 {linked.stops.reduce((sum, stop) => sum + stop.nights, 0)} 晚）。这里已经排着一条。
+            <button type="button" className="share-link" onClick={useLinked}>换成链接里的</button>
+            <button type="button" className="share-link" onClick={() => setLinked(null)}>留着现在的</button>
           </p>
         )}
         {offer && (
@@ -343,6 +415,7 @@ export default function RouteBuilder({ library, sources }) {
             <p><b>{size.days}</b> 天 · {size.stops} 处 · 住 {size.nights} 晚</p>
             {notes.filter((note) => note.at === null).map((note) => <p key={note.text} className={`route-note is-${note.level}`}>{note.text}</p>)}
             {notes.length > 0 && <p className="share-fine">提醒只是建议，不改也能生成。</p>}
+            <RouteLinkButton route={route} />
           </div>
 
           <div className="plan-nav">

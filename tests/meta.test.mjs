@@ -7,7 +7,7 @@ import { CARDS, pageMeta } from "../src/lib/meta.js";
 const root = new URL("..", import.meta.url).pathname;
 
 test("every page has its own description and a preview card from its route", () => {
-  const pages = ["nz", "nz/costs", "nz/dining", "nz/prep", "au2026", "au2026/guide", "au2026/days", "gor", "gor/guide", "gor/days", "plan", "method", "mine", "mine/budget", "mine/prep"];
+  const pages = ["nz", "nz/costs", "nz/dining", "nz/prep", "au2026", "au2026/guide", "au2026/days", "gor", "gor/guide", "gor/days", "plan", "method", "mine", "mine/budget", "mine/prep", "mine/pdf"];
   const descriptions = pages.map((page) => {
     const source = readFileSync(`${root}src/app/${page}/page.jsx`, "utf8");
     const match = source.match(/pageMeta\(\{[^)]*description: "([^"]+)"/);

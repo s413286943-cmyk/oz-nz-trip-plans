@@ -57,7 +57,7 @@ export function money(amount, currency) {
 
 export function shortTransport(day) {
   if (day.drive) {
-    const hours = day.transport.match(/约?([\d.–]+)小时/);
+    const hours = String(day.transport || "").match(/约?([\d.–]+)小时/);
     return hours ? `开车 ${hours[1]} 小时` : "当天开车";
   }
   return String(day.transport || "").split(" · ")[0];

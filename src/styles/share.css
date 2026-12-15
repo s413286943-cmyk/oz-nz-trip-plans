@@ -2453,3 +2453,706 @@ body:has(.share-light) {
     min-height: 0;
   }
 }
+
+/* ---------- 花销和预算的环形图：每种货币一张，旁边是类别、金额和占比 ---------- */
+.nz {
+  --pie-lodging: #338ced;
+  --pie-flight: #e76624;
+  --pie-car: #00a888;
+  --pie-transport: #d28e05;
+  --pie-activity: #e24d8b;
+  --pie-dining: #0aac23;
+  --pie-groceries: #9887ef;
+  --pie-shopping: #eb6263;
+  --pie-other: #6f858c;
+}
+
+/* The light pages: the same hues stepped for a pale card. */
+.nz.share-light {
+  --pie-lodging: #257de0;
+  --pie-flight: #f47230;
+  --pie-car: #00b894;
+  --pie-transport: #f2a600;
+  --pie-activity: #ee7fac;
+  --pie-dining: #008a17;
+  --pie-groceries: #6a4ce2;
+  --pie-shopping: #ec4647;
+  --pie-other: #9aa8ad;
+}
+
+.share-pies {
+  display: grid;
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.share-pie {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: var(--nz-radius);
+  background: var(--nz-surface);
+}
+
+.share-pie-chart {
+  position: relative;
+  width: 132px;
+  height: 132px;
+}
+
+.share-pie-chart svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.share-pie-chart path {
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.share-pie-chart path.is-dim,
+.share-pie-legend li.is-dim {
+  opacity: 0.35;
+}
+
+.share-pie-center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.share-pie-center span {
+  max-width: 76px;
+  color: var(--nz-soft);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.share-pie-legend {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  list-style: none;
+}
+
+.share-pie-legend li {
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 14px;
+  transition: opacity 0.15s ease;
+}
+
+.share-pie-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  align-self: center;
+}
+
+.share-pie-legend b {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.share-pie-amount {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.share-pie-amount small {
+  display: inline-block;
+  min-width: 3.2em;
+  margin-left: 8px;
+  color: var(--nz-soft);
+  font-size: 12px;
+}
+
+.share-pie.is-plain .share-pie-amount small {
+  min-width: 0;
+  margin-left: 0;
+  font-size: 13px;
+}
+
+/* In the 2026 look-back the chart sits in a narrow column above its table. */
+.share-retro .share-pie {
+  margin-bottom: 10px;
+  padding: 0;
+  background: none;
+}
+
+@media (max-width: 420px) {
+  .share-pie {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .share-pie figcaption {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .share-pie-chart path,
+  .share-pie-legend li {
+    transition: none;
+  }
+}
+
+@media print {
+  .share-pie {
+    break-inside: avoid;
+  }
+}
+
+/* ---------- “复制路线链接”：发给同行的人的一条链接 ---------- */
+.route-link {
+  margin-top: 10px;
+}
+
+.route-link-made {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--nz-line);
+  border-radius: 12px;
+  background: var(--nz-surface);
+  color: var(--nz-soft);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.route-link-made p {
+  margin: 0;
+}
+
+.route-link-made input {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--nz-line);
+  border-radius: 8px;
+  background: var(--nz-bg);
+  color: var(--nz-text);
+  font: inherit;
+  font-size: 16px;
+}
+
+.route-offer .share-link {
+  margin-left: 10px;
+}
+
+@media print {
+  .route-link,
+  .route-link-made {
+    display: none;
+  }
+}
+
+/* ---------- 应急电话：按国家列出的公开号码，点一下就拨 ---------- */
+.share-sos {
+  width: min(640px, calc(100% - 32px));
+  margin: 28px auto 0;
+  padding: 16px;
+  border: 1px solid var(--nz-line);
+  border-radius: var(--nz-radius);
+  background: var(--nz-surface);
+}
+
+.share-sos h2 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.share-sos > .share-fine {
+  margin: 6px 0 0;
+}
+
+.share-sos-groups {
+  display: grid;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.share-sos-group h3 {
+  margin: 0 0 6px;
+  color: var(--nz-soft);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.share-sos-group ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.share-sos-group li {
+  display: grid;
+  grid-template-columns: minmax(104px, auto) minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+
+.share-sos-group a {
+  min-height: 32px;
+  color: var(--nz-mint);
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.share-sos-group span {
+  display: grid;
+  gap: 2px;
+  font-size: 14px;
+}
+
+.share-sos-group b {
+  font-weight: 600;
+}
+
+.share-sos-group small {
+  color: var(--nz-soft);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media print {
+  .share-sos {
+    break-inside: avoid;
+  }
+}
+
+/* ---------- 存成 PDF：整份方案排在一张“纸”上，屏幕上看到的就是存下来的样子 ---------- */
+.plan-doc-bar {
+  width: min(640px, calc(100% - 32px));
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+.plan-doc-bar h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.plan-doc-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 14px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--nz-line);
+  border-radius: 12px;
+}
+
+.plan-doc-parts legend {
+  padding: 0 6px;
+  color: var(--nz-soft);
+  font-size: 12px;
+}
+
+.plan-doc-parts label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  font-size: 14px;
+}
+
+/* A link among the tool buttons (to the PDF page and back): the same size, marked as the way on. */
+.share-tool-buttons .share-tool-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid var(--nz-mint);
+  border-radius: 999px;
+  color: var(--nz-mint);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.plan-doc-actions button,
+.plan-doc-actions .share-tool-link {
+  min-height: 44px;
+  padding: 8px 20px;
+  font-size: 15px;
+}
+
+.plan-doc-how {
+  display: grid;
+  gap: 4px;
+  margin: 14px 0 10px;
+  padding-left: 18px;
+  color: var(--nz-soft);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.plan-doc-how b {
+  color: var(--nz-text);
+}
+
+.plan-doc-empty {
+  width: min(640px, calc(100% - 32px));
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+/* The sheet: always light, whatever the page around it looks like. */
+.plan-doc {
+  --nz-text: #16211f;
+  --nz-soft: #46534f;
+  --nz-faint: #5d6a66;
+  --nz-surface: #fff;
+  --nz-surface-2: #f3f5f2;
+  --nz-line: #cfd6d1;
+  --nz-mint: #0b665e;
+  --pie-lodging: #257de0;
+  --pie-flight: #f47230;
+  --pie-car: #00b894;
+  --pie-transport: #f2a600;
+  --pie-activity: #ee7fac;
+  --pie-dining: #008a17;
+  --pie-groceries: #6a4ce2;
+  --pie-shopping: #ec4647;
+  --pie-other: #9aa8ad;
+  width: min(760px, calc(100% - 24px));
+  margin: 20px auto 0;
+  padding: 28px 24px;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--nz-text);
+  color-scheme: light;
+  font-size: 13px;
+  line-height: 1.65;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.plan-doc p {
+  margin: 6px 0;
+}
+
+.plan-doc a {
+  color: var(--nz-mint);
+}
+
+.plan-doc-cover {
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--nz-text);
+}
+
+.plan-doc-kicker {
+  margin: 0;
+  color: var(--nz-soft);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.plan-doc-cover h2 {
+  margin: 4px 0 6px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.plan-doc-meta {
+  font-weight: 700;
+}
+
+.plan-doc-route {
+  color: var(--nz-soft);
+}
+
+.plan-doc-section {
+  margin-top: 22px;
+}
+
+.plan-doc-section > h3 {
+  margin: 0 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--nz-line);
+  font-size: 17px;
+  break-after: avoid;
+}
+
+.plan-doc h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  break-after: avoid;
+}
+
+.plan-doc-block {
+  margin-top: 14px;
+}
+
+.plan-doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.plan-doc-table th,
+.plan-doc-table td {
+  padding: 5px 8px 5px 0;
+  border-bottom: 1px solid var(--nz-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.plan-doc-table thead th {
+  color: var(--nz-soft);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.plan-doc-table tr {
+  break-inside: avoid;
+}
+
+.plan-doc-overview th[scope="row"] {
+  width: 2.2em;
+}
+
+.plan-doc-overview td:nth-last-child(2) {
+  white-space: nowrap;
+}
+
+.plan-doc-table td {
+  overflow-wrap: anywhere;
+}
+
+.plan-doc-about {
+  color: var(--nz-soft);
+}
+
+.plan-doc-day {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--nz-line);
+}
+
+/* A day's heading stays in one piece and with the first of its steps. */
+.plan-doc-day-head {
+  break-inside: avoid;
+  break-after: avoid;
+}
+
+.plan-doc-day-head > h4 {
+  font-size: 15px;
+}
+
+.plan-doc-day-head > h4 span {
+  display: block;
+  color: var(--nz-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.plan-doc-city {
+  color: var(--nz-soft);
+}
+
+.plan-doc-facts {
+  display: grid;
+  gap: 2px;
+  margin: 6px 0;
+}
+
+.plan-doc-facts div {
+  display: grid;
+  grid-template-columns: 4.5em minmax(0, 1fr);
+  gap: 8px;
+}
+
+.plan-doc-facts dt {
+  color: var(--nz-soft);
+  font-weight: 700;
+}
+
+.plan-doc-facts dd {
+  margin: 0;
+}
+
+.plan-doc-steps {
+  margin-top: 6px;
+}
+
+.plan-doc-steps th {
+  width: 5.5em;
+  color: var(--nz-soft);
+  font-weight: 700;
+}
+
+.plan-doc-steps td > * {
+  display: block;
+}
+
+.plan-doc-steps td em {
+  color: var(--nz-mint);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.plan-doc small {
+  display: block;
+  color: var(--nz-faint);
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+.plan-doc-links a {
+  margin-right: 10px;
+}
+
+.plan-doc-drive {
+  margin-top: 8px;
+}
+
+.plan-doc-list,
+.plan-doc-checks {
+  display: grid;
+  gap: 4px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plan-doc-list li {
+  padding-left: 12px;
+  text-indent: -12px;
+  break-inside: avoid;
+}
+
+.plan-doc-list li::before {
+  content: "· ";
+}
+
+.plan-doc-notes {
+  color: var(--nz-soft);
+  font-size: 12px;
+}
+
+.plan-doc-checks li {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+  break-inside: avoid;
+}
+
+.plan-doc-box {
+  display: grid;
+  place-items: center;
+  width: 13px;
+  height: 13px;
+  margin-top: 4px;
+  border: 1.5px solid var(--nz-text);
+  border-radius: 2px;
+  font-size: 10px;
+  line-height: 1;
+}
+
+.plan-doc-checks li.is-done {
+  color: var(--nz-faint);
+}
+
+.plan-doc-done {
+  margin-left: 4px;
+  font-size: 11.5px;
+}
+
+.plan-doc-totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+}
+
+.plan-doc-totals small {
+  color: var(--nz-soft);
+}
+
+.plan-doc-totals b {
+  font-size: 18px;
+}
+
+.plan-doc .share-pies {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin: 8px 0 12px;
+}
+
+.plan-doc .share-pie {
+  padding: 8px 0;
+  background: none;
+  break-inside: avoid;
+}
+
+.plan-doc-amount,
+.plan-doc-budget th[scope="row"] {
+  font-weight: 700;
+}
+
+.plan-doc-budget th[scope="row"] {
+  white-space: nowrap;
+}
+
+.plan-doc-fine,
+.plan-doc-foot {
+  color: var(--nz-faint);
+  font-size: 11.5px;
+}
+
+.plan-doc-foot {
+  margin-top: 24px;
+  padding-top: 10px;
+  border-top: 1px solid var(--nz-line);
+}
+
+@media print {
+  @page {
+    margin: 14mm 13mm;
+  }
+
+  .plan-doc-bar,
+  .plan-doc-empty {
+    display: none !important;
+  }
+
+  /* Only the sheet goes to paper: the page's own padding and the floating bar's room are not needed. */
+  .nz-view-pdf .nz-main {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .plan-doc {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 10.5pt;
+  }
+
+  .plan-doc,
+  .plan-doc * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .plan-doc-budget,
+  .plan-doc-sos {
+    break-before: page;
+  }
+}

@@ -1,7 +1,13 @@
 import { money, stayEnds } from "@/lib/format";
+import { piesByCurrency, withText } from "@/lib/pie";
+
+import CostPie from "./CostPie";
+
+const CURRENCY_NAME = { CNY: "人民币", NZD: "纽币", AUD: "澳币" };
 
 export default function CostView({ costs, lodgings }) {
   const currencies = Object.keys(costs.totals);
+  const pies = piesByCurrency(costs.categories.map((row) => ({ id: row.category, label: row.label, amounts: row.amounts })), currencies);
   return (
     <section className="share-costs" aria-labelledby="costs-title">
       <header className="nz-page-head">
@@ -18,20 +24,12 @@ export default function CostView({ costs, lodgings }) {
         ))}
       </div>
 
-      <table className="share-table">
-        <caption>按类别</caption>
-        <thead>
-          <tr><th scope="col">类别</th>{currencies.map((currency) => <th scope="col" key={currency}>{currency}</th>)}</tr>
-        </thead>
-        <tbody>
-          {costs.categories.map((row) => (
-            <tr key={row.category}>
-              <th scope="row">{row.label}</th>
-              {currencies.map((currency) => <td key={currency}>{row.amounts[currency] ? money(row.amounts[currency], currency) : "—"}</td>)}
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      <h2 className="share-h2">钱花在哪儿</h2>
+      <div className="share-pies">
+        {pies.map((pie) => (
+          <CostPie key={pie.currency} name={CURRENCY_NAME[pie.currency] || pie.currency} slices={withText(pie.slices, (value) => money(value, pie.currency))} />
+        ))}
+      </div>
       <p className="share-fine">按付款时的币种分开记，没有换算合并。</p>
 
       {lodgings?.length > 0 && (

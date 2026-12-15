@@ -7,6 +7,10 @@ import { fileURLToPath } from "node:url";
 
 import { chromium } from "playwright";
 
+import { presetStops } from "../src/lib/compose.js";
+import { EMPTY_ROUTE } from "../src/lib/routeDraft.js";
+import { routeHash } from "../src/lib/routeLink.js";
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const port = Number(process.env.E2E_PORT || 3205);
 const base = process.env.E2E_BASE_URL || `http://127.0.0.1:${port}`;
@@ -68,10 +72,11 @@ try {
   // The pages talk to their own address and, for forecasts, Open-Meteo; nothing else.
   const outside = new Set();
   // Only requests that went out count: one the policy blocked fails before it leaves the browser.
-  context.on("requestfinished", (request) => {
+  const watchRequests = (watched) => watched.on("requestfinished", (request) => {
     const { origin, protocol } = new URL(request.url());
     if (/^https?:$/.test(protocol) && origin !== new URL(base).origin && origin !== "https://api.open-meteo.com") outside.add(origin);
   });
+  watchRequests(context);
 
   const home = await fetch(`${base}/`);
   const policy = home.headers.get("content-security-policy") || "";
@@ -88,7 +93,7 @@ try {
   check(nzHtml.includes(nz.version), `/nz serves data version ${nz.version}`);
 
   const linked = new Set();
-  for (const route of ["/", "/plan", "/method", "/nz", "/nz/te-anau", "/nz/dining", "/nz/prep", "/nz/costs", "/au2026", "/au2026/guide", "/au2026/days", "/gor", "/gor/guide", "/gor/days", "/mine", "/mine/budget", "/mine/prep"]) {
+  for (const route of ["/", "/plan", "/method", "/nz", "/nz/te-anau", "/nz/dining", "/nz/prep", "/nz/costs", "/au2026", "/au2026/guide", "/au2026/days", "/gor", "/gor/guide", "/gor/days", "/mine", "/mine/budget", "/mine/prep", "/mine/pdf"]) {
     const response = await page.goto(`${base}${route}`);
     const text = await page.locator("body").innerText();
     const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -251,6 +256,35 @@ try {
 
   await page.goto(`${base}/nz/dining`);
   check(await page.locator("#dining-d1").innerText().then((text) => text.length > 0), "dining page follows the edited copy");
+  // Meals: one line each with a small picture, opened for the whole picture; a strip of days to jump along.
+  check(await page.locator(".share-daystrip a").count() === nz.days.length, "the meals page has a link for every day");
+  await page.locator('.share-daystrip a[href="#dining-d9"]').click();
+  await page.waitForFunction(() => { const box = document.getElementById("dining-d9").getBoundingClientRect(); return box.top >= 0 && box.top < window.innerHeight / 2; });
+  check(true, "a day link jumps to that day's meals");
+  const booked = nz.dining[0];
+  const firstMeal = page.locator(`#dining-${booked.dayId} .nz-meal`, { hasText: booked.place.split("（")[0] }).first();
+  await firstMeal.scrollIntoViewIfNeeded();
+  const openIt = firstMeal.getByRole("button", { name: /^展开/ });
+  if (await openIt.count()) {
+    await page.waitForFunction((element) => { const image = element.querySelector(".nz-meal-thumb img"); return image && image.complete && image.naturalWidth > 0; }, await firstMeal.elementHandle());
+    check(true, "a folded meal shows its small picture");
+    await openIt.click();
+  }
+  await page.waitForFunction((element) => { const image = element.querySelector(".nz-meal-picture img"); return image && image.complete && image.naturalWidth > 0; }, await firstMeal.elementHandle());
+  check(await firstMeal.locator(".nz-meal-picture figcaption").innerText() === "示意图", "an opened meal shows its picture, marked 示意图");
+  check(await firstMeal.locator(".nz-meal-picture img").getAttribute("src") === booked.imageUrl, "the picture is the site's own file for that meal");
+  const toBook = nz.dining.find((row) => row.status === "要提前订" && row.note);
+  if (toBook) check(await page.locator(`#dining-${toBook.dayId} .nz-meal.is-open`).count() >= 1, "a meal to book ahead starts open");
+  await page.getByRole("button", { name: "全部收起" }).or(page.getByRole("button", { name: "全部展开" })).click();
+  await page.getByRole("button", { name: "全部收起" }).waitFor();
+  check(await page.locator(".nz-meal-picture").count() === nz.dining.length, "全部展开 opens every booked meal");
+
+  await page.goto(`${base}/nz/costs`);
+  check(await page.locator(".share-pie").count() === 2, "the costs page draws one chart per currency");
+  check(await page.locator(".share-pie svg").first().getAttribute("aria-label").then((text) => /人民币各类占比：.*机票 \d+%/.test(text)), "the chart says each kind's share in words");
+  check(await page.locator(".share-pie-legend li").first().innerText().then((text) => /机票/.test(text) && /¥[\d,]+/.test(text) && /%/.test(text)), "the chart's list gives name, amount and share");
+  await page.goto(`${base}/au2026`);
+  check(await page.locator(".share-retro .share-pie path").count() >= 6, "the 2026 look-back draws its costs as a chart");
 
   // Checklist ticks stay on this device.
   await page.goto(`${base}/nz/te-anau`);
@@ -260,6 +294,7 @@ try {
   check((await page.locator(".nz-tabs").evaluate((element) => element.scrollWidth - element.clientWidth)) <= 0, "five tabs fit on a phone");
 
   await page.goto(`${base}/nz/prep`);
+  check(await page.locator('.share-sos a[href="tel:111"]').count() === 1 && await page.locator('.share-sos a[href="tel:000"]').count() === 1 && await page.locator('.share-sos a[href="tel:+861012308"]').count() === 1, "the checklist ends with the emergency numbers of both countries and the consular line");
   await page.locator(".nz-check label").first().click();
   await page.reload();
   check(await page.locator(".nz-check input").first().isChecked(), "checklist tick is kept after reload");
@@ -337,6 +372,7 @@ try {
   await page.getByRole("button", { name: "存下" }).click();
   await page.reload();
   check(await page.locator(".share-budget-lines li.is-edited").innerText().then((text) => text.includes("¥9,000")), "a budget line the visitor typed in stays");
+  check(await page.locator(".share-budget .share-pie-legend li", { hasText: "吃喝" }).innerText().then((text) => text.includes("¥9,000")), "the budget chart follows the amount typed in");
 
   await page.goto(`${base}/mine/prep`);
   check(await page.locator(".nz-check-group", { hasText: "什么时候订什么" }).innerText().then((text) => text.includes("三合一") && !text.includes("Gidley")), "bookings follow the visitor's route");
@@ -351,6 +387,59 @@ try {
   const [planText] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "导出文字版" }).click()]);
   const planMarkdown = readFileSync(await planText.path(), "utf8");
   check(planMarkdown.includes("## 预算（估算）") && planMarkdown.includes("## 什么时候订什么"), "text export carries budget and bookings");
+
+  // A link to the route for the people coming along: it opens /plan with the same route and nothing else.
+  await context.grantPermissions(["clipboard-read", "clipboard-write"], { origin: new URL(base).origin });
+  await page.getByRole("button", { name: "复制路线链接" }).click();
+  await page.locator(".route-link-made").waitFor();
+  const sentLink = await page.evaluate(() => navigator.clipboard.readText());
+  check(sentLink.startsWith(`${new URL(base).origin}/plan#r=`) && /^[\w-]+$/.test(sentLink.split("#r=")[1]), "复制路线链接 puts a /plan link on the clipboard");
+  const planStops = await page.evaluate(() => JSON.parse(window.localStorage.getItem("trip-share:mine:v1")).data.plan.stops.length);
+  const friend = await browser.newContext({ viewport: { width: 375, height: 812 } });
+  watchRequests(friend);
+  const friendPage = await friend.newPage();
+  const friendErrors = [];
+  friendPage.on("pageerror", (error) => friendErrors.push(error.message));
+  await friendPage.goto(sentLink);
+  await friendPage.locator(".route-stop").first().waitFor();
+  check(await friendPage.locator(".route-stop").count() === planStops, "the link opens the same stops on another device");
+  check(await friendPage.locator(".share-message", { hasText: "已经按链接排好路线" }).count() === 1, "and says the route came from the link");
+  check(!friendPage.url().includes("#"), "the route is taken out of the address once it is read");
+  // A second link while a route is already laid out: the reader chooses.
+  await friendPage.goto(`${base}/plan${routeHash({ ...EMPTY_ROUTE, stops: presetStops(library, "au2026") })}`);
+  await friendPage.locator(".route-offer", { hasText: "链接里带着另一条路线" }).waitFor();
+  check(await friendPage.locator(".route-stop").count() === planStops, "a link does not replace a route already laid out");
+  await friendPage.getByRole("button", { name: "换成链接里的" }).click();
+  check(await friendPage.locator(".route-stop").count() === presetStops(library, "au2026").length, "until the reader says so");
+  // A third link while the second is still on offer, then a broken one: the offer is always the last link's.
+  await friendPage.goto(`${base}/plan${routeHash({ ...EMPTY_ROUTE, stops: presetStops(library, "nz") })}`);
+  await friendPage.locator(".route-offer", { hasText: "链接里带着另一条路线" }).waitFor();
+  await friendPage.goto(`${base}/plan#r=broken`);
+  await friendPage.locator(".share-warn", { hasText: "这个链接里的路线读不出来" }).waitFor();
+  check(await friendPage.locator(".route-offer").count() === 0, "a broken link takes an earlier link's offer away");
+  check(await friendPage.locator(".route-stop").count() === presetStops(library, "au2026").length, "a broken link changes nothing");
+  check(friendErrors.length === 0, `a route link opens without page errors${friendErrors.length ? `: ${friendErrors[0]}` : ""}`);
+  await friend.close();
+
+  // The whole plan on one page, saved as a PDF from the print window.
+  const planDays = await page.locator(".nz-day").count();
+  await page.getByRole("link", { name: "存成 PDF" }).first().click();
+  await page.locator(".plan-doc").waitFor();
+  check(new URL(page.url()).pathname === "/mine/pdf", "存成 PDF opens the whole-plan page");
+  check(await page.locator(".plan-doc-day").count() === planDays && await page.locator(".plan-doc-overview tbody tr").count() === planDays, "the document has every day, and a line for each at the front");
+  check(await page.locator(".plan-doc-budget").innerText().then((text) => text.includes("¥9,000") && text.includes("改过的金额")), "the document's budget carries the amount typed in");
+  check(await page.locator(".plan-doc-checks").last().innerText().then((text) => text.includes("换一点外币现金")), "the document's checklist carries the item the visitor added");
+  check(await page.locator('.plan-doc-sos a[href="tel:111"]').count() === 1, "the document ends with the emergency numbers");
+  await page.evaluate(() => { window.__printed = 0; window.print = () => { window.__printed += 1; }; });
+  await page.getByRole("button", { name: "存成 PDF" }).click();
+  check(await page.evaluate(() => window.__printed) === 1, "the button opens the print window");
+  await page.emulateMedia({ media: "print" });
+  check(await page.locator(".plan-doc-bar").isHidden() && await page.locator(".nz-tabs").isHidden() && await page.locator(".plan-doc-cover").isVisible(), "on paper only the document is left");
+  await page.emulateMedia({ media: "screen" });
+  await page.getByLabel("预算", { exact: true }).uncheck();
+  check(await page.locator(".plan-doc-budget").count() === 0 && await page.locator(".plan-doc-day").count() === planDays, "a part can be left out of the document");
+  await page.goto(`${base}/mine`);
+
   const [planFile] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "存成文件" }).click()]);
   const planPath = await planFile.path();
   page.once("dialog", (dialog) => dialog.accept());
@@ -429,7 +518,7 @@ try {
   if (shots) mkdirSync(shots, { recursive: true });
   for (const width of [390, 320]) {
     await page.setViewportSize({ width, height: 800 });
-    for (const route of ["/", "/plan", "/method", "/mine", "/mine/budget", "/mine/prep", "/nz"]) {
+    for (const route of ["/", "/plan", "/method", "/mine", "/mine/budget", "/mine/prep", "/mine/pdf", "/nz", "/nz/dining", "/nz/costs", "/au2026"]) {
       await page.goto(`${base}${route}`);
       await page.waitForTimeout(150);
       const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);

@@ -6,8 +6,10 @@ import Image from "next/image";
 import Link from "next/link";
 
 import CopyNotes from "@/components/CopyNotes";
+import CostPie from "@/components/CostPie";
 import LazyDayDetails from "@/components/LazyDayDetails";
 import { atlasLayout, shortDay as formatShortDate, stageRange as formatStageRange } from "@/lib/atlas";
+import { amountIn, pieSlices } from "@/lib/pie";
 import { ROUTE_PAGES } from "@/lib/routes";
 import { buildDayTimeline, collectMapActions, parseMealPlan } from "@/lib/today";
 import { useTripCopy } from "@/lib/useTripCopy";
@@ -104,6 +106,7 @@ function Hero({ trip, stages, retro, hero }) {
 }
 
 function RetroSummary({ retro, mine, guide }) {
+  const costSlices = pieSlices(retro.costs.rows.map(([label, value]) => ({ id: "", label, amount: amountIn(value) })));
   return (
     <section className="share-retro" aria-label="这一趟的总结">
       <div className="share-retro-head">
@@ -143,6 +146,8 @@ function RetroSummary({ retro, mine, guide }) {
         <section aria-label="花了多少">
           <h3 className="share-retro-sub">花了多少</h3>
           <p className="share-retro-total">{retro.costs.total}</p>
+          {/* The amounts are in the table underneath; the ring only shows how they compare. */}
+          <CostPie name="按类别" slices={costSlices} plain />
           <table className="share-retro-table">
             <caption>{retro.costs.note}</caption>
             <tbody>

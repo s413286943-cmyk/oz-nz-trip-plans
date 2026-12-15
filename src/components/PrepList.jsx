@@ -7,15 +7,17 @@ import { localToday } from "@/lib/dates";
 import { shortDate } from "@/lib/format";
 import { ownTimeline } from "@/lib/compose";
 import { changePrep, checksKey, emptyPrep, mergePrep, prepKey, readChecks, readPrep, setCheck, writePrep } from "@/lib/sideStore";
+import { countriesOf, sosFor } from "@/lib/sos";
 import { useTripCopy } from "@/lib/useTripCopy";
 
 import CopyNotes from "./CopyNotes";
+import SosCard from "./SosCard";
 
 let counter = 0;
 const NO_PREP = { added: [], hidden: [] };
 
 // What to book when (from the route data, on the visitor's dates), what to get ready, and the visitor's own items.
-export default function PrepList({ tripId, original, library = null }) {
+export default function PrepList({ tripId, original, library = null, sos = null }) {
   const copy = useTripCopy(tripId, original);
   const data = copy.data;
   const [done, setDone] = useState({});
@@ -200,6 +202,7 @@ export default function PrepList({ tripId, original, library = null }) {
           </section>
         );
       })}
+      <SosCard sos={own ? sosFor(library, countriesOf(data.days)) : sos} />
     </>
   );
 }

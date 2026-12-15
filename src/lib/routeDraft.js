@@ -10,6 +10,18 @@ export const DRAFT_FORMAT = "trip-share-route";
 
 export const ROUTE_FIELDS = ["stops", "startDate", "adults", "children", "rooms", "cars", "pace"];
 
+// The form before anything is chosen.
+export const EMPTY_ROUTE = { stops: [], startDate: "", adults: 2, children: 0, rooms: 1, cars: 1, pace: "ours" };
+
+// The most the steppers on /plan and the budget page go up to: a file or a link cannot ask for more.
+export const PARTY_MOST = { adults: 9, children: 6, rooms: 6, cars: 3 };
+
+// Whether two routes say the same thing. A place the site has is its id and its nights (a route may or
+// may not carry its country along); a place of the visitor's own is its name, country and time zone.
+const told = (stop) => (stop.placeId ? { placeId: stop.placeId, nights: stop.nights } : { name: stop.name || "", country: stop.country || "", tz: stop.tz || "", nights: stop.nights });
+export const sameRoute = (a, b) =>
+  ROUTE_FIELDS.every((field) => (field === "stops" ? JSON.stringify((a.stops || []).map(told)) === JSON.stringify((b.stops || []).map(told)) : (a[field] ?? "") === (b[field] ?? "")));
+
 const stopShape = (stop) => ({ key: stop.key || "", placeId: stop.placeId || "", name: stop.name || "", country: stop.country || "", nights: stop.nights });
 const same = (field, a, b) => JSON.stringify(field === "stops" ? (a || []).map(stopShape) : a ?? "") === JSON.stringify(field === "stops" ? (b || []).map(stopShape) : b ?? "");
 
@@ -31,7 +43,7 @@ export function snapshot(route) {
   return Object.fromEntries(ROUTE_FIELDS.map((field) => [field, field === "stops" ? (route.stops || []).map(stopShape) : route[field] ?? ""]));
 }
 
-const whole = (value, min, fallback) => (Number.isInteger(value) && value >= min ? value : fallback);
+const whole = (value, min, fallback, most = Infinity) => (Number.isInteger(value) && value >= min ? Math.min(value, most) : fallback);
 const plain = (value) => Boolean(value) && typeof value === "object" && !Array.isArray(value);
 const words = (value) => (typeof value === "string" ? value : "");
 
@@ -48,10 +60,10 @@ function cleanForm(draft, empty) {
     ...empty,
     ...draft,
     startDate: typeof draft.startDate === "string" ? draft.startDate : "",
-    adults: whole(draft.adults, 1, empty.adults),
-    children: whole(draft.children, 0, empty.children),
-    rooms: whole(draft.rooms, 1, empty.rooms),
-    cars: whole(draft.cars, 1, empty.cars),
+    adults: whole(draft.adults, 1, empty.adults, PARTY_MOST.adults),
+    children: whole(draft.children, 0, empty.children, PARTY_MOST.children),
+    rooms: whole(draft.rooms, 1, empty.rooms, PARTY_MOST.rooms),
+    cars: whole(draft.cars, 1, empty.cars, PARTY_MOST.cars),
     pace: draft.pace === "easy" ? "easy" : "ours",
     stops: draft.stops
       .filter((stop) => plain(stop) && (words(stop.placeId) || words(stop.name)))

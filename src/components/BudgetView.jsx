@@ -5,12 +5,15 @@ import { useState } from "react";
 
 import { estimateOwnBudget } from "@/lib/compose";
 import { money } from "@/lib/format";
+import { piesByCurrency, withText } from "@/lib/pie";
 import { useTripCopy } from "@/lib/useTripCopy";
 
 import CopyNotes from "./CopyNotes";
+import CostPie from "./CostPie";
 import Stepper from "./Stepper";
 
 const CURRENCY_LABEL = { CNY: "人民币部分", NZD: "纽币部分", AUD: "澳币部分" };
+const CURRENCY_NAME = { CNY: "人民币", NZD: "纽币", AUD: "澳币" };
 
 // The visitor's budget, worked out from the days of their own plan.
 export default function BudgetView({ original, library }) {
@@ -30,6 +33,8 @@ export default function BudgetView({ original, library }) {
   const party = { adults: plan.adults, children: plan.children || 0, rooms: plan.rooms, cars: plan.cars };
   const budget = estimateOwnBudget(library, data, party, plan.budget || {});
   const currencies = Object.keys(budget.totals);
+  // Follows the amounts as they stand: a line typed in changes its slice at once.
+  const pies = piesByCurrency(budget.lines.map((line) => ({ id: line.kind, label: line.label, amounts: line.amounts })), currencies);
 
   const setParty = (patch) => copy.apply((current) => ({ ...current, plan: { ...current.plan, ...patch } }));
   const setPeople = (adults, children) => setParty({ adults, children, rooms: Math.max(1, Math.ceil(adults / 2)) });
@@ -65,6 +70,14 @@ export default function BudgetView({ original, library }) {
           </div>
         ))}
       </div>
+
+      {pies.length > 0 && (
+        <div className="share-pies" aria-label="钱花在哪儿">
+          {pies.map((pie) => (
+            <CostPie key={pie.currency} name={CURRENCY_NAME[pie.currency] || pie.currency} slices={withText(pie.slices, (value) => money(Math.round(value), pie.currency))} />
+          ))}
+        </div>
+      )}
 
       <ul className="share-budget-lines">
         {budget.lines.map((line) => <BudgetLine key={line.kind} line={line} onSave={(amounts) => setLine(line.kind, amounts)} />)}

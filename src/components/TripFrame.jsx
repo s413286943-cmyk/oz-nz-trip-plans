@@ -24,6 +24,7 @@ export const TRIP_TABS = {
     { id: "schedule", href: "/mine", label: "行程" },
     { id: "costs", href: "/mine/budget", label: "预算" },
     { id: "prep", href: "/mine/prep", label: "清单" },
+    { id: "pdf", href: "/mine/pdf", label: "PDF" },
   ],
 };
 

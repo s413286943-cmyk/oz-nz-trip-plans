@@ -1,5 +1,5 @@
 {
-  "version": "b928a3fad8a2",
+  "version": "a5dd5dbb7d68",
   "trip": {
     "title": "澳新 17 天",
     "subtitle": "悉尼 + 新西兰南北岛十七日",
@@ -6299,6 +6299,7 @@
       "status": "要提前订",
       "bookingRef": "",
       "note": "CBD 地下室牛排馆。热门餐厅，要提前在 SevenRooms 订；只接待 18 岁以上，餐厅里不能拍照。",
+      "imageUrl": "/nz/dining-d3-dinner.jpg",
       "resources": [
         {
           "id": "r-6d4f50b31f",
@@ -6328,6 +6329,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Surry Hills 屋顶面包房，7:30 开门；可颂、咸派、Focaccia 配 Flat White。",
+      "imageUrl": "/nz/dining-d1-breakfast.jpg",
       "resources": [
         {
           "id": "r-084bf871e8",
@@ -6348,6 +6350,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Haymarket 的泰南菜，Prince Centre 一楼；口味偏辣，晚上前进门。",
+      "imageUrl": "/nz/dining-d1-dinner.jpg",
       "resources": [
         {
           "id": "r-a3826eed92",
@@ -6368,6 +6371,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Icebergs 楼里的平价餐厅，看海水泳池；要出示带照片的证件，护照带上。想稳一点可以在官网订。",
+      "imageUrl": "/nz/dining-d2-lunch.jpg",
       "resources": [
         {
           "id": "r-ca9611a720",
@@ -6388,6 +6392,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Central 车站下面的披萨，可以按片买；开到深夜。",
+      "imageUrl": "/nz/dining-d2-dinner.jpg",
       "resources": [
         {
           "id": "r-fd2da34e4a",
@@ -6417,6 +6422,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "各家店关门时间不一样，市场开到深夜；找找 Dosa Kitchen，没开就换别家。",
+      "imageUrl": "/nz/dining-d4-dinner.jpg",
       "resources": [
         {
           "id": "r-9af78db953",
@@ -6437,6 +6443,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "买派当午饭。",
+      "imageUrl": "/nz/dining-d5-lunch.jpg",
       "resources": [
         {
           "id": "r-4ba3c3c554",
@@ -6457,6 +6464,7 @@
       "status": "要提前订",
       "bookingRef": "",
       "note": "Tekapo 湖边，羊肉、牛排、海鲜；只能打电话 +64 3 680 6308 或发邮件订。吃完经 Pukaki 去 Twizel。",
+      "imageUrl": "/nz/dining-d5-dinner.jpg",
       "resources": [
         {
           "id": "r-26baa1aa3c",
@@ -6477,6 +6485,7 @@
       "status": "要提前订",
       "bookingRef": "",
       "note": "Twizel 镇中心，Four Square 对面。晚上是分享着吃的菜，配精酿和鸡尾酒。打电话订时问清当天开不开；店里说常常客满。",
+      "imageUrl": "/nz/dining-d6-dinner.jpg",
       "resources": [
         {
           "id": "r-e88e5dd2c7",
@@ -6506,6 +6515,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "刺身和热食各点一份对比；喜欢就买一块晚上自己煎。",
+      "imageUrl": "/nz/dining-d7-lunch.jpg",
       "resources": [
         {
           "id": "r-6012da5d0d",
@@ -6526,6 +6536,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "慢烤牛肉、羊腿、猪肉配薯条和沙拉；先在地图里看营业时间，不开就去 Big Fig。",
+      "imageUrl": "/nz/dining-d8-dinner.jpg",
       "resources": [
         {
           "id": "r-0c1213d595",
@@ -6555,6 +6566,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Albert Town 的法式面包房，开车约 5 分钟；可颂、挞和咖啡。",
+      "imageUrl": "/nz/dining-d9-breakfast.jpg",
       "resources": [
         {
           "id": "r-b04597b6da",
@@ -6575,6 +6587,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "钓上来的鱼做成刺身或热菜；出发前看一眼开放日，最后租竿 16:30。",
+      "imageUrl": "/nz/dining-d9-lunch.jpg",
       "resources": [
         {
           "id": "r-91f258ec95",
@@ -6604,6 +6617,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "前一天在 Wānaka 超市买好羊排、牛排和沙拉，和朋友在住处做。",
+      "imageUrl": "/nz/dining-d9-dinner.jpg",
       "resources": [
         {
           "id": "r-cb9caad0a5",
@@ -6624,6 +6638,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "走高原时在 Ranfurly 吃；原来的 Maniototo Café，墨西哥卷饼、包子、披萨和咖啡。",
+      "imageUrl": "/nz/dining-d10-lunch.jpg",
       "resources": [
         {
           "id": "r-a5a808137b",
@@ -6644,6 +6659,7 @@
       "status": "要提前订",
       "bookingRef": "",
       "note": "St Clair 海边的意大利餐厅，晚上关门。",
+      "imageUrl": "/nz/dining-d10-dinner.jpg",
       "resources": [
         {
           "id": "r-50f014dc5c",
@@ -6673,6 +6689,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Octagon 边上的咖啡馆，上午选城里走走时来；去 Sandfly Bay 就在住处吃。",
+      "imageUrl": "/nz/dining-d11-breakfast.jpg",
       "resources": [
         {
           "id": "r-4dc01bfcb5",
@@ -6693,6 +6710,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "12:45 前要去信天翁团报到。",
+      "imageUrl": "/nz/dining-d11-lunch.jpg",
       "resources": [
         {
           "id": "r-6a026975c4",
@@ -6713,6 +6731,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "企鹅团 18:30 结束，19:20 前后回城再看：想坐下来吃就去 Etrusco（17:30 起营业，不订）；累了就回住处吃前一天买好的东西。",
+      "imageUrl": "/nz/dining-d11-dinner.jpg",
       "resources": [
         {
           "id": "r-690bb32468",
@@ -6742,6 +6761,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Clyde 老石屋里的咖啡馆和面包房，早午餐到 14:00；可以在 Olivers 官网订。",
+      "imageUrl": "/nz/dining-d12-lunch.jpg",
       "resources": [
         {
           "id": "r-8c32bbe4d2",
@@ -6762,6 +6782,7 @@
       "status": "要提前订",
       "bookingRef": "",
       "note": "桌子保留 15 分钟。",
+      "imageUrl": "/nz/dining-d12-dinner.jpg",
       "resources": [
         {
           "id": "r-d8be534552",
@@ -6782,6 +6803,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Glenorchy Mull Street 上的墨西哥家常菜；夏天的营业时间出发前再看一眼，没开就去 Mrs Woolly's General Store。",
+      "imageUrl": "/nz/dining-d13-lunch.jpg",
       "resources": [
         {
           "id": "r-7f1139c8b6",
@@ -6802,6 +6824,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "可以先打电话点单，到店付款取餐；去 Moke Lake 就打包带去湖边吃。",
+      "imageUrl": "/nz/dining-d13-dinner.jpg",
       "resources": [
         {
           "id": "r-97dd796027",
@@ -6831,6 +6854,7 @@
       "status": "要提前订",
       "bookingRef": "",
       "note": "订位时写上靠窗看海港大桥。第二天一早出发的话，别吃太晚。",
+      "imageUrl": "/nz/dining-d14-dinner.jpg",
       "resources": [
         {
           "id": "r-08df347e3c",
@@ -6860,6 +6884,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Commercial Bay 三楼的美食广场，二十来家摊位，离酒店走几分钟。",
+      "imageUrl": "/nz/dining-d15-dinner.jpg",
       "resources": [
         {
           "id": "r-cc5c876374",
@@ -6880,6 +6905,7 @@
       "status": "不用订",
       "bookingRef": "",
       "note": "Federal Street 上的纽约老派熟食店，早餐 8:00–11:30，不订位。",
+      "imageUrl": "/nz/dining-d16-breakfast.jpg",
       "resources": [
         {
           "id": "r-dd51a2cf22",
@@ -6909,6 +6935,7 @@
       "status": "要提前订",
       "bookingRef": "",
       "note": "",
+      "imageUrl": "/nz/dining-d16-lunch.jpg",
       "resources": [
         {
           "id": "r-413fa9ce22",

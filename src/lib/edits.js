@@ -188,7 +188,7 @@ const LEG_TEXT = ["segment", "driveTime", "stopNote", "time", "mode"];
 const ADVICE_TEXT = ["title", "verdict", "detail", "action"];
 const LODGING_TEXT = ["name", "title", "area", "room", "detail", "status", "afterDeadline", "stopKey"];
 const TODO_TEXT = ["id", "kind", "dueDate", "dueLabel", "title", "detail"];
-const DINING_TEXT = ["dayId", "meal", "time", "status", "bookingRef", "note"];
+const DINING_TEXT = ["dayId", "meal", "time", "status", "bookingRef", "note", "imageUrl"];
 // Numbers the pages count with or print; anything else in their place is dropped.
 const NUMBERS = ["sortOrder", "fromDay", "toDay", "lat", "lon", "driveHours", "origin"];
 

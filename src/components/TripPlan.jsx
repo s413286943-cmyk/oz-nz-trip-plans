@@ -29,12 +29,17 @@ import {
 } from "@/lib/edits";
 import { mealPairs, monthDay, shortDate, shortTransport, dayNumber, stayEnds } from "@/lib/format";
 import { tripToMarkdown } from "@/lib/markdown";
+import { EMPTY_ROUTE, routeFromPlan } from "@/lib/routeDraft";
 import { ROUTE_PAGES } from "@/lib/routes";
+import { countriesOf, sosFor } from "@/lib/sos";
 import { checksKey, emptyPrep, mergePrep, prepKey, readChecks, readPrep, writeOpenedSide } from "@/lib/sideStore";
 
 import CopyNotes from "./CopyNotes";
+import DayStrip from "./DayStrip";
 import NzOverview from "./NzOverview";
 import { OwnPlanTop } from "./PlanOverview";
+import { useRouteLink } from "./RouteLinkButton";
+import SosCard from "./SosCard";
 import StopFacts from "./StopFacts";
 import { download, useTripCopy } from "@/lib/useTripCopy";
 
@@ -42,7 +47,8 @@ const linkLabels = { map: "地图", official: "官网", booking: "预订", resta
 
 // `own`: the visitor's own plan (no original of ours behind it). `library` adds budget and bookings to the text export.
 // `overview` is the route sketch (nz-overview.json); it is drawn from the days as the visitor has them now.
-export default function TripPlan({ tripId, original, intro, library = null, own = false, overview = null }) {
+// `sos`: the emergency numbers of a reference route's countries; the visitor's own plan takes them from the library.
+export default function TripPlan({ tripId, original, intro, library = null, own = false, overview = null, sos = null }) {
   const copy = useTripCopy(tripId, original);
   const [editing, setEditing] = useState(false);
   const [printing, setPrinting] = useState(false);
@@ -89,6 +95,7 @@ export default function TripPlan({ tripId, original, intro, library = null, own 
       )}
       <Tools tripId={tripId} copy={copy} editing={editing} setEditing={setEditing} library={library} own={own} />
       <CityStrip days={days} />
+      <DayStrip days={days} prefix="day" />
 
       {withEdgeDays(data.stages, days).map((stage) => (
         <section className="nz-stage" key={stage.id} aria-label={stage.title}>
@@ -106,6 +113,7 @@ export default function TripPlan({ tripId, original, intro, library = null, own 
 
       {data.advice?.length > 0 && <Tips advice={data.advice} days={days} />}
       {data.lodgings?.length > 0 && <Stays lodgings={data.lodgings} />}
+      <SosCard sos={own && library ? sosFor(library, countriesOf(days)) : sos} />
     </>
   );
 }
@@ -218,6 +226,9 @@ function Tools({ tripId, copy, editing, setEditing, library, own }) {
   const fileInput = useRef(null);
   const [message, setMessage] = useState(null);
   const stamp = new Date().toISOString().slice(0, 10).replaceAll("-", "");
+  // The visitor's own plan can go to the people coming along as a link to its route.
+  const sendable = own && copy.data.plan?.stops?.length ? routeFromPlan(copy.data.plan, EMPTY_ROUTE) : null;
+  const link = useRouteLink(sendable);
 
   const importFile = async (event) => {
     const file = event.target.files?.[0];
@@ -250,7 +261,7 @@ function Tools({ tripId, copy, editing, setEditing, library, own }) {
   const status = editing
     ? `正在改：点开哪一天，就能改那一天的标题、每一步和提醒，也能加一天、删一天、在同一段里调换顺序。${dated ? "这条路线的日子带着当时的日期：加的一天日期待定，删掉的那天空出来，调换的两天互换日期。" : ""}改完点“改好了”。`
     : own
-    ? "方案只存在这台手机或电脑上。换设备前先“存成文件”，到那边用“打开存的文件”接着改。"
+    ? "先点“开始改”改到合适，再点“存成 PDF”：行程、预算和清单排成一份，可以发给同行的人。方案只存在这台手机或电脑上，换设备前先“存成文件”，到那边用“打开存的文件”接着改。"
     : !copy.mine
     ? "这是参考路线，点“开始改”就能改。改动只存在这台手机或电脑上，别人看不到。"
     : copy.stale
@@ -268,11 +279,15 @@ function Tools({ tripId, copy, editing, setEditing, library, own }) {
         <button type="button" onClick={() => download(own ? `方案-${stamp}.md` : `${copy.data.trip.title}-行程-${stamp}.md`, textExport(), "text/markdown;charset=utf-8")}>导出文字版</button>
         <button type="button" onClick={() => download(own ? `方案-${stamp}.json` : `${tripId}-行程-${stamp}.json`, exportFile(copy.data, tripId, { baseVersion: copy.baseVersion, ...fileExtras(tripId) }), "application/json")}>存成文件</button>
         <button type="button" onClick={() => fileInput.current?.click()}>打开存的文件</button>
-        <button type="button" onClick={() => window.print()}>打印</button>
+        {sendable && <button type="button" onClick={link.copy}>复制路线链接</button>}
+        {own
+          ? <Link className="share-tool-link" href={ROUTE_PAGES.mine.pdf}>存成 PDF</Link>
+          : <button type="button" onClick={() => window.print()}>打印</button>}
         {copy.mine && <button type="button" className="is-danger" onClick={reset}>{own ? "删掉这个方案" : "恢复成参考路线"}</button>}
         <input ref={fileInput} type="file" accept="application/json,.json" hidden onChange={importFile} aria-label="选择存过的行程文件" />
       </div>
       <FileMessage message={message} />
+      {link.message}
     </section>
   );
 }

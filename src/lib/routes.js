@@ -3,7 +3,7 @@ export const ROUTE_PAGES = {
   nz: { view: "/nz" },
   au2026: { view: "/au2026", guide: "/au2026/guide", days: "/au2026/days" },
   gor: { view: "/gor", guide: "/gor/guide", days: "/gor/days" },
-  mine: { view: "/mine", budget: "/mine/budget", prep: "/mine/prep", plan: "/plan" },
+  mine: { view: "/mine", budget: "/mine/budget", prep: "/mine/prep", pdf: "/mine/pdf", plan: "/plan" },
 };
 
 export const ROUTE_CARDS = [
